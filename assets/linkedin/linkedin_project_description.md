@@ -1,0 +1,1 @@
+SupplySphere is an enterprise Power BI supply chain intelligence platform featuring 12 interactive dashboards, 144 DAX measures, supplier risk scoring, inventory optimization (EOQ/ABC-XYZ), demand forecasting, zero-leakage shipment delay prediction, procurement analytics, and What-If scenario simulation built with Python, DuckDB SQL, and native PBIP/PBIR/TMDL.
