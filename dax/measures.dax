@@ -1,0 +1,447 @@
+// SupplySphere Enterprise DAX Measure Library
+// Total Measures: 144
+
+// ==================== 01 Executive KPIs ====================
+// Total net order revenue (USD display basis). | Format: $#,0
+[Total Revenue] = SUM(FactOrders[net_revenue_usd]);
+
+// Gross sales before order discounts. | Format: $#,0
+[Gross Sales] = SUM(FactOrders[gross_sales_usd]);
+
+// Unique customer orders. | Format: #,0
+[Total Orders] = DISTINCTCOUNT(FactOrders[order_key]);
+
+// Total item units ordered. | Format: #,0
+[Total Units Sold] = SUM(FactOrders[total_quantity]);
+
+// Order profit (DataCo reported; Olist modeled proxy). | Format: $#,0
+[Gross Profit] = SUM(FactOrders[profit_usd]);
+
+// Gross profit as % of net revenue. | Format: 0.0%
+[Profit Margin %] = DIVIDE([Gross Profit], [Total Revenue], 0);
+
+// Total order discounts in USD. | Format: $#,0
+[Total Discounts] = SUM(FactOrders[discount_usd]);
+
+// Average net revenue per unique order. | Format: $#,0.00
+[Avg Order Value] = DIVIDE([Total Revenue], [Total Orders], 0);
+
+// Year-to-date cumulative revenue. | Format: $#,0
+[Revenue YTD] = TOTALYTD([Total Revenue], DimDate[date]);
+
+// Prior-year revenue for same period. | Format: $#,0
+[Revenue Previous Year] = CALCULATE([Total Revenue], SAMEPERIODLASTYEAR(DimDate[date]));
+
+// Year-over-year revenue growth %. | Format: +0.0%;-0.0%;0.0%
+[Revenue YoY Growth %] = VAR _py = [Revenue Previous Year] RETURN IF(NOT ISBLANK(_py) && _py <> 0, DIVIDE([Total Revenue] - _py, ABS(_py), 0), BLANK());
+
+// Month-over-month revenue growth %. | Format: +0.0%;-0.0%;0.0%
+[Revenue MoM Growth %] = VAR _pm = CALCULATE([Total Revenue], DATEADD(DimDate[date], -1, MONTH)) RETURN IF(NOT ISBLANK(_pm) && _pm <> 0, DIVIDE([Total Revenue] - _pm, ABS(_pm), 0), BLANK());
+
+// Orders with recorded delivery duration. | Format: #,0
+[Delivered Orders] = CALCULATE(DISTINCTCOUNT(FactOrders[order_key]), NOT ISBLANK(FactOrders[actual_shipping_days]));
+
+// Share of delivered orders on time. | Format: 0.0%
+[On-Time Delivery Rate] = DIVIDE(CALCULATE(DISTINCTCOUNT(FactOrders[order_key]), FactOrders[is_on_time] = 1, NOT ISBLANK(FactOrders[actual_shipping_days])), [Delivered Orders], 0);
+
+// On-time, non-cancelled, review>=4 where available. | Format: 0.0%
+[Perfect Order Rate] = DIVIDE(CALCULATE(DISTINCTCOUNT(FactOrders[order_key]), FactOrders[is_perfect_order] = 1, NOT ISBLANK(FactOrders[actual_shipping_days])), [Delivered Orders], 0);
+
+// Synthetic supplier On-Time In-Full PO rate. | Format: 0.0%
+[OTIF Rate (PO)] = VAR _c = CALCULATE(COUNTROWS(FactProcurement), FactProcurement[po_status] = "Completed") RETURN DIVIDE(CALCULATE(COUNTROWS(FactProcurement), FactProcurement[po_status] = "Completed", FactProcurement[on_time_flag] = 1, FactProcurement[in_full_flag] = 1), _c, 0);
+
+// Orders evaluated via inactive Ship Date link. | Format: #,0
+[Orders by Ship Date] = CALCULATE([Total Orders], USERELATIONSHIP(FactOrders[ship_date], DimDate[date]));
+
+// Orders evaluated via inactive Promised Date link. | Format: #,0
+[Orders by Promised Date] = CALCULATE([Total Orders], USERELATIONSHIP(FactOrders[promised_delivery_date], DimDate[date]));
+
+// Orders evaluated via inactive Delivery Date link. | Format: #,0
+[Orders by Delivery Date] = CALCULATE([Total Orders], USERELATIONSHIP(FactOrders[actual_delivery_date], DimDate[date]));
+
+// Running total revenue over selected dates. | Format: $#,0
+[Cumulative Revenue] = CALCULATE([Total Revenue], FILTER(ALLSELECTED(DimDate[date]), DimDate[date] <= MAX(DimDate[date])));
+
+// ==================== 02 Supplier Performance ====================
+// Active suppliers in synthetic network. | Format: #,0
+[Active Suppliers] = DISTINCTCOUNT(DimSupplier[supplier_id]);
+
+// Average supplier on-time delivery rate. | Format: 0.0%
+[Supplier OTD Rate] = AVERAGE(FactSupplierRisk[otd_rate]);
+
+// Average supplier in-full rate. | Format: 0.0%
+[Supplier In-Full Rate] = AVERAGE(FactSupplierRisk[in_full_rate]);
+
+// Average supplier defect ratio. | Format: 0.00%
+[Supplier Defect Rate] = AVERAGE(FactSupplierRisk[defect_rate]);
+
+// Mean actual supplier lead time (days). | Format: 0.0" d"
+[Avg Supplier Lead Time] = AVERAGE(FactSupplierRisk[avg_lead_time_days]);
+
+// Mean lead-time coefficient of variation. | Format: 0.00
+[Avg Lead Time CV] = AVERAGE(FactSupplierRisk[lead_time_cv]);
+
+// Average contract compliance rate. | Format: 0.0%
+[Supplier Compliance Rate] = AVERAGE(FactSupplierRisk[contract_compliance_rate]);
+
+// Suppliers scored High or Critical (>=50). | Format: #,0
+[High-Risk Suppliers] = CALCULATE(DISTINCTCOUNT(FactSupplierRisk[supplier_id]), FactSupplierRisk[risk_tier] IN {"High", "Critical"});
+
+// Suppliers scored Critical (>=75). | Format: #,0
+[Critical Suppliers] = CALCULATE(DISTINCTCOUNT(FactSupplierRisk[supplier_id]), FactSupplierRisk[risk_tier] = "Critical");
+
+// Mean weighted heuristic risk score (0-100). | Format: 0.0
+[Supplier Risk Index] = AVERAGE(FactSupplierRisk[supplier_risk_score]);
+
+// Spend-weighted supplier risk index. | Format: 0.0
+[Supplier Weighted Risk] = DIVIDE(SUMX(FactSupplierRisk, FactSupplierRisk[supplier_risk_score] * FactSupplierRisk[total_spend_usd]), SUM(FactSupplierRisk[total_spend_usd]), 0);
+
+// Spend share in top 12 suppliers (~10%). | Format: 0.0%
+[Supplier Spend Concentration Top 10%] = VAR _all = CALCULATE(SUM(FactSupplierRisk[total_spend_usd]), ALLSELECTED(DimSupplier)) VAR _top = CALCULATE(SUM(FactSupplierRisk[total_spend_usd]), TOPN(12, ALLSELECTED(DimSupplier), CALCULATE(SUM(FactSupplierRisk[total_spend_usd])), DESC)) RETURN DIVIDE(_top, _all, 0);
+
+// Mean inbound lot inspection pass rate. | Format: 0.0%
+[Supplier Quality Pass Rate] = AVERAGE(FactSupplierRisk[pass_rate]);
+
+// Supplier share of total spend. | Format: 0.0%
+[Supplier Spend Share] = DIVIDE(SUM(FactSupplierRisk[total_spend_usd]), CALCULATE(SUM(FactSupplierRisk[total_spend_usd]), ALLSELECTED(DimSupplier)), 0);
+
+// ==================== 03 Inventory Optimization ====================
+// Latest closing inventory value. | Format: $#,0
+[Inventory Value] = VAR _m = MAX(FactInventorySnapshots[snapshot_date]) RETURN CALCULATE(SUM(FactInventorySnapshots[inventory_value_usd]), FactInventorySnapshots[snapshot_date] = _m);
+
+// Latest closing on-hand units. | Format: #,0
+[Available Stock Units] = VAR _m = MAX(FactInventorySnapshots[snapshot_date]) RETURN CALCULATE(SUM(FactInventorySnapshots[closing_qty]), FactInventorySnapshots[snapshot_date] = _m);
+
+// Cumulative SKU demand units. | Format: #,0
+[Inventory Demand Units] = SUM(FactInventorySnapshots[demand_qty]);
+
+// Total unfulfilled units from stockouts. | Format: #,0
+[Stockout Units] = SUM(FactInventorySnapshots[stockout_units]);
+
+// Stockout units / total demand units. | Format: 0.0%
+[Stockout Rate] = DIVIDE([Stockout Units], [Inventory Demand Units], 0);
+
+// Estimated holding cost (22%/yr proxy). | Format: $#,0
+[Inventory Carrying Cost] = SUM(FactInventorySnapshots[carrying_cost_usd]);
+
+// Average monthly inventory valuation. | Format: $#,0
+[Avg Inventory Value] = AVERAGEX(VALUES(FactInventorySnapshots[snapshot_date]), CALCULATE(SUM(FactInventorySnapshots[inventory_value_usd])));
+
+// Cost of shipped inventory units. | Format: $#,0
+[Inventory COGS Proxy] = SUMX(FactInventorySnapshots, FactInventorySnapshots[shipped_qty] * FactInventorySnapshots[unit_cost_usd]);
+
+// Annualized inventory turns. | Format: 0.00"x"
+[Inventory Turnover] = VAR _mo = DISTINCTCOUNT(FactInventorySnapshots[snapshot_date]) RETURN DIVIDE(DIVIDE([Inventory COGS Proxy] * 12, _mo, 0), [Avg Inventory Value], 0);
+
+// Average days stock held. | Format: 0" d"
+[Days Inventory Outstanding] = DIVIDE(365, [Inventory Turnover], 0);
+
+// Value of dead-stock candidate SKUs. | Format: $#,0
+[Dead Stock Value] = VAR _m = MAX(FactInventorySnapshots[snapshot_date]) RETURN CALCULATE(SUM(FactInventorySnapshots[inventory_value_usd]), FactInventorySnapshots[snapshot_date] = _m, FactInventorySnapshots[is_dead_stock_candidate] = TRUE());
+
+// Stock exceeding ROP + EOQ. | Format: $#,0
+[Excess Inventory Value] = VAR _m = MAX(FactInventorySnapshots[snapshot_date]) RETURN CALCULATE(SUMX(FactInventorySnapshots, MAX(0, FactInventorySnapshots[closing_qty] - FactInventorySnapshots[reorder_point_qty] - FactInventorySnapshots[eoq_qty]) * FactInventorySnapshots[unit_cost_usd]), FactInventorySnapshots[snapshot_date] = _m);
+
+// SKU-warehouse pairs at/below ROP. | Format: #,0
+[Reorder Alerts] = VAR _m = MAX(FactInventorySnapshots[snapshot_date]) RETURN CALCULATE(SUM(FactInventorySnapshots[reorder_alert_flag]), FactInventorySnapshots[snapshot_date] = _m);
+
+// Aggregate safety stock (95% CSL). | Format: #,0
+[Total Safety Stock Units] = VAR _m = MAX(FactInventorySnapshots[snapshot_date]) RETURN CALCULATE(SUM(FactInventorySnapshots[safety_stock_qty]), FactInventorySnapshots[snapshot_date] = _m);
+
+// Average Economic Order Quantity. | Format: #,0
+[Avg EOQ Units] = AVERAGE(FactInventorySnapshots[eoq_qty]);
+
+// Mean lead-time stockout probability. | Format: 0.0%
+[Avg Stockout Probability] = VAR _m = MAX(FactInventorySnapshots[snapshot_date]) RETURN CALCULATE(AVERAGE(FactInventorySnapshots[stockout_probability]), FactInventorySnapshots[snapshot_date] = _m);
+
+// Calculated replenishment suggestion. | Format: #,0
+[Recommended Order Qty] = VAR _m = MAX(FactInventorySnapshots[snapshot_date]) RETURN CALCULATE(SUM(FactInventorySnapshots[recommended_order_qty]), FactInventorySnapshots[snapshot_date] = _m);
+
+// Mean stock age in days. | Format: 0" d"
+[Avg Inventory Age Days] = VAR _m = MAX(FactInventorySnapshots[snapshot_date]) RETURN CALCULATE(AVERAGE(FactInventorySnapshots[avg_inventory_age_days]), FactInventorySnapshots[snapshot_date] = _m);
+
+// Inbound receipt units. | Format: #,0
+[Inbound Units (Movements)] = CALCULATE(SUM(FactInventoryMovements[quantity]), FactInventoryMovements[quantity] > 0);
+
+// Outbound fulfillment units. | Format: #,0
+[Outbound Units (Movements)] = ABS(CALCULATE(SUM(FactInventoryMovements[quantity]), FactInventoryMovements[quantity] < 0));
+
+// ==================== 04 Warehouse Analytics ====================
+// Active synthetic hubs. | Format: #,0
+[Active Warehouses] = DISTINCTCOUNT(DimWarehouse[warehouse_id]);
+
+// Total storage unit capacity. | Format: #,0
+[Storage Capacity] = SUM(DimWarehouse[storage_capacity_units]);
+
+// Average stored units. | Format: #,0
+[Avg Stored Units] = AVERAGE(FactWarehouseOperations[stored_units]);
+
+// Average capacity utilization %. | Format: 0.0%
+[Warehouse Utilization] = AVERAGE(FactWarehouseOperations[utilization_rate]);
+
+// Average order picking accuracy. | Format: 0.00%
+[Picking Accuracy] = AVERAGE(FactWarehouseOperations[picking_accuracy_rate]);
+
+// Average order processing time (hrs). | Format: 0.0" h"
+[Avg Processing Hours] = AVERAGE(FactWarehouseOperations[avg_processing_hours]);
+
+// Total outbound units shipped. | Format: #,0
+[Warehouse Throughput] = SUM(FactWarehouseOperations[outbound_units]);
+
+// Total inbound units received. | Format: #,0
+[Warehouse Inbound Units] = SUM(FactWarehouseOperations[inbound_units]);
+
+// Total orders processed. | Format: #,0
+[Warehouse Orders Processed] = SUM(FactWarehouseOperations[orders_processed]);
+
+// Total synthetic warehouse cost. | Format: $#,0
+[Total Warehouse Cost] = SUM(FactWarehouseOperations[total_warehouse_cost_usd]);
+
+// Warehouse cost per order. | Format: $#,0.00
+[Warehouse Cost per Order] = DIVIDE([Total Warehouse Cost], [Warehouse Orders Processed], 0);
+
+// On-time warehouse fulfillment rate. | Format: 0.0%
+[Warehouse Fulfillment Rate] = DIVIDE(SUM(FactWarehouseOperations[orders_fulfilled_on_time]), [Warehouse Orders Processed], 0);
+
+// ==================== 05 Logistics & Transport ====================
+// Total shipments. | Format: #,0
+[Total Shipments] = DISTINCTCOUNT(FactShipments[shipment_id]);
+
+// Total freight cost (Olist actual; DataCo est.). | Format: $#,0
+[Total Freight Cost] = SUM(FactShipments[freight_usd]);
+
+// Freight cost per shipment. | Format: $#,0.00
+[Cost per Shipment] = DIVIDE([Total Freight Cost], [Total Shipments], 0);
+
+// Average actual transit duration. | Format: 0.0" d"
+[Avg Transit Time] = AVERAGE(FactShipments[actual_shipping_days]);
+
+// On-time shipment share. | Format: 0.0%
+[On-Time Shipment Rate] = DIVIDE(CALCULATE(COUNTROWS(FactShipments), FactShipments[is_on_time] = 1, NOT ISBLANK(FactShipments[actual_shipping_days])), CALCULATE(COUNTROWS(FactShipments), NOT ISBLANK(FactShipments[actual_shipping_days])), 0);
+
+// Count of late shipments. | Format: #,0
+[Delayed Shipments] = CALCULATE(COUNTROWS(FactShipments), FactShipments[is_late_delivery] = 1);
+
+// Share of delivered shipments delayed. | Format: 0.0%
+[Late Delivery Rate] = DIVIDE([Delayed Shipments], CALCULATE(COUNTROWS(FactShipments), NOT ISBLANK(FactShipments[actual_shipping_days])), 0);
+
+// Mean days late for delayed shipments. | Format: 0.0" d"
+[Avg Delay Days] = CALCULATE(AVERAGE(FactShipments[delay_days]), FactShipments[is_late_delivery] = 1);
+
+// Modeled CO2e emissions (kg). | Format: #,0
+[Estimated Carbon Emissions (kg)] = SUM(FactShipments[estimated_co2_kg]);
+
+// Freight relative to revenue. | Format: 0.0%
+[Freight % of Revenue] = DIVIDE([Total Freight Cost], [Total Revenue], 0);
+
+// Mean estimated route distance. | Format: #,0" km"
+[Avg Est Route Distance (km)] = AVERAGE(FactShipments[estimated_distance_km]);
+
+// ==================== 06 Procurement Intelligence ====================
+// Total actual PO spend (synthetic). | Format: $#,0
+[Total Procurement Spend] = SUM(FactProcurement[total_po_value_usd]);
+
+// Baseline standard PO value. | Format: $#,0
+[Standard PO Value] = SUM(FactProcurement[standard_po_value_usd]);
+
+// Total purchase orders. | Format: #,0
+[Purchase Orders] = DISTINCTCOUNT(FactProcurement[po_id]);
+
+// Average spend per PO. | Format: $#,0
+[Avg PO Value] = DIVIDE([Total Procurement Spend], [Purchase Orders], 0);
+
+// Actual minus standard PO spend. | Format: +$#,0;-$#,0;$0
+[Purchase Price Variance] = SUM(FactProcurement[ppv_usd]);
+
+// PPV as % of standard value. | Format: +0.0%;-0.0%;0.0%
+[PPV %] = DIVIDE([Purchase Price Variance], [Standard PO Value], 0);
+
+// Favorable variance savings. | Format: $#,0
+[Procurement Savings] = MAX(0, -[Purchase Price Variance]);
+
+// Share of POs under contract. | Format: 0.0%
+[Contract Compliance %] = DIVIDE(CALCULATE(COUNTROWS(FactProcurement), FactProcurement[is_contract_compliant] = TRUE()), COUNTROWS(FactProcurement), 0);
+
+// Off-contract PO spend. | Format: $#,0
+[Maverick Spend] = CALCULATE(SUM(FactProcurement[total_po_value_usd]), FactProcurement[is_maverick_spend] = TRUE());
+
+// Off-contract share of spend. | Format: 0.0%
+[Maverick Spend %] = DIVIDE([Maverick Spend], [Total Procurement Spend], 0);
+
+// ML-predicted PO lead time. | Format: 0.0" d"
+[Avg Predicted Lead Time] = AVERAGE(FactProcurement[predicted_lead_time_days]);
+
+// ==================== 07 Demand Forecasting ====================
+// Observed historical weekly demand. | Format: #,0
+[Historical Demand] = CALCULATE(SUM(FactDemandForecast[actual_demand]), FactDemandForecast[record_type] = "Actual");
+
+// Total forecasted unit demand. | Format: #,0
+[Forecast Demand] = CALCULATE(SUM(FactDemandForecast[forecast_demand]), FactDemandForecast[record_type] = "Forecast");
+
+// 30-day demand forecast. | Format: #,0
+[Forecast Demand 30D] = CALCULATE(SUM(FactDemandForecast[forecast_demand]), FactDemandForecast[horizon_days] = 30);
+
+// 60-day cumulative forecast. | Format: #,0
+[Forecast Demand 60D] = CALCULATE(SUM(FactDemandForecast[forecast_demand]), FactDemandForecast[horizon_days] IN {30, 60});
+
+// 90-day cumulative forecast. | Format: #,0
+[Forecast Demand 90D] = CALCULATE(SUM(FactDemandForecast[forecast_demand]), FactDemandForecast[horizon_days] IN {30, 60, 90});
+
+// Validation accuracy (1 - WAPE). | Format: 0.0%
+[Forecast Accuracy %] = AVERAGE(FactDemandForecast[forecast_accuracy]);
+
+// Chronological holdout WAPE. | Format: 0.0%
+[Forecast WAPE %] = AVERAGE(FactDemandForecast[validation_wape]);
+
+// Signed validation bias. | Format: +0.0%;-0.0%;0.0%
+[Forecast Bias %] = AVERAGE(FactDemandForecast[validation_bias]);
+
+// Projected weekly growth vs actuals. | Format: +0.0%;-0.0%;0.0%
+[Forecast Growth %] = VAR _a = CALCULATE(AVERAGE(FactDemandForecast[actual_demand]), FactDemandForecast[record_type] = "Actual") VAR _f = CALCULATE(AVERAGE(FactDemandForecast[forecast_demand]), FactDemandForecast[record_type] = "Forecast") RETURN DIVIDE(_f - _a, _a, 0);
+
+// Trailing 30-day demand. | Format: #,0
+[Rolling 30-Day Demand] = CALCULATE([Total Units Sold], DATESINPERIOD(DimDate[date], MAX(DimDate[date]), -30, DAY));
+
+// Trailing 90-day demand. | Format: #,0
+[Rolling 90-Day Demand] = CALCULATE([Total Units Sold], DATESINPERIOD(DimDate[date], MAX(DimDate[date]), -90, DAY));
+
+// ==================== 08 Delay Prediction ML ====================
+// Holdout order items scored by ML. | Format: #,0
+[Scored Holdout Shipments] = COUNTROWS(FactDelayPredictions);
+
+// Mean predicted delay probability. | Format: 0.0%
+[Avg Delay Probability] = AVERAGE(FactDelayPredictions[predicted_delay_prob]);
+
+// Shipments with delay prob >= 55%. | Format: #,0
+[Predicted High-Risk Shipments] = CALCULATE(COUNTROWS(FactDelayPredictions), FactDelayPredictions[predicted_late_flag] = 1);
+
+// Probability-weighted delay cost. | Format: $#,0
+[Estimated Delay-Related Cost] = SUM(FactDelayPredictions[estimated_delay_cost_usd]);
+
+// Champion model holdout precision. | Format: 0.0%
+[Model Precision] = AVERAGE(FactDelayPredictions[model_precision]);
+
+// Champion model holdout recall. | Format: 0.0%
+[Model Recall] = AVERAGE(FactDelayPredictions[model_recall]);
+
+// Champion model holdout ROC-AUC. | Format: 0.000
+[Model ROC-AUC] = AVERAGE(FactDelayPredictions[model_roc_auc]);
+
+// ==================== 09 Risk Assessment ====================
+// Composite heuristic risk index (0-100). | Format: 0.0
+[Overall Risk Index] = DIVIDE([Supplier Risk Index] * 0.45 + AVERAGE(FactDisruptionEvents[impact_score]) * 20 * 0.30 + [Avg Stockout Probability] * 100 * 0.25, 1, 0);
+
+// Logged disruption events. | Format: #,0
+[Disruption Events] = DISTINCTCOUNT(FactDisruptionEvents[event_id]);
+
+// Active or escalated disruptions. | Format: #,0
+[Active Disruptions] = CALCULATE(COUNTROWS(FactDisruptionEvents), FactDisruptionEvents[mitigation_status] IN {"Active", "Escalated"});
+
+// Critical severity disruptions. | Format: #,0
+[Critical Disruptions] = CALCULATE(COUNTROWS(FactDisruptionEvents), FactDisruptionEvents[severity_level] = "Critical");
+
+// Simulated disruption exposure. | Format: $#,0
+[Total Financial Exposure] = SUM(FactDisruptionEvents[estimated_financial_exposure_usd]);
+
+// Average event duration (days). | Format: 0.0" d"
+[Avg Disruption Duration] = AVERAGE(FactDisruptionEvents[duration_days]);
+
+// Average disruption impact score. | Format: 0.00" / 5"
+[Avg Disruption Impact] = AVERAGE(FactDisruptionEvents[impact_score]);
+
+// ==================== 10 Operational Costs ====================
+// Non-duplicated sum of ops costs. | Format: $#,0
+[Total Operational Cost] = SUM(FactOperationalCosts[actual_cost_usd]);
+
+// Budgeted ops cost baseline. | Format: $#,0
+[Operational Cost Budget] = SUM(FactOperationalCosts[budget_cost_usd]);
+
+// Actual minus budget cost. | Format: +$#,0;-$#,0;$0
+[Cost Variance] = [Total Operational Cost] - [Operational Cost Budget];
+
+// Cost variance % vs budget. | Format: +0.0%;-0.0%;0.0%
+[Cost Variance %] = DIVIDE([Cost Variance], [Operational Cost Budget], 0);
+
+// Total ops cost per order. | Format: $#,0.00
+[Cost per Order (Total)] = DIVIDE([Total Operational Cost], [Warehouse Orders Processed], 0);
+
+// Warehouse share of ops cost. | Format: 0.0%
+[Warehouse Ops Cost Share] = DIVIDE(CALCULATE([Total Operational Cost], FactOperationalCosts[cost_category] = "Warehouse Operations"), [Total Operational Cost], 0);
+
+// Procurement share of ops cost. | Format: 0.0%
+[Procurement Cost Share] = DIVIDE(CALCULATE([Total Operational Cost], FactOperationalCosts[cost_category] = "Procurement"), [Total Operational Cost], 0);
+
+// Freight share of ops cost. | Format: 0.0%
+[Logistics Cost Share] = DIVIDE(CALCULATE([Total Operational Cost], FactOperationalCosts[cost_category] = "Logistics & Freight"), [Total Operational Cost], 0);
+
+// MoM operational cost growth. | Format: +0.0%;-0.0%;0.0%
+[Cost MoM Growth %] = VAR _pm = CALCULATE([Total Operational Cost], DATEADD(DimDate[date], -1, MONTH)) RETURN IF(NOT ISBLANK(_pm) && _pm <> 0, DIVIDE([Total Operational Cost] - _pm, ABS(_pm), 0), BLANK());
+
+// ==================== 11 Geographic Intelligence ====================
+// Distinct destination countries. | Format: #,0
+[Countries Served] = DISTINCTCOUNT(DimGeography[country]);
+
+// Distinct destination cities. | Format: #,0
+[Cities Served] = DISTINCTCOUNT(DimGeography[city]);
+
+// Region share of revenue. | Format: 0.0%
+[Regional Revenue Share %] = DIVIDE([Total Revenue], CALCULATE([Total Revenue], ALLSELECTED(DimGeography)), 0);
+
+// Regional OTD dense rank. | Format: #,0
+[Regional OTD Rank] = IF(HASONEVALUE(DimGeography[region]), RANKX(ALLSELECTED(DimGeography[region]), [On-Time Delivery Rate], , DESC, DENSE), BLANK());
+
+// ==================== 12 Scenario Simulation ====================
+// Selected demand growth shock. | Format: +0.0%;-0.0%;0.0%
+[Demand Growth Param] = SELECTEDVALUE('Param_DemandGrowth'[Value], 0.05);
+
+// Selected fuel price shock. | Format: +0.0%;-0.0%;0.0%
+[Fuel Increase Param] = SELECTEDVALUE('Param_FuelIncrease'[Value], 0.08);
+
+// Selected transport cost shock. | Format: +0.0%;-0.0%;0.0%
+[Transport Cost Param] = SELECTEDVALUE('Param_TransportIncrease'[Value], 0.06);
+
+// Selected warehouse cost shock. | Format: +0.0%;-0.0%;0.0%
+[Warehouse Cost Param] = SELECTEDVALUE('Param_WarehouseIncrease'[Value], 0.04);
+
+// Selected lead-time shock. | Format: +0.0%;-0.0%;0.0%
+[Lead Time Increase Param] = SELECTEDVALUE('Param_LeadTimeIncrease'[Value], 0.10);
+
+// Selected delay reduction target. | Format: +0.0%;-0.0%;0.0%
+[Delay Reduction Param] = SELECTEDVALUE('Param_DelayReduction'[Value], 0.20);
+
+// Simulated revenue. | Format: $#,0
+[Projected Revenue] = [Total Revenue] * (1 + [Demand Growth Param]);
+
+// Simulated freight expense. | Format: $#,0
+[Projected Logistics Cost] = [Total Freight Cost] * (1 + [Transport Cost Param] + [Fuel Increase Param] * 0.45) * (1 + [Demand Growth Param] * 0.65);
+
+// Simulated combined ops cost. | Format: $#,0
+[Projected Operational Cost] = [Total Warehouse Cost] * (1 + [Warehouse Cost Param]) + [Projected Logistics Cost] - ([Estimated Delay-Related Cost] * [Delay Reduction Param]);
+
+// Simulated profit impact. | Format: $#,0
+[Projected Profit] = [Gross Profit] * (1 + [Demand Growth Param]) - ([Projected Logistics Cost] - [Total Freight Cost]) - ([Total Warehouse Cost] * [Warehouse Cost Param]) + ([Estimated Delay-Related Cost] * [Delay Reduction Param]);
+
+// Simulated profit margin. | Format: 0.0%
+[Projected Profit Margin %] = DIVIDE([Projected Profit], [Projected Revenue], 0);
+
+// Simulated delay reduction savings. | Format: $#,0
+[Scenario Cost Savings] = [Estimated Delay-Related Cost] * [Delay Reduction Param];
+
+// Simulated required safety stock. | Format: #,0
+[Scenario Safety Stock] = [Total Safety Stock Units] * SQRT(1 + [Lead Time Increase Param]) * (1 + [Demand Growth Param] * 0.5);
+
+// Simulated composite risk index. | Format: 0.0
+[Scenario Risk Score] = MIN(100, MAX(0, [Overall Risk Index] + [Lead Time Increase Param] * 35 + [Fuel Increase Param] * 15 - [Delay Reduction Param] * 25));
+
+// ==================== 13 UI & Formatting ====================
+// Conditional color for OTD. | Format: @
+[OTD Status Color] = IF([On-Time Delivery Rate] >= 0.85, "#22C55E", IF([On-Time Delivery Rate] >= 0.65, "#F59E0B", "#EF4444"));
+
+// Conditional color for risk. | Format: @
+[Risk Status Color] = IF([Supplier Risk Index] < 35, "#22C55E", IF([Supplier Risk Index] < 60, "#F59E0B", "#EF4444"));
+
+// Dynamic header title. | Format: @
+[Executive Dynamic Title] = "SupplySphere Executive Control Tower  |  " & COALESCE(SELECTEDVALUE(DimSourceSystem[source_system_name]), "All Sources");
+
+// Data provenance banner text. | Format: @
+[Data Provenance Notice] = "Real: DataCo (USD) & Olist (BRL->USD proxy)  |  Synthetic: Suppliers, POs, Inventory, Warehouses, Disruptions";

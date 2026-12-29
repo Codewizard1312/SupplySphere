@@ -1,0 +1,13 @@
+table Param_DelayReduction
+	lineageTag: c429e054-44e4-405f-a7be-8eb0718457a2
+
+	column Value
+		dataType: double
+		formatString: 0.0%
+		lineageTag: 1585905f-99b8-4ff1-9b4b-a9f3789680b1
+		summarizeBy: none
+		sourceColumn: [Value]
+
+	partition Param_DelayReduction = calculated
+		mode: import
+		source = GENERATESERIES(0.0, 0.6, 0.05)

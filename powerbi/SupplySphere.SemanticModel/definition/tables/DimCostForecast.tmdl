@@ -1,0 +1,46 @@
+table DimCostForecast
+	lineageTag: 9ba9adba-1358-4ad8-80f4-35d3f49c8d53
+
+	column month_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 7d959880-4049-43f2-9ac3-abfc8a144036
+		summarizeBy: none
+		sourceColumn: month_date
+
+	column record_type
+		dataType: string
+		lineageTag: fad4afcd-4e66-412c-a7e7-6d335b68604c
+		summarizeBy: none
+		sourceColumn: record_type
+
+	column ops_cost_usd
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 3fc2badf-d9b3-4b7e-bf6b-bc3241da69da
+		summarizeBy: sum
+		sourceColumn: ops_cost_usd
+
+	column lower_95
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 9a5be28d-f503-48cb-b1cb-a84faeb85665
+		summarizeBy: sum
+		sourceColumn: lower_95
+
+	column upper_95
+		dataType: double
+		formatString: #,0.00
+		lineageTag: f26b19dc-e089-48a0-8dfd-0addcd74e254
+		summarizeBy: sum
+		sourceColumn: upper_95
+
+	partition DimCostForecast = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataRoot & "\DimCostForecast.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"month_date", type date}, {"record_type", type text}, {"ops_cost_usd", type number}, {"lower_95", type number}, {"upper_95", type number}})
+				in
+				    Typed

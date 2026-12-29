@@ -1,0 +1,125 @@
+table FactDemandForecast
+	lineageTag: 9cf2523d-04fa-4cf8-b3d9-11675ab8e95b
+
+	column forecast_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: e7dc18d4-a51a-413e-a672-2e1aa5e48a29
+		summarizeBy: none
+		sourceColumn: forecast_date
+
+	column source_system_id
+		dataType: string
+		lineageTag: b63d540d-db4c-467c-ae77-09a041cdf26f
+		summarizeBy: none
+		sourceColumn: source_system_id
+
+	column region
+		dataType: string
+		lineageTag: 4c1e39bb-66f2-4f24-933b-acb0eb944fbe
+		summarizeBy: none
+		sourceColumn: region
+
+	column category_name
+		dataType: string
+		lineageTag: 25f72b3d-c5af-46f1-8150-386609ee74b5
+		summarizeBy: none
+		sourceColumn: category_name
+
+	column record_type
+		dataType: string
+		lineageTag: a26d5a72-d44a-4f94-87eb-ab20e389017b
+		summarizeBy: none
+		sourceColumn: record_type
+
+	column horizon_days
+		dataType: int64
+		formatString: 0
+		lineageTag: 09cc51ba-b623-4b52-b629-06539272a0c5
+		summarizeBy: sum
+		sourceColumn: horizon_days
+
+	column actual_demand
+		dataType: double
+		formatString: #,0.00
+		lineageTag: fa3d813c-9bab-4ac7-bd23-307f60c32410
+		summarizeBy: sum
+		sourceColumn: actual_demand
+
+	column forecast_demand
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 9550781f-7d73-47d3-b053-1ff4e91f5bd4
+		summarizeBy: sum
+		sourceColumn: forecast_demand
+
+	column lower_bound_95
+		dataType: double
+		formatString: #,0.00
+		lineageTag: acb3681f-ff74-49cc-9250-96d9748ab735
+		summarizeBy: sum
+		sourceColumn: lower_bound_95
+
+	column upper_bound_95
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 538dbb94-4d3f-4dad-b700-0382f1b6f5e5
+		summarizeBy: sum
+		sourceColumn: upper_bound_95
+
+	column model_name
+		dataType: string
+		lineageTag: 8bf51702-887a-4f2d-b2f9-83dd9143dcbe
+		summarizeBy: none
+		sourceColumn: model_name
+
+	column validation_wape
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 3b7eef74-53d8-4e24-b0d1-c8ec27cd4a6c
+		summarizeBy: sum
+		sourceColumn: validation_wape
+
+	column validation_rmse
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 07064888-a670-4864-878a-603216b3ec02
+		summarizeBy: sum
+		sourceColumn: validation_rmse
+
+	column validation_mae
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 75c3d50e-7321-447b-97eb-b42633133837
+		summarizeBy: sum
+		sourceColumn: validation_mae
+
+	column validation_bias
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 7fd166b0-58f3-44e5-bfce-d553fc6c1e56
+		summarizeBy: sum
+		sourceColumn: validation_bias
+
+	column forecast_accuracy
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 9df94f47-f6b4-4c19-9ad5-19aede545961
+		summarizeBy: sum
+		sourceColumn: forecast_accuracy
+
+	column is_synthetic
+		dataType: boolean
+		lineageTag: e6d50c1f-3c92-4265-b0c0-111549c0308c
+		summarizeBy: none
+		sourceColumn: is_synthetic
+
+	partition FactDemandForecast = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataRoot & "\FactDemandForecast.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"forecast_date", type date}, {"source_system_id", type text}, {"region", type text}, {"category_name", type text}, {"record_type", type text}, {"horizon_days", Int64.Type}, {"actual_demand", type number}, {"forecast_demand", type number}, {"lower_bound_95", type number}, {"upper_bound_95", type number}, {"model_name", type text}, {"validation_wape", type number}, {"validation_rmse", type number}, {"validation_mae", type number}, {"validation_bias", type number}, {"forecast_accuracy", type number}, {"is_synthetic", type logical}})
+				in
+				    Typed

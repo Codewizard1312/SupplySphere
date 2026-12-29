@@ -1,0 +1,224 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "4e0a1514ac5e4a1eb11f",
+  "position": {
+    "x": 216,
+    "y": 182,
+    "z": 300,
+    "height": 698,
+    "width": 1368,
+    "tabOrder": 300
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#142238'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#1E2F4A'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "8D"
+                }
+              }
+            },
+            "width": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Purchase Order History'"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#F1F5F9'"
+                    }
+                  }
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "11D"
+                }
+              }
+            },
+            "fontFamily": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Segoe UI Semibold'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true,
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactProcurement"
+                    }
+                  },
+                  "Property": "po_id"
+                }
+              },
+              "queryRef": "FactProcurement.po_id",
+              "nativeQueryRef": "po_id"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactProcurement"
+                    }
+                  },
+                  "Property": "order_date"
+                }
+              },
+              "queryRef": "FactProcurement.order_date",
+              "nativeQueryRef": "order_date"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactProcurement"
+                    }
+                  },
+                  "Property": "po_status"
+                }
+              },
+              "queryRef": "FactProcurement.po_status",
+              "nativeQueryRef": "po_status"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactProcurement"
+                    }
+                  },
+                  "Property": "total_po_value_usd"
+                }
+              },
+              "queryRef": "FactProcurement.total_po_value_usd",
+              "nativeQueryRef": "total_po_value_usd"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactProcurement"
+                    }
+                  },
+                  "Property": "actual_lead_time_days"
+                }
+              },
+              "queryRef": "FactProcurement.actual_lead_time_days",
+              "nativeQueryRef": "actual_lead_time_days"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactProcurement"
+                    }
+                  },
+                  "Property": "predicted_lead_time_days"
+                }
+              },
+              "queryRef": "FactProcurement.predicted_lead_time_days",
+              "nativeQueryRef": "predicted_lead_time_days"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

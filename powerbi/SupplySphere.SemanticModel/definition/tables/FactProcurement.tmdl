@@ -1,0 +1,210 @@
+table FactProcurement
+	lineageTag: d890006c-0013-4fdf-ae9d-2f0d791c561c
+
+	column po_id
+		dataType: string
+		lineageTag: 677baca8-d5d6-4b50-8bd8-52eaae2d99ed
+		summarizeBy: none
+		sourceColumn: po_id
+
+	column order_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 7799863b-44e6-4a80-89c6-16327fee4a97
+		summarizeBy: none
+		sourceColumn: order_date
+
+	column expected_delivery_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: bed4ef65-9475-4707-9540-88b7c1f65497
+		summarizeBy: none
+		sourceColumn: expected_delivery_date
+
+	column actual_delivery_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 206d290d-eaf0-495c-9980-79a11edb99f3
+		summarizeBy: none
+		sourceColumn: actual_delivery_date
+
+	column supplier_id
+		dataType: string
+		lineageTag: 196e7119-aaf1-4fb7-ac0e-68eba4c7bfc0
+		summarizeBy: none
+		sourceColumn: supplier_id
+
+	column warehouse_id
+		dataType: string
+		lineageTag: 2692b18a-0c9f-4b07-ad18-8720b7aad00f
+		summarizeBy: none
+		sourceColumn: warehouse_id
+
+	column carrier_id
+		dataType: string
+		lineageTag: 95c8a3a6-a965-4c71-9c7c-fba142ca7e68
+		summarizeBy: none
+		sourceColumn: carrier_id
+
+	column category_name
+		dataType: string
+		lineageTag: dd6e09f2-2fe6-4ab8-850a-809d65fb45a6
+		summarizeBy: none
+		sourceColumn: category_name
+
+	column po_status
+		dataType: string
+		lineageTag: 5ebe72b2-2cb7-4c4f-99b5-644ebeb62ef3
+		summarizeBy: none
+		sourceColumn: po_status
+
+	column ordered_qty
+		dataType: int64
+		formatString: 0
+		lineageTag: f0d42800-f652-4f8f-9165-608ec7d8df6e
+		summarizeBy: sum
+		sourceColumn: ordered_qty
+
+	column received_qty
+		dataType: int64
+		formatString: 0
+		lineageTag: b469272a-cb5b-4cc0-98f4-91bc75f26372
+		summarizeBy: sum
+		sourceColumn: received_qty
+
+	column defective_units
+		dataType: int64
+		formatString: 0
+		lineageTag: 068b8429-83b5-4948-a04c-3c05f6462ebc
+		summarizeBy: sum
+		sourceColumn: defective_units
+
+	column standard_unit_cost_usd
+		dataType: double
+		formatString: #,0.00
+		lineageTag: ea47bc18-1243-41ca-ba49-8e70d813cdb8
+		summarizeBy: sum
+		sourceColumn: standard_unit_cost_usd
+
+	column actual_unit_cost_usd
+		dataType: double
+		formatString: #,0.00
+		lineageTag: d900d0ae-51f7-452d-a498-10c51ba7bf8e
+		summarizeBy: sum
+		sourceColumn: actual_unit_cost_usd
+
+	column total_po_value_usd
+		dataType: double
+		formatString: #,0.00
+		lineageTag: c61446a4-a79e-4f9e-ac3f-506b1f30d9ea
+		summarizeBy: sum
+		sourceColumn: total_po_value_usd
+
+	column standard_po_value_usd
+		dataType: double
+		formatString: #,0.00
+		lineageTag: c98ab40e-6624-45d4-9f4f-5bd0b22a2069
+		summarizeBy: sum
+		sourceColumn: standard_po_value_usd
+
+	column ppv_usd
+		dataType: double
+		formatString: #,0.00
+		lineageTag: fa3db41f-08df-495b-a567-92074abc0852
+		summarizeBy: sum
+		sourceColumn: ppv_usd
+
+	column freight_cost_usd
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 80445acd-3d68-4b2c-86ef-999840fe5204
+		summarizeBy: sum
+		sourceColumn: freight_cost_usd
+
+	column planned_lead_time_days
+		dataType: int64
+		formatString: 0
+		lineageTag: 0076511f-1005-4cfb-b0aa-62182d8c817e
+		summarizeBy: sum
+		sourceColumn: planned_lead_time_days
+
+	column actual_lead_time_days
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 47e61813-ce8d-4ffc-a285-4c57c9bcdae3
+		summarizeBy: sum
+		sourceColumn: actual_lead_time_days
+
+	column on_time_flag
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 1ca16298-386c-4f92-8b78-f071a6931c40
+		summarizeBy: sum
+		sourceColumn: on_time_flag
+
+	column in_full_flag
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 0a1819e2-6ec0-491b-b240-1f7075514211
+		summarizeBy: sum
+		sourceColumn: in_full_flag
+
+	column is_maverick_spend
+		dataType: boolean
+		lineageTag: ae179041-b664-4a8e-a7d9-17768a527766
+		summarizeBy: none
+		sourceColumn: is_maverick_spend
+
+	column is_contract_compliant
+		dataType: boolean
+		lineageTag: 747e31f2-dac5-46ba-8ee5-2b9ca05320a5
+		summarizeBy: none
+		sourceColumn: is_contract_compliant
+
+	column currency_code
+		dataType: string
+		lineageTag: b937bd78-f07f-4069-a34e-01b93993d48d
+		summarizeBy: none
+		sourceColumn: currency_code
+
+	column source_system_id
+		dataType: string
+		lineageTag: 72039749-89a0-4450-b66f-df1e61ba5016
+		summarizeBy: none
+		sourceColumn: source_system_id
+
+	column is_synthetic
+		dataType: boolean
+		lineageTag: b34c34a3-1fa3-429c-9d55-fe4e25ea82d2
+		summarizeBy: none
+		sourceColumn: is_synthetic
+
+	column predicted_lead_time_days
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 2626287f-0d26-48c5-99cf-45493c44ac67
+		summarizeBy: sum
+		sourceColumn: predicted_lead_time_days
+
+	column lead_time_residual_days
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 68e0370d-e6d8-4165-9f51-4c4b38a4382d
+		summarizeBy: sum
+		sourceColumn: lead_time_residual_days
+
+	column category_key
+		dataType: string
+		lineageTag: 9aa48349-1d8b-41c2-933d-e49be0096378
+		summarizeBy: none
+		sourceColumn: category_key
+
+	partition FactProcurement = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataRoot & "\FactProcurement.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"po_id", type text}, {"order_date", type date}, {"expected_delivery_date", type date}, {"actual_delivery_date", type date}, {"supplier_id", type text}, {"warehouse_id", type text}, {"carrier_id", type text}, {"category_name", type text}, {"po_status", type text}, {"ordered_qty", Int64.Type}, {"received_qty", Int64.Type}, {"defective_units", Int64.Type}, {"standard_unit_cost_usd", type number}, {"actual_unit_cost_usd", type number}, {"total_po_value_usd", type number}, {"standard_po_value_usd", type number}, {"ppv_usd", type number}, {"freight_cost_usd", type number}, {"planned_lead_time_days", Int64.Type}, {"actual_lead_time_days", type number}, {"on_time_flag", type number}, {"in_full_flag", type number}, {"is_maverick_spend", type logical}, {"is_contract_compliant", type logical}, {"currency_code", type text}, {"source_system_id", type text}, {"is_synthetic", type logical}, {"predicted_lead_time_days", type number}, {"lead_time_residual_days", type number}, {"category_key", type text}})
+				in
+				    Typed

@@ -1,0 +1,63 @@
+table DimCarrier
+	lineageTag: 2476f532-3317-493d-9d72-672b3023a207
+
+	column carrier_id
+		dataType: string
+		lineageTag: ccdbe654-19c8-4494-a033-4d3914891086
+		summarizeBy: none
+		sourceColumn: carrier_id
+
+	column carrier_name
+		dataType: string
+		lineageTag: e0be4b33-8c97-4b4f-b954-7f8644ab419f
+		summarizeBy: none
+		sourceColumn: carrier_name
+
+	column transport_mode
+		dataType: string
+		lineageTag: 4235e0b9-262d-4098-8396-2b2594ab761e
+		summarizeBy: none
+		sourceColumn: transport_mode
+
+	column base_otd_reliability
+		dataType: double
+		formatString: #,0.00
+		lineageTag: cd76738e-bed4-4509-8b18-488441db8723
+		summarizeBy: sum
+		sourceColumn: base_otd_reliability
+
+	column cost_per_ton_km_factor
+		dataType: double
+		formatString: #,0.00
+		lineageTag: f59ba4ae-44c0-4703-aadb-fdb09463cd93
+		summarizeBy: sum
+		sourceColumn: cost_per_ton_km_factor
+
+	column co2_kg_per_ton_km
+		dataType: double
+		formatString: #,0.00
+		lineageTag: eae73107-3567-4bdb-98fa-1073c3e157b5
+		summarizeBy: sum
+		sourceColumn: co2_kg_per_ton_km
+
+	column source_system_id
+		dataType: string
+		lineageTag: b91b8cc3-6400-49c2-860d-7bb1802dd555
+		summarizeBy: none
+		sourceColumn: source_system_id
+
+	column is_synthetic
+		dataType: boolean
+		lineageTag: 75baf7bc-6a33-4aca-986e-223176784429
+		summarizeBy: none
+		sourceColumn: is_synthetic
+
+	partition DimCarrier = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataRoot & "\DimCarrier.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"carrier_id", type text}, {"carrier_name", type text}, {"transport_mode", type text}, {"base_otd_reliability", type number}, {"cost_per_ton_km_factor", type number}, {"co2_kg_per_ton_km", type number}, {"source_system_id", type text}, {"is_synthetic", type logical}})
+				in
+				    Typed

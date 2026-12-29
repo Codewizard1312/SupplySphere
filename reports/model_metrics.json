@@ -1,0 +1,272 @@
+{
+  "demand_forecasting": {
+    "models_compared": [
+      "Seasonal_Naive",
+      "Moving_Average_4W",
+      "Holt_Winters_ETS",
+      "SARIMA",
+      "XGBoost_Lags"
+    ],
+    "series_results": {
+      "DATACO_TOTAL": {
+        "source_system_id": "DATACO",
+        "history_weeks": 160,
+        "validation_weeks": 12,
+        "champion_model": "Moving_Average_4W",
+        "models": {
+          "Seasonal_Naive": {
+            "mae": 2170.67,
+            "rmse": 2171.79,
+            "wape": 4.5269,
+            "mape": 4.527,
+            "forecast_accuracy": 0.0,
+            "bias": 4.5269
+          },
+          "Moving_Average_4W": {
+            "mae": 0.5,
+            "rmse": 0.5,
+            "wape": 0.001,
+            "mape": 0.001,
+            "forecast_accuracy": 0.999,
+            "bias": 0.0
+          },
+          "Holt_Winters_ETS": {
+            "mae": 405.73,
+            "rmse": 421.22,
+            "wape": 0.8462,
+            "mape": 0.8462,
+            "forecast_accuracy": 0.1538,
+            "bias": -0.8462
+          },
+          "SARIMA": {
+            "mae": 23.38,
+            "rmse": 33.71,
+            "wape": 0.0487,
+            "mape": 0.0488,
+            "forecast_accuracy": 0.9513,
+            "bias": 0.0476
+          },
+          "XGBoost_Lags": {
+            "mae": 15.03,
+            "rmse": 16.07,
+            "wape": 0.0314,
+            "mape": 0.0314,
+            "forecast_accuracy": 0.9686,
+            "bias": 0.0314
+          }
+        }
+      },
+      "OLIST_TOTAL": {
+        "source_system_id": "OLIST",
+        "history_weeks": 103,
+        "validation_weeks": 12,
+        "champion_model": "Moving_Average_4W",
+        "models": {
+          "Seasonal_Naive": {
+            "mae": 727.42,
+            "rmse": 816.78,
+            "wape": 0.4255,
+            "mape": 0.3944,
+            "forecast_accuracy": 0.5745,
+            "bias": -0.4225
+          },
+          "Moving_Average_4W": {
+            "mae": 320.83,
+            "rmse": 399.39,
+            "wape": 0.1877,
+            "mape": 0.2059,
+            "forecast_accuracy": 0.8123,
+            "bias": -0.034
+          },
+          "Holt_Winters_ETS": {
+            "mae": 424.19,
+            "rmse": 480.39,
+            "wape": 0.2482,
+            "mape": 0.2458,
+            "forecast_accuracy": 0.7518,
+            "bias": -0.1634
+          },
+          "SARIMA": {
+            "mae": 327.48,
+            "rmse": 390.14,
+            "wape": 0.1916,
+            "mape": 0.2126,
+            "forecast_accuracy": 0.8084,
+            "bias": -0.0313
+          },
+          "XGBoost_Lags": {
+            "mae": 348.43,
+            "rmse": 428.21,
+            "wape": 0.2038,
+            "mape": 0.2486,
+            "forecast_accuracy": 0.7962,
+            "bias": 0.0769
+          }
+        }
+      }
+    }
+  },
+  "delay_prediction": {
+    "train_rows": 90000,
+    "test_rows": 58143,
+    "split_method": "chronological_holdout",
+    "train_date_range": [
+      "2015-01-01",
+      "2018-01-14"
+    ],
+    "test_date_range": [
+      "2018-01-14",
+      "2018-08-29"
+    ],
+    "positive_rate_test": 0.1001,
+    "leakage_guard_excluded": [
+      "actual_delivery_date",
+      "actual_shipping_days",
+      "delay_days",
+      "delivery_status",
+      "is_late_delivery",
+      "is_on_time",
+      "late_delivery_risk_source",
+      "review_score",
+      "ship_date"
+    ],
+    "models": {
+      "Logistic_Regression": {
+        "precision": 0.8705,
+        "recall": 0.0658,
+        "f1_score": 0.1223,
+        "roc_auc": 0.6349,
+        "pr_auc": 0.2406,
+        "brier_score": 0.084,
+        "confusion_matrix": {
+          "tn": 52264,
+          "fp": 57,
+          "fn": 5439,
+          "tp": 383
+        }
+      },
+      "Random_Forest": {
+        "precision": 0.8497,
+        "recall": 0.067,
+        "f1_score": 0.1242,
+        "roc_auc": 0.6404,
+        "pr_auc": 0.2586,
+        "brier_score": 0.0839,
+        "confusion_matrix": {
+          "tn": 52252,
+          "fp": 69,
+          "fn": 5432,
+          "tp": 390
+        }
+      },
+      "XGBoost": {
+        "precision": 0.6133,
+        "recall": 0.0981,
+        "f1_score": 0.1691,
+        "roc_auc": 0.6423,
+        "pr_auc": 0.2598,
+        "brier_score": 0.0845,
+        "confusion_matrix": {
+          "tn": 51961,
+          "fp": 360,
+          "fn": 5251,
+          "tp": 571
+        }
+      }
+    },
+    "champion_model": "XGBoost",
+    "top_features": [
+      {
+        "feature": "source_system_id_DATACO",
+        "importance": 0.4732
+      },
+      {
+        "feature": "scheduled_shipping_days",
+        "importance": 0.1493
+      },
+      {
+        "feature": "shipping_mode_Standard Class",
+        "importance": 0.1372
+      },
+      {
+        "feature": "shipping_mode_First Class",
+        "importance": 0.0925
+      },
+      {
+        "feature": "shipping_mode_Second Class",
+        "importance": 0.0277
+      },
+      {
+        "feature": "source_system_id_OLIST",
+        "importance": 0.0264
+      },
+      {
+        "feature": "order_hour",
+        "importance": 0.0144
+      },
+      {
+        "feature": "shipping_mode_Same Day",
+        "importance": 0.0097
+      },
+      {
+        "feature": "freight_to_price_ratio",
+        "importance": 0.0069
+      },
+      {
+        "feature": "order_month",
+        "importance": 0.0031
+      },
+      {
+        "feature": "freight_usd",
+        "importance": 0.002
+      },
+      {
+        "feature": "category_name_Bed Bath Table",
+        "importance": 0.002
+      },
+      {
+        "feature": "category_name_Indoor/Outdoor Games",
+        "importance": 0.0019
+      },
+      {
+        "feature": "category_name_Men's Footwear",
+        "importance": 0.0019
+      },
+      {
+        "feature": "category_name_Watches Gifts",
+        "importance": 0.0019
+      }
+    ]
+  },
+  "lead_time_estimation": {
+    "models": {
+      "Ridge": {
+        "mae_days": 2.386,
+        "rmse_days": 3.35,
+        "r2": 0.6744
+      },
+      "RandomForest": {
+        "mae_days": 2.461,
+        "rmse_days": 3.403,
+        "r2": 0.664
+      },
+      "XGBoost": {
+        "mae_days": 2.479,
+        "rmse_days": 3.435,
+        "r2": 0.6575
+      }
+    },
+    "train_rows": 3180,
+    "test_rows": 795,
+    "champion_model": "Ridge"
+  },
+  "cost_forecasting": {
+    "model": "Holt_Linear_ETS",
+    "history_months": 24,
+    "validation_months": 4,
+    "mae_usd": 15953.47,
+    "rmse_usd": 16809.39,
+    "wape": 0.0052,
+    "note": "Forecasts synthetic warehouse + freight operating costs (3 months ahead)."
+  }
+}

@@ -1,0 +1,101 @@
+table DimWarehouse
+	lineageTag: c418d23f-4330-4b15-8605-c71ff023965e
+
+	column warehouse_id
+		dataType: string
+		lineageTag: eb988b33-9894-4715-b268-cde995ed3788
+		summarizeBy: none
+		sourceColumn: warehouse_id
+
+	column warehouse_name
+		dataType: string
+		lineageTag: 36954130-d244-4782-a773-35d967851134
+		summarizeBy: none
+		sourceColumn: warehouse_name
+
+	column city
+		dataType: string
+		lineageTag: ef8b9038-d7a0-45cc-8976-e099b70df374
+		summarizeBy: none
+		sourceColumn: city
+
+	column state
+		dataType: string
+		lineageTag: 91a1a623-6d9b-4101-801f-39326a6ad5fd
+		summarizeBy: none
+		sourceColumn: state
+
+	column country
+		dataType: string
+		lineageTag: 67a21aa3-bb06-4d8d-8525-33ef55ce0155
+		summarizeBy: none
+		sourceColumn: country
+
+	column region
+		dataType: string
+		lineageTag: 648c5a2d-adce-46d3-8e64-1daa8d2a6692
+		summarizeBy: none
+		sourceColumn: region
+
+	column latitude
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 0223c548-6f8a-4c65-a29f-4850d7ccbc45
+		summarizeBy: none
+		sourceColumn: latitude
+
+	column longitude
+		dataType: double
+		formatString: #,0.00
+		lineageTag: aa3a9591-32b0-42ed-b3f7-17503d78229d
+		summarizeBy: none
+		sourceColumn: longitude
+
+	column storage_capacity_units
+		dataType: int64
+		formatString: 0
+		lineageTag: ba4b844b-69e5-47f3-adee-8cdd43ae372a
+		summarizeBy: sum
+		sourceColumn: storage_capacity_units
+
+	column max_daily_throughput
+		dataType: int64
+		formatString: 0
+		lineageTag: b8cacb88-fc76-45ca-adfd-27b2ca00c1e0
+		summarizeBy: sum
+		sourceColumn: max_daily_throughput
+
+	column fixed_monthly_cost_usd
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 980c6efb-ebc5-44c8-9a7a-9c54a4f5e9bf
+		summarizeBy: sum
+		sourceColumn: fixed_monthly_cost_usd
+
+	column automation_tier
+		dataType: string
+		lineageTag: e622cb8f-2e85-485d-a2b1-c2a07addc0df
+		summarizeBy: none
+		sourceColumn: automation_tier
+
+	column source_system_id
+		dataType: string
+		lineageTag: 4f6bd7a4-b774-4dbc-b52f-94de14638996
+		summarizeBy: none
+		sourceColumn: source_system_id
+
+	column is_synthetic
+		dataType: boolean
+		lineageTag: c6f4a37f-009a-4ef5-97be-121f1d18a955
+		summarizeBy: none
+		sourceColumn: is_synthetic
+
+	partition DimWarehouse = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataRoot & "\DimWarehouse.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"warehouse_id", type text}, {"warehouse_name", type text}, {"city", type text}, {"state", type text}, {"country", type text}, {"region", type text}, {"latitude", type number}, {"longitude", type number}, {"storage_capacity_units", Int64.Type}, {"max_daily_throughput", Int64.Type}, {"fixed_monthly_cost_usd", type number}, {"automation_tier", type text}, {"source_system_id", type text}, {"is_synthetic", type logical}})
+				in
+				    Typed

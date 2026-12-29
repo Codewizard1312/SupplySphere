@@ -1,0 +1,69 @@
+table FactInventoryMovements
+	lineageTag: 83392a2e-ec77-4955-b175-c486c0e99dc5
+
+	column movement_id
+		dataType: string
+		lineageTag: 7e243014-dd1d-4b9c-8b26-fa5209a72767
+		summarizeBy: none
+		sourceColumn: movement_id
+
+	column movement_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 740eaeb1-6743-4471-b96e-654f2faf267c
+		summarizeBy: none
+		sourceColumn: movement_date
+
+	column product_key
+		dataType: string
+		lineageTag: 34038a13-b4b5-45d6-8fee-ef9d339763d5
+		summarizeBy: none
+		sourceColumn: product_key
+
+	column warehouse_id
+		dataType: string
+		lineageTag: 72e73cbe-b04a-4d94-bfbb-151f7eda4577
+		summarizeBy: none
+		sourceColumn: warehouse_id
+
+	column movement_type
+		dataType: string
+		lineageTag: a0ae8bd7-fa50-41d9-8938-79526735ef11
+		summarizeBy: none
+		sourceColumn: movement_type
+
+	column quantity
+		dataType: int64
+		formatString: 0
+		lineageTag: 0511a4e7-2db6-4033-9c98-112e8f7fd308
+		summarizeBy: sum
+		sourceColumn: quantity
+
+	column value_usd
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 6bd6a059-45e2-4e98-aab6-13de4f5abe99
+		summarizeBy: sum
+		sourceColumn: value_usd
+
+	column source_system_id
+		dataType: string
+		lineageTag: 45aaff83-f4f9-41f5-8248-f08c3aff8bb2
+		summarizeBy: none
+		sourceColumn: source_system_id
+
+	column is_synthetic
+		dataType: boolean
+		lineageTag: 5cc8164f-66ee-4425-b4f7-62440596d79c
+		summarizeBy: none
+		sourceColumn: is_synthetic
+
+	partition FactInventoryMovements = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataRoot & "\FactInventoryMovements.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"movement_id", type text}, {"movement_date", type date}, {"product_key", type text}, {"warehouse_id", type text}, {"movement_type", type text}, {"quantity", Int64.Type}, {"value_usd", type number}, {"source_system_id", type text}, {"is_synthetic", type logical}})
+				in
+				    Typed

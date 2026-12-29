@@ -1,0 +1,124 @@
+table DimDate
+	dataCategory: Time
+	lineageTag: 9b7ba9ab-fbad-44f0-809f-48d74c265e30
+
+	column date
+		dataType: dateTime
+		isKey
+		formatString: yyyy-mm-dd
+		lineageTag: dcad62a2-37cf-431f-b4ee-5c5ab73cc65c
+		summarizeBy: none
+		sourceColumn: date
+
+	column date_key
+		dataType: int64
+		formatString: 0
+		lineageTag: 155c4530-a6d5-4986-a7bd-ef246bfc0c45
+		summarizeBy: none
+		sourceColumn: date_key
+
+	column year
+		dataType: int64
+		formatString: 0
+		lineageTag: f52245cc-f399-4af2-a185-c8b31972b84b
+		summarizeBy: none
+		sourceColumn: year
+
+	column quarter
+		dataType: int64
+		formatString: 0
+		lineageTag: 5006a569-2925-4ba2-9574-0b7320adc5af
+		summarizeBy: none
+		sourceColumn: quarter
+
+	column quarter_label
+		dataType: string
+		lineageTag: d468c39f-dc0d-48c1-baf3-8ceef3a42299
+		summarizeBy: none
+		sourceColumn: quarter_label
+
+	column month_num
+		dataType: int64
+		formatString: 0
+		lineageTag: 5b575599-a24a-449a-a714-45c257942a41
+		summarizeBy: none
+		sourceColumn: month_num
+
+	column month_name
+		dataType: string
+		lineageTag: 8c3d7b1b-065c-4f31-b9dc-2525a289f0c3
+		summarizeBy: none
+		sourceColumn: month_name
+		sortByColumn: month_num
+
+	column month_short
+		dataType: string
+		lineageTag: d304e349-4932-42e4-af98-814157ad64d0
+		summarizeBy: none
+		sourceColumn: month_short
+		sortByColumn: month_num
+
+	column year_month
+		dataType: string
+		lineageTag: cd9711f2-5ea2-4a1e-b6b6-0372a29e25c2
+		summarizeBy: none
+		sourceColumn: year_month
+		sortByColumn: year_month_sort
+
+	column year_month_sort
+		dataType: int64
+		formatString: 0
+		lineageTag: 31595920-ca91-40ee-833c-12446173ddae
+		summarizeBy: none
+		sourceColumn: year_month_sort
+
+	column week_num
+		dataType: int64
+		formatString: 0
+		lineageTag: 8014d41c-9144-4e16-b404-ecdb5c7efb5c
+		summarizeBy: none
+		sourceColumn: week_num
+
+	column day_of_month
+		dataType: int64
+		formatString: 0
+		lineageTag: c041792b-1f63-490e-979b-2533ffb22424
+		summarizeBy: sum
+		sourceColumn: day_of_month
+
+	column day_of_week
+		dataType: int64
+		formatString: 0
+		lineageTag: ae23818c-f219-4079-8c6a-72ca13d5dabb
+		summarizeBy: sum
+		sourceColumn: day_of_week
+
+	column day_name
+		dataType: string
+		lineageTag: 39d33db7-822e-4004-806e-94cddac000d0
+		summarizeBy: none
+		sourceColumn: day_name
+
+	column is_weekend
+		dataType: int64
+		formatString: 0
+		lineageTag: 4b0fc409-34b9-49c2-b692-e02e02a382fe
+		summarizeBy: sum
+		sourceColumn: is_weekend
+
+	column fiscal_year
+		dataType: int64
+		formatString: 0
+		lineageTag: 6412f9c4-fe6b-4403-a266-33be9025776a
+		summarizeBy: sum
+		sourceColumn: fiscal_year
+
+	partition DimDate = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataRoot & "\DimDate.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"date", type date}, {"date_key", Int64.Type}, {"year", Int64.Type}, {"quarter", Int64.Type}, {"quarter_label", type text}, {"month_num", Int64.Type}, {"month_name", type text}, {"month_short", type text}, {"year_month", type text}, {"year_month_sort", Int64.Type}, {"week_num", Int64.Type}, {"day_of_month", Int64.Type}, {"day_of_week", Int64.Type}, {"day_name", type text}, {"is_weekend", Int64.Type}, {"fiscal_year", Int64.Type}})
+				in
+				    Typed

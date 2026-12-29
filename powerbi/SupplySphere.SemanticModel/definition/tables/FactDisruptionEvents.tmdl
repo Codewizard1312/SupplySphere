@@ -1,0 +1,119 @@
+table FactDisruptionEvents
+	lineageTag: 296230be-1c94-4b44-a94c-50bafdc7d668
+
+	column event_id
+		dataType: string
+		lineageTag: a5e7eb89-9c27-4293-bbbe-0b746e53f564
+		summarizeBy: none
+		sourceColumn: event_id
+
+	column event_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 371cbe0e-45ae-4452-8c1e-4efe78bae25f
+		summarizeBy: none
+		sourceColumn: event_date
+
+	column event_type
+		dataType: string
+		lineageTag: 2b384123-7599-4b32-a842-15d0315a1272
+		summarizeBy: none
+		sourceColumn: event_type
+
+	column risk_category
+		dataType: string
+		lineageTag: d7ad64de-e292-48f7-a6ae-d82f435014e5
+		summarizeBy: none
+		sourceColumn: risk_category
+
+	column supplier_id
+		dataType: string
+		lineageTag: 98c9e069-3157-4fa6-b677-1597ac190d2b
+		summarizeBy: none
+		sourceColumn: supplier_id
+
+	column warehouse_id
+		dataType: string
+		lineageTag: 2ef48578-3e8f-46b7-bd9e-4d8290a6af06
+		summarizeBy: none
+		sourceColumn: warehouse_id
+
+	column country
+		dataType: string
+		lineageTag: 726de19c-789f-4c8d-ace8-546b05df22d5
+		summarizeBy: none
+		sourceColumn: country
+
+	column region
+		dataType: string
+		lineageTag: 23a3b038-859f-4492-b529-d9c07773d0d8
+		summarizeBy: none
+		sourceColumn: region
+
+	column duration_days
+		dataType: int64
+		formatString: 0
+		lineageTag: 61b98aff-f4d4-48f1-bd49-ba8e3138b71f
+		summarizeBy: sum
+		sourceColumn: duration_days
+
+	column probability_score
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 577b9468-c5fd-4107-9816-5289ef7d3016
+		summarizeBy: sum
+		sourceColumn: probability_score
+
+	column impact_score
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 5d788e87-9b14-4cf4-9517-92844bf91dcd
+		summarizeBy: sum
+		sourceColumn: impact_score
+
+	column severity_level
+		dataType: string
+		lineageTag: 4c0a66cc-1f87-49d8-bf72-03c368d52fb2
+		summarizeBy: none
+		sourceColumn: severity_level
+
+	column estimated_financial_exposure_usd
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 20cbc3eb-39b0-48f5-87f4-9f4da2f7d974
+		summarizeBy: sum
+		sourceColumn: estimated_financial_exposure_usd
+
+	column mitigation_status
+		dataType: string
+		lineageTag: 298fe75f-068a-4c08-8f02-5b7356cf1193
+		summarizeBy: none
+		sourceColumn: mitigation_status
+
+	column source_system_id
+		dataType: string
+		lineageTag: a1c20d41-3c77-43ec-a157-76eb248e9e4a
+		summarizeBy: none
+		sourceColumn: source_system_id
+
+	column is_synthetic
+		dataType: boolean
+		lineageTag: db2b0ce6-36d6-43c8-9d02-121399af3cae
+		summarizeBy: none
+		sourceColumn: is_synthetic
+
+	column risk_category_id
+		dataType: string
+		lineageTag: 70c336e1-abec-49b6-a1a6-61578aa07c7a
+		summarizeBy: none
+		sourceColumn: risk_category_id
+
+	partition FactDisruptionEvents = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataRoot & "\FactDisruptionEvents.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"event_id", type text}, {"event_date", type date}, {"event_type", type text}, {"risk_category", type text}, {"supplier_id", type text}, {"warehouse_id", type text}, {"country", type text}, {"region", type text}, {"duration_days", Int64.Type}, {"probability_score", type number}, {"impact_score", type number}, {"severity_level", type text}, {"estimated_financial_exposure_usd", type number}, {"mitigation_status", type text}, {"source_system_id", type text}, {"is_synthetic", type logical}, {"risk_category_id", type text}})
+				in
+				    Typed

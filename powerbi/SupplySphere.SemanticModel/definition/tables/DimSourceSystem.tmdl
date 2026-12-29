@@ -1,0 +1,42 @@
+table DimSourceSystem
+	lineageTag: 63d7c3e2-9ae0-4413-a2a3-8e0878eaf954
+
+	column source_system_id
+		dataType: string
+		lineageTag: 1ec85061-0a17-4ae4-80fc-efdd17e2e172
+		summarizeBy: none
+		sourceColumn: source_system_id
+
+	column source_system_name
+		dataType: string
+		lineageTag: 451ed8bb-44ad-459f-b2d0-5bcfe70b6ffe
+		summarizeBy: none
+		sourceColumn: source_system_name
+
+	column data_origin_type
+		dataType: string
+		lineageTag: 6001eb14-14a5-4434-a458-0ab90e80884c
+		summarizeBy: none
+		sourceColumn: data_origin_type
+
+	column native_currency
+		dataType: string
+		lineageTag: bc3c7757-ab8c-45c4-ac3f-0ed1c18ff9f9
+		summarizeBy: none
+		sourceColumn: native_currency
+
+	column is_synthetic
+		dataType: boolean
+		lineageTag: f0e4dad4-df02-4276-80f9-d5fecd5ae5f6
+		summarizeBy: none
+		sourceColumn: is_synthetic
+
+	partition DimSourceSystem = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataRoot & "\DimSourceSystem.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"source_system_id", type text}, {"source_system_name", type text}, {"data_origin_type", type text}, {"native_currency", type text}, {"is_synthetic", type logical}})
+				in
+				    Typed

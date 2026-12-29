@@ -1,0 +1,878 @@
+table _Measures
+	lineageTag: 61d4687d-6ee5-4492-bbc1-1b3bc7a6cb46
+
+	/// Total net order revenue (USD display basis).
+	measure 'Total Revenue' = SUM(FactOrders[net_revenue_usd])
+		formatString: $#,0
+		displayFolder: 01 Executive KPIs
+		lineageTag: b204fb87-1b63-4d07-a48e-11939a6a52a5
+
+	/// Gross sales before order discounts.
+	measure 'Gross Sales' = SUM(FactOrders[gross_sales_usd])
+		formatString: $#,0
+		displayFolder: 01 Executive KPIs
+		lineageTag: ee408e2d-086e-4b8c-a413-03ec50dc5c5a
+
+	/// Unique customer orders.
+	measure 'Total Orders' = DISTINCTCOUNT(FactOrders[order_key])
+		formatString: #,0
+		displayFolder: 01 Executive KPIs
+		lineageTag: 6576b704-0940-457a-954c-f406e33c9fcf
+
+	/// Total item units ordered.
+	measure 'Total Units Sold' = SUM(FactOrders[total_quantity])
+		formatString: #,0
+		displayFolder: 01 Executive KPIs
+		lineageTag: a883a812-7ada-41f1-99c0-3834e25846d3
+
+	/// Order profit (DataCo reported; Olist modeled proxy).
+	measure 'Gross Profit' = SUM(FactOrders[profit_usd])
+		formatString: $#,0
+		displayFolder: 01 Executive KPIs
+		lineageTag: cc8c50cf-dd26-4dcb-a696-7273551cddf2
+
+	/// Gross profit as % of net revenue.
+	measure 'Profit Margin %' = DIVIDE([Gross Profit], [Total Revenue], 0)
+		formatString: 0.0%
+		displayFolder: 01 Executive KPIs
+		lineageTag: 5de1df57-d095-4445-a646-1e6f2669f3c5
+
+	/// Total order discounts in USD.
+	measure 'Total Discounts' = SUM(FactOrders[discount_usd])
+		formatString: $#,0
+		displayFolder: 01 Executive KPIs
+		lineageTag: 43d743ae-f86d-4415-8392-540773eca9d4
+
+	/// Average net revenue per unique order.
+	measure 'Avg Order Value' = DIVIDE([Total Revenue], [Total Orders], 0)
+		formatString: $#,0.00
+		displayFolder: 01 Executive KPIs
+		lineageTag: f5e97a40-16f7-4e5c-8aea-5f7f7cc51273
+
+	/// Year-to-date cumulative revenue.
+	measure 'Revenue YTD' = TOTALYTD([Total Revenue], DimDate[date])
+		formatString: $#,0
+		displayFolder: 01 Executive KPIs
+		lineageTag: 5ae5590d-f35c-42b1-a637-1aacd39f9442
+
+	/// Prior-year revenue for same period.
+	measure 'Revenue Previous Year' = CALCULATE([Total Revenue], SAMEPERIODLASTYEAR(DimDate[date]))
+		formatString: $#,0
+		displayFolder: 01 Executive KPIs
+		lineageTag: da508fc0-b8bb-4002-a799-07accb6de215
+
+	/// Year-over-year revenue growth %.
+	measure 'Revenue YoY Growth %' = VAR _py = [Revenue Previous Year] RETURN IF(NOT ISBLANK(_py) && _py <> 0, DIVIDE([Total Revenue] - _py, ABS(_py), 0), BLANK())
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: 01 Executive KPIs
+		lineageTag: e85c2fd9-97f6-4a7d-880f-3be1b5b094f1
+
+	/// Month-over-month revenue growth %.
+	measure 'Revenue MoM Growth %' = VAR _pm = CALCULATE([Total Revenue], DATEADD(DimDate[date], -1, MONTH)) RETURN IF(NOT ISBLANK(_pm) && _pm <> 0, DIVIDE([Total Revenue] - _pm, ABS(_pm), 0), BLANK())
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: 01 Executive KPIs
+		lineageTag: 716a65a1-6293-492a-8c8b-0b50ff45f9f7
+
+	/// Orders with recorded delivery duration.
+	measure 'Delivered Orders' = CALCULATE(DISTINCTCOUNT(FactOrders[order_key]), NOT ISBLANK(FactOrders[actual_shipping_days]))
+		formatString: #,0
+		displayFolder: 01 Executive KPIs
+		lineageTag: 620e3173-aec6-4a07-8c53-32abeee97f4f
+
+	/// Share of delivered orders on time.
+	measure 'On-Time Delivery Rate' = DIVIDE(CALCULATE(DISTINCTCOUNT(FactOrders[order_key]), FactOrders[is_on_time] = 1, NOT ISBLANK(FactOrders[actual_shipping_days])), [Delivered Orders], 0)
+		formatString: 0.0%
+		displayFolder: 01 Executive KPIs
+		lineageTag: b1222c3d-be50-4468-9357-97786a537e0b
+
+	/// On-time, non-cancelled, review>=4 where available.
+	measure 'Perfect Order Rate' = DIVIDE(CALCULATE(DISTINCTCOUNT(FactOrders[order_key]), FactOrders[is_perfect_order] = 1, NOT ISBLANK(FactOrders[actual_shipping_days])), [Delivered Orders], 0)
+		formatString: 0.0%
+		displayFolder: 01 Executive KPIs
+		lineageTag: 9115786a-c77b-4b16-ad0c-0630d2b154d4
+
+	/// Synthetic supplier On-Time In-Full PO rate.
+	measure 'OTIF Rate (PO)' = VAR _c = CALCULATE(COUNTROWS(FactProcurement), FactProcurement[po_status] = "Completed") RETURN DIVIDE(CALCULATE(COUNTROWS(FactProcurement), FactProcurement[po_status] = "Completed", FactProcurement[on_time_flag] = 1, FactProcurement[in_full_flag] = 1), _c, 0)
+		formatString: 0.0%
+		displayFolder: 01 Executive KPIs
+		lineageTag: c2cb9433-e670-43da-8bb9-c9c4b2f6846f
+
+	/// Orders evaluated via inactive Ship Date link.
+	measure 'Orders by Ship Date' = CALCULATE([Total Orders], USERELATIONSHIP(FactOrders[ship_date], DimDate[date]))
+		formatString: #,0
+		displayFolder: 01 Executive KPIs
+		lineageTag: 02c00d47-ed09-4b6d-bf0a-c973ce0398be
+
+	/// Orders evaluated via inactive Promised Date link.
+	measure 'Orders by Promised Date' = CALCULATE([Total Orders], USERELATIONSHIP(FactOrders[promised_delivery_date], DimDate[date]))
+		formatString: #,0
+		displayFolder: 01 Executive KPIs
+		lineageTag: 2c507d67-114a-4e62-b151-9a5e2dd9f977
+
+	/// Orders evaluated via inactive Delivery Date link.
+	measure 'Orders by Delivery Date' = CALCULATE([Total Orders], USERELATIONSHIP(FactOrders[actual_delivery_date], DimDate[date]))
+		formatString: #,0
+		displayFolder: 01 Executive KPIs
+		lineageTag: 03ccfcb3-5986-413f-8755-b18dcf4c438f
+
+	/// Running total revenue over selected dates.
+	measure 'Cumulative Revenue' = CALCULATE([Total Revenue], FILTER(ALLSELECTED(DimDate[date]), DimDate[date] <= MAX(DimDate[date])))
+		formatString: $#,0
+		displayFolder: 01 Executive KPIs
+		lineageTag: 58b344d5-a6a1-4cf8-8b7c-42aec3f4064c
+
+	/// Active suppliers in synthetic network.
+	measure 'Active Suppliers' = DISTINCTCOUNT(DimSupplier[supplier_id])
+		formatString: #,0
+		displayFolder: 02 Supplier Performance
+		lineageTag: 7582a0b5-b3cc-47cf-a8ef-a465154b84d2
+
+	/// Average supplier on-time delivery rate.
+	measure 'Supplier OTD Rate' = AVERAGE(FactSupplierRisk[otd_rate])
+		formatString: 0.0%
+		displayFolder: 02 Supplier Performance
+		lineageTag: bfaac36a-2327-4b26-9f90-07106d7e1677
+
+	/// Average supplier in-full rate.
+	measure 'Supplier In-Full Rate' = AVERAGE(FactSupplierRisk[in_full_rate])
+		formatString: 0.0%
+		displayFolder: 02 Supplier Performance
+		lineageTag: 4e09ab22-3f17-4830-9470-6c0445af239a
+
+	/// Average supplier defect ratio.
+	measure 'Supplier Defect Rate' = AVERAGE(FactSupplierRisk[defect_rate])
+		formatString: 0.00%
+		displayFolder: 02 Supplier Performance
+		lineageTag: 94542203-1bd6-4a4b-8484-245bb9b68ebc
+
+	/// Mean actual supplier lead time (days).
+	measure 'Avg Supplier Lead Time' = AVERAGE(FactSupplierRisk[avg_lead_time_days])
+		formatString: 0.0" d"
+		displayFolder: 02 Supplier Performance
+		lineageTag: 9c84d5ee-5448-4588-8dfb-e6f817e63337
+
+	/// Mean lead-time coefficient of variation.
+	measure 'Avg Lead Time CV' = AVERAGE(FactSupplierRisk[lead_time_cv])
+		formatString: 0.00
+		displayFolder: 02 Supplier Performance
+		lineageTag: 9e316b76-8e39-4e5e-a853-344a39bf820b
+
+	/// Average contract compliance rate.
+	measure 'Supplier Compliance Rate' = AVERAGE(FactSupplierRisk[contract_compliance_rate])
+		formatString: 0.0%
+		displayFolder: 02 Supplier Performance
+		lineageTag: 5a06f176-9eb9-4278-8f95-dd1617338711
+
+	/// Suppliers scored High or Critical (>=50).
+	measure 'High-Risk Suppliers' = CALCULATE(DISTINCTCOUNT(FactSupplierRisk[supplier_id]), FactSupplierRisk[risk_tier] IN {"High", "Critical"})
+		formatString: #,0
+		displayFolder: 02 Supplier Performance
+		lineageTag: b42b6046-9074-4683-98ce-4526b48245c6
+
+	/// Suppliers scored Critical (>=75).
+	measure 'Critical Suppliers' = CALCULATE(DISTINCTCOUNT(FactSupplierRisk[supplier_id]), FactSupplierRisk[risk_tier] = "Critical")
+		formatString: #,0
+		displayFolder: 02 Supplier Performance
+		lineageTag: c091b4f2-612c-40e7-b44a-37d0073994b0
+
+	/// Mean weighted heuristic risk score (0-100).
+	measure 'Supplier Risk Index' = AVERAGE(FactSupplierRisk[supplier_risk_score])
+		formatString: 0.0
+		displayFolder: 02 Supplier Performance
+		lineageTag: bd7864ae-9178-4fe2-ac73-39767bb9187c
+
+	/// Spend-weighted supplier risk index.
+	measure 'Supplier Weighted Risk' = DIVIDE(SUMX(FactSupplierRisk, FactSupplierRisk[supplier_risk_score] * FactSupplierRisk[total_spend_usd]), SUM(FactSupplierRisk[total_spend_usd]), 0)
+		formatString: 0.0
+		displayFolder: 02 Supplier Performance
+		lineageTag: 8d1bb0e3-b52a-47b7-a437-001d213bee5f
+
+	/// Spend share in top 12 suppliers (~10%).
+	measure 'Supplier Spend Concentration Top 10%' = VAR _all = CALCULATE(SUM(FactSupplierRisk[total_spend_usd]), ALLSELECTED(DimSupplier)) VAR _top = CALCULATE(SUM(FactSupplierRisk[total_spend_usd]), TOPN(12, ALLSELECTED(DimSupplier), CALCULATE(SUM(FactSupplierRisk[total_spend_usd])), DESC)) RETURN DIVIDE(_top, _all, 0)
+		formatString: 0.0%
+		displayFolder: 02 Supplier Performance
+		lineageTag: af81371b-4b06-447d-a4ef-10ec61043610
+
+	/// Mean inbound lot inspection pass rate.
+	measure 'Supplier Quality Pass Rate' = AVERAGE(FactSupplierRisk[pass_rate])
+		formatString: 0.0%
+		displayFolder: 02 Supplier Performance
+		lineageTag: f6d83643-6984-4f43-be29-bbfc703617e0
+
+	/// Supplier share of total spend.
+	measure 'Supplier Spend Share' = DIVIDE(SUM(FactSupplierRisk[total_spend_usd]), CALCULATE(SUM(FactSupplierRisk[total_spend_usd]), ALLSELECTED(DimSupplier)), 0)
+		formatString: 0.0%
+		displayFolder: 02 Supplier Performance
+		lineageTag: 3948eca4-dd3c-4346-b4ad-ceefc163fc5c
+
+	/// Latest closing inventory value.
+	measure 'Inventory Value' = VAR _m = MAX(FactInventorySnapshots[snapshot_date]) RETURN CALCULATE(SUM(FactInventorySnapshots[inventory_value_usd]), FactInventorySnapshots[snapshot_date] = _m)
+		formatString: $#,0
+		displayFolder: 03 Inventory Optimization
+		lineageTag: 7216e5ec-ef32-4e68-ae3a-7d9405ffe6d5
+
+	/// Latest closing on-hand units.
+	measure 'Available Stock Units' = VAR _m = MAX(FactInventorySnapshots[snapshot_date]) RETURN CALCULATE(SUM(FactInventorySnapshots[closing_qty]), FactInventorySnapshots[snapshot_date] = _m)
+		formatString: #,0
+		displayFolder: 03 Inventory Optimization
+		lineageTag: 876ad613-6a71-46ab-be99-ea938861777c
+
+	/// Cumulative SKU demand units.
+	measure 'Inventory Demand Units' = SUM(FactInventorySnapshots[demand_qty])
+		formatString: #,0
+		displayFolder: 03 Inventory Optimization
+		lineageTag: 1f34cc1c-0518-4a8d-b450-0704ce66cca6
+
+	/// Total unfulfilled units from stockouts.
+	measure 'Stockout Units' = SUM(FactInventorySnapshots[stockout_units])
+		formatString: #,0
+		displayFolder: 03 Inventory Optimization
+		lineageTag: 4f5a3dc3-7ed5-4308-89b2-983f6a6da624
+
+	/// Stockout units / total demand units.
+	measure 'Stockout Rate' = DIVIDE([Stockout Units], [Inventory Demand Units], 0)
+		formatString: 0.0%
+		displayFolder: 03 Inventory Optimization
+		lineageTag: 8e4e338e-aa52-4048-8675-2a3da6af2ff5
+
+	/// Estimated holding cost (22%/yr proxy).
+	measure 'Inventory Carrying Cost' = SUM(FactInventorySnapshots[carrying_cost_usd])
+		formatString: $#,0
+		displayFolder: 03 Inventory Optimization
+		lineageTag: 6c5e3b30-f1dc-4d95-8ec4-53c4c73df990
+
+	/// Average monthly inventory valuation.
+	measure 'Avg Inventory Value' = AVERAGEX(VALUES(FactInventorySnapshots[snapshot_date]), CALCULATE(SUM(FactInventorySnapshots[inventory_value_usd])))
+		formatString: $#,0
+		displayFolder: 03 Inventory Optimization
+		lineageTag: ac27d40c-7c20-422c-ab0a-199d61eac396
+
+	/// Cost of shipped inventory units.
+	measure 'Inventory COGS Proxy' = SUMX(FactInventorySnapshots, FactInventorySnapshots[shipped_qty] * FactInventorySnapshots[unit_cost_usd])
+		formatString: $#,0
+		displayFolder: 03 Inventory Optimization
+		lineageTag: b0badc2f-c3cd-4b86-bb51-d4a5ae5e44c9
+
+	/// Annualized inventory turns.
+	measure 'Inventory Turnover' = VAR _mo = DISTINCTCOUNT(FactInventorySnapshots[snapshot_date]) RETURN DIVIDE(DIVIDE([Inventory COGS Proxy] * 12, _mo, 0), [Avg Inventory Value], 0)
+		formatString: 0.00"x"
+		displayFolder: 03 Inventory Optimization
+		lineageTag: 57734e8a-9d86-41fb-861e-9268a2094611
+
+	/// Average days stock held.
+	measure 'Days Inventory Outstanding' = DIVIDE(365, [Inventory Turnover], 0)
+		formatString: 0" d"
+		displayFolder: 03 Inventory Optimization
+		lineageTag: 01d42b04-8f94-4f9f-8907-c4f482035d6a
+
+	/// Value of dead-stock candidate SKUs.
+	measure 'Dead Stock Value' = VAR _m = MAX(FactInventorySnapshots[snapshot_date]) RETURN CALCULATE(SUM(FactInventorySnapshots[inventory_value_usd]), FactInventorySnapshots[snapshot_date] = _m, FactInventorySnapshots[is_dead_stock_candidate] = TRUE())
+		formatString: $#,0
+		displayFolder: 03 Inventory Optimization
+		lineageTag: 9d7f0724-dc4a-40b6-aca5-d5d5b6021614
+
+	/// Stock exceeding ROP + EOQ.
+	measure 'Excess Inventory Value' = VAR _m = MAX(FactInventorySnapshots[snapshot_date]) RETURN CALCULATE(SUMX(FactInventorySnapshots, MAX(0, FactInventorySnapshots[closing_qty] - FactInventorySnapshots[reorder_point_qty] - FactInventorySnapshots[eoq_qty]) * FactInventorySnapshots[unit_cost_usd]), FactInventorySnapshots[snapshot_date] = _m)
+		formatString: $#,0
+		displayFolder: 03 Inventory Optimization
+		lineageTag: 78d5a225-7681-4024-b3af-81e1e4beb152
+
+	/// SKU-warehouse pairs at/below ROP.
+	measure 'Reorder Alerts' = VAR _m = MAX(FactInventorySnapshots[snapshot_date]) RETURN CALCULATE(SUM(FactInventorySnapshots[reorder_alert_flag]), FactInventorySnapshots[snapshot_date] = _m)
+		formatString: #,0
+		displayFolder: 03 Inventory Optimization
+		lineageTag: 7a51d4db-f96b-44d4-809d-25470e84bbfe
+
+	/// Aggregate safety stock (95% CSL).
+	measure 'Total Safety Stock Units' = VAR _m = MAX(FactInventorySnapshots[snapshot_date]) RETURN CALCULATE(SUM(FactInventorySnapshots[safety_stock_qty]), FactInventorySnapshots[snapshot_date] = _m)
+		formatString: #,0
+		displayFolder: 03 Inventory Optimization
+		lineageTag: 884016f8-f01e-4dd7-a9aa-85de2d6e1a8a
+
+	/// Average Economic Order Quantity.
+	measure 'Avg EOQ Units' = AVERAGE(FactInventorySnapshots[eoq_qty])
+		formatString: #,0
+		displayFolder: 03 Inventory Optimization
+		lineageTag: 7abd5270-63eb-44b9-a8b3-b41c73764d5b
+
+	/// Mean lead-time stockout probability.
+	measure 'Avg Stockout Probability' = VAR _m = MAX(FactInventorySnapshots[snapshot_date]) RETURN CALCULATE(AVERAGE(FactInventorySnapshots[stockout_probability]), FactInventorySnapshots[snapshot_date] = _m)
+		formatString: 0.0%
+		displayFolder: 03 Inventory Optimization
+		lineageTag: 45c369b7-db2a-48c3-9da0-1f606f8c530b
+
+	/// Calculated replenishment suggestion.
+	measure 'Recommended Order Qty' = VAR _m = MAX(FactInventorySnapshots[snapshot_date]) RETURN CALCULATE(SUM(FactInventorySnapshots[recommended_order_qty]), FactInventorySnapshots[snapshot_date] = _m)
+		formatString: #,0
+		displayFolder: 03 Inventory Optimization
+		lineageTag: a0446087-4615-4851-ba7d-7b70be702c44
+
+	/// Mean stock age in days.
+	measure 'Avg Inventory Age Days' = VAR _m = MAX(FactInventorySnapshots[snapshot_date]) RETURN CALCULATE(AVERAGE(FactInventorySnapshots[avg_inventory_age_days]), FactInventorySnapshots[snapshot_date] = _m)
+		formatString: 0" d"
+		displayFolder: 03 Inventory Optimization
+		lineageTag: 553cfd65-5a0b-4bfb-9c32-56d7361615af
+
+	/// Inbound receipt units.
+	measure 'Inbound Units (Movements)' = CALCULATE(SUM(FactInventoryMovements[quantity]), FactInventoryMovements[quantity] > 0)
+		formatString: #,0
+		displayFolder: 03 Inventory Optimization
+		lineageTag: e095e095-fed6-449e-87c0-33f799299d6d
+
+	/// Outbound fulfillment units.
+	measure 'Outbound Units (Movements)' = ABS(CALCULATE(SUM(FactInventoryMovements[quantity]), FactInventoryMovements[quantity] < 0))
+		formatString: #,0
+		displayFolder: 03 Inventory Optimization
+		lineageTag: fffd3145-3012-4cda-9720-dd80e9ea5987
+
+	/// Active synthetic hubs.
+	measure 'Active Warehouses' = DISTINCTCOUNT(DimWarehouse[warehouse_id])
+		formatString: #,0
+		displayFolder: 04 Warehouse Analytics
+		lineageTag: 663d92b4-2863-48ee-a9d4-560d805ad84a
+
+	/// Total storage unit capacity.
+	measure 'Storage Capacity' = SUM(DimWarehouse[storage_capacity_units])
+		formatString: #,0
+		displayFolder: 04 Warehouse Analytics
+		lineageTag: 35ab6391-c92c-4fc9-9d1b-ae9be396f8e2
+
+	/// Average stored units.
+	measure 'Avg Stored Units' = AVERAGE(FactWarehouseOperations[stored_units])
+		formatString: #,0
+		displayFolder: 04 Warehouse Analytics
+		lineageTag: 75387b91-1ea5-4a11-8915-3ccb13c10062
+
+	/// Average capacity utilization %.
+	measure 'Warehouse Utilization' = AVERAGE(FactWarehouseOperations[utilization_rate])
+		formatString: 0.0%
+		displayFolder: 04 Warehouse Analytics
+		lineageTag: 7925858c-1567-4b6a-a26b-0ccd18b76807
+
+	/// Average order picking accuracy.
+	measure 'Picking Accuracy' = AVERAGE(FactWarehouseOperations[picking_accuracy_rate])
+		formatString: 0.00%
+		displayFolder: 04 Warehouse Analytics
+		lineageTag: b4bdf578-ed6f-4586-be8e-11d94d86d969
+
+	/// Average order processing time (hrs).
+	measure 'Avg Processing Hours' = AVERAGE(FactWarehouseOperations[avg_processing_hours])
+		formatString: 0.0" h"
+		displayFolder: 04 Warehouse Analytics
+		lineageTag: 89922f09-4487-481a-aed4-6734eb37ca07
+
+	/// Total outbound units shipped.
+	measure 'Warehouse Throughput' = SUM(FactWarehouseOperations[outbound_units])
+		formatString: #,0
+		displayFolder: 04 Warehouse Analytics
+		lineageTag: d0b0658b-b6af-4a92-896c-e778da5acbdb
+
+	/// Total inbound units received.
+	measure 'Warehouse Inbound Units' = SUM(FactWarehouseOperations[inbound_units])
+		formatString: #,0
+		displayFolder: 04 Warehouse Analytics
+		lineageTag: b743934b-e4bd-4a33-aadb-861e7784261e
+
+	/// Total orders processed.
+	measure 'Warehouse Orders Processed' = SUM(FactWarehouseOperations[orders_processed])
+		formatString: #,0
+		displayFolder: 04 Warehouse Analytics
+		lineageTag: a8fe14c6-9955-422c-8509-36619b2e38a6
+
+	/// Total synthetic warehouse cost.
+	measure 'Total Warehouse Cost' = SUM(FactWarehouseOperations[total_warehouse_cost_usd])
+		formatString: $#,0
+		displayFolder: 04 Warehouse Analytics
+		lineageTag: d7b39ce2-0a77-489e-ac00-1e6fea313fa3
+
+	/// Warehouse cost per order.
+	measure 'Warehouse Cost per Order' = DIVIDE([Total Warehouse Cost], [Warehouse Orders Processed], 0)
+		formatString: $#,0.00
+		displayFolder: 04 Warehouse Analytics
+		lineageTag: 1f509f73-acc9-4381-9b4d-6821b63f20b2
+
+	/// On-time warehouse fulfillment rate.
+	measure 'Warehouse Fulfillment Rate' = DIVIDE(SUM(FactWarehouseOperations[orders_fulfilled_on_time]), [Warehouse Orders Processed], 0)
+		formatString: 0.0%
+		displayFolder: 04 Warehouse Analytics
+		lineageTag: 8ae0666b-87af-41b9-98f5-1dc8574769d6
+
+	/// Total shipments.
+	measure 'Total Shipments' = DISTINCTCOUNT(FactShipments[shipment_id])
+		formatString: #,0
+		displayFolder: 05 Logistics & Transport
+		lineageTag: 09202b7f-6890-4572-918b-08f841f59480
+
+	/// Total freight cost (Olist actual; DataCo est.).
+	measure 'Total Freight Cost' = SUM(FactShipments[freight_usd])
+		formatString: $#,0
+		displayFolder: 05 Logistics & Transport
+		lineageTag: 82b13ecb-635a-4255-b2a5-d4b62caaa9e2
+
+	/// Freight cost per shipment.
+	measure 'Cost per Shipment' = DIVIDE([Total Freight Cost], [Total Shipments], 0)
+		formatString: $#,0.00
+		displayFolder: 05 Logistics & Transport
+		lineageTag: 47106094-3cae-444f-b579-a0c39a931d2d
+
+	/// Average actual transit duration.
+	measure 'Avg Transit Time' = AVERAGE(FactShipments[actual_shipping_days])
+		formatString: 0.0" d"
+		displayFolder: 05 Logistics & Transport
+		lineageTag: 7821ab13-114b-4166-aa22-955f79c40264
+
+	/// On-time shipment share.
+	measure 'On-Time Shipment Rate' = DIVIDE(CALCULATE(COUNTROWS(FactShipments), FactShipments[is_on_time] = 1, NOT ISBLANK(FactShipments[actual_shipping_days])), CALCULATE(COUNTROWS(FactShipments), NOT ISBLANK(FactShipments[actual_shipping_days])), 0)
+		formatString: 0.0%
+		displayFolder: 05 Logistics & Transport
+		lineageTag: 938b7cf1-497f-46ee-8c76-709662c87b8c
+
+	/// Count of late shipments.
+	measure 'Delayed Shipments' = CALCULATE(COUNTROWS(FactShipments), FactShipments[is_late_delivery] = 1)
+		formatString: #,0
+		displayFolder: 05 Logistics & Transport
+		lineageTag: 8d058b05-f652-4822-9cef-7a2708a475d4
+
+	/// Share of delivered shipments delayed.
+	measure 'Late Delivery Rate' = DIVIDE([Delayed Shipments], CALCULATE(COUNTROWS(FactShipments), NOT ISBLANK(FactShipments[actual_shipping_days])), 0)
+		formatString: 0.0%
+		displayFolder: 05 Logistics & Transport
+		lineageTag: f4410198-b208-432a-a061-1421e03545b6
+
+	/// Mean days late for delayed shipments.
+	measure 'Avg Delay Days' = CALCULATE(AVERAGE(FactShipments[delay_days]), FactShipments[is_late_delivery] = 1)
+		formatString: 0.0" d"
+		displayFolder: 05 Logistics & Transport
+		lineageTag: 68aae8d4-1959-437e-8197-cf8f5e1dccfd
+
+	/// Modeled CO2e emissions (kg).
+	measure 'Estimated Carbon Emissions (kg)' = SUM(FactShipments[estimated_co2_kg])
+		formatString: #,0
+		displayFolder: 05 Logistics & Transport
+		lineageTag: c489f2a5-aeba-439b-b663-79b886982522
+
+	/// Freight relative to revenue.
+	measure 'Freight % of Revenue' = DIVIDE([Total Freight Cost], [Total Revenue], 0)
+		formatString: 0.0%
+		displayFolder: 05 Logistics & Transport
+		lineageTag: d24eb16b-a43d-4ea8-80fb-04664bb24df0
+
+	/// Mean estimated route distance.
+	measure 'Avg Est Route Distance (km)' = AVERAGE(FactShipments[estimated_distance_km])
+		formatString: #,0" km"
+		displayFolder: 05 Logistics & Transport
+		lineageTag: 3d6b8dce-d549-4a79-8269-c53a39f293cc
+
+	/// Total actual PO spend (synthetic).
+	measure 'Total Procurement Spend' = SUM(FactProcurement[total_po_value_usd])
+		formatString: $#,0
+		displayFolder: 06 Procurement Intelligence
+		lineageTag: 388c57ec-fe7a-4c57-80a9-b39a68c42dd7
+
+	/// Baseline standard PO value.
+	measure 'Standard PO Value' = SUM(FactProcurement[standard_po_value_usd])
+		formatString: $#,0
+		displayFolder: 06 Procurement Intelligence
+		lineageTag: a333d732-8ed4-440b-a8f6-dc4d3b20001c
+
+	/// Total purchase orders.
+	measure 'Purchase Orders' = DISTINCTCOUNT(FactProcurement[po_id])
+		formatString: #,0
+		displayFolder: 06 Procurement Intelligence
+		lineageTag: ef0a667c-94b7-4022-a1b0-620c67247fe4
+
+	/// Average spend per PO.
+	measure 'Avg PO Value' = DIVIDE([Total Procurement Spend], [Purchase Orders], 0)
+		formatString: $#,0
+		displayFolder: 06 Procurement Intelligence
+		lineageTag: 7efdbbd5-acb9-4cff-acc5-e911d959afeb
+
+	/// Actual minus standard PO spend.
+	measure 'Purchase Price Variance' = SUM(FactProcurement[ppv_usd])
+		formatString: +$#,0;-$#,0;$0
+		displayFolder: 06 Procurement Intelligence
+		lineageTag: 3a88f14e-594d-48b1-ad27-eb65226d4d4f
+
+	/// PPV as % of standard value.
+	measure 'PPV %' = DIVIDE([Purchase Price Variance], [Standard PO Value], 0)
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: 06 Procurement Intelligence
+		lineageTag: 5a24752a-8728-4d71-adc0-2b81ab7b5ad7
+
+	/// Favorable variance savings.
+	measure 'Procurement Savings' = MAX(0, -[Purchase Price Variance])
+		formatString: $#,0
+		displayFolder: 06 Procurement Intelligence
+		lineageTag: 2eb320dd-b7b7-4c87-9600-2eb8d5f9f06f
+
+	/// Share of POs under contract.
+	measure 'Contract Compliance %' = DIVIDE(CALCULATE(COUNTROWS(FactProcurement), FactProcurement[is_contract_compliant] = TRUE()), COUNTROWS(FactProcurement), 0)
+		formatString: 0.0%
+		displayFolder: 06 Procurement Intelligence
+		lineageTag: deb091de-bd3c-4bca-ac39-5c63963d9f74
+
+	/// Off-contract PO spend.
+	measure 'Maverick Spend' = CALCULATE(SUM(FactProcurement[total_po_value_usd]), FactProcurement[is_maverick_spend] = TRUE())
+		formatString: $#,0
+		displayFolder: 06 Procurement Intelligence
+		lineageTag: eea6bd1e-f98d-4166-a22b-69cee6e222e9
+
+	/// Off-contract share of spend.
+	measure 'Maverick Spend %' = DIVIDE([Maverick Spend], [Total Procurement Spend], 0)
+		formatString: 0.0%
+		displayFolder: 06 Procurement Intelligence
+		lineageTag: 0a226aea-38f4-4be5-a834-c49486e19c88
+
+	/// ML-predicted PO lead time.
+	measure 'Avg Predicted Lead Time' = AVERAGE(FactProcurement[predicted_lead_time_days])
+		formatString: 0.0" d"
+		displayFolder: 06 Procurement Intelligence
+		lineageTag: a03c1173-9b37-4baf-b414-e5b2df94a409
+
+	/// Observed historical weekly demand.
+	measure 'Historical Demand' = CALCULATE(SUM(FactDemandForecast[actual_demand]), FactDemandForecast[record_type] = "Actual")
+		formatString: #,0
+		displayFolder: 07 Demand Forecasting
+		lineageTag: 38ebfdf6-195a-4502-bba5-9e755bf833bc
+
+	/// Total forecasted unit demand.
+	measure 'Forecast Demand' = CALCULATE(SUM(FactDemandForecast[forecast_demand]), FactDemandForecast[record_type] = "Forecast")
+		formatString: #,0
+		displayFolder: 07 Demand Forecasting
+		lineageTag: d9aa0ee4-ea54-4cd1-88cf-258f3d49014a
+
+	/// 30-day demand forecast.
+	measure 'Forecast Demand 30D' = CALCULATE(SUM(FactDemandForecast[forecast_demand]), FactDemandForecast[horizon_days] = 30)
+		formatString: #,0
+		displayFolder: 07 Demand Forecasting
+		lineageTag: 8119ab17-e359-4ac4-9172-f96bcfe84999
+
+	/// 60-day cumulative forecast.
+	measure 'Forecast Demand 60D' = CALCULATE(SUM(FactDemandForecast[forecast_demand]), FactDemandForecast[horizon_days] IN {30, 60})
+		formatString: #,0
+		displayFolder: 07 Demand Forecasting
+		lineageTag: 09bcd9c2-cdeb-42d0-9f92-1221f15d9aa3
+
+	/// 90-day cumulative forecast.
+	measure 'Forecast Demand 90D' = CALCULATE(SUM(FactDemandForecast[forecast_demand]), FactDemandForecast[horizon_days] IN {30, 60, 90})
+		formatString: #,0
+		displayFolder: 07 Demand Forecasting
+		lineageTag: f2353146-8d19-4c83-bda2-7f3ce8a80d84
+
+	/// Validation accuracy (1 - WAPE).
+	measure 'Forecast Accuracy %' = AVERAGE(FactDemandForecast[forecast_accuracy])
+		formatString: 0.0%
+		displayFolder: 07 Demand Forecasting
+		lineageTag: af4bb0ab-427e-46a2-8d65-6d7d6cd626c8
+
+	/// Chronological holdout WAPE.
+	measure 'Forecast WAPE %' = AVERAGE(FactDemandForecast[validation_wape])
+		formatString: 0.0%
+		displayFolder: 07 Demand Forecasting
+		lineageTag: 965d1ec6-b51d-4773-a818-3f2494f1159a
+
+	/// Signed validation bias.
+	measure 'Forecast Bias %' = AVERAGE(FactDemandForecast[validation_bias])
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: 07 Demand Forecasting
+		lineageTag: fb833d66-e12e-44ce-8539-493463b60cdb
+
+	/// Projected weekly growth vs actuals.
+	measure 'Forecast Growth %' = VAR _a = CALCULATE(AVERAGE(FactDemandForecast[actual_demand]), FactDemandForecast[record_type] = "Actual") VAR _f = CALCULATE(AVERAGE(FactDemandForecast[forecast_demand]), FactDemandForecast[record_type] = "Forecast") RETURN DIVIDE(_f - _a, _a, 0)
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: 07 Demand Forecasting
+		lineageTag: 7d9d2539-35f0-4971-9b01-ad9fb62c03e1
+
+	/// Trailing 30-day demand.
+	measure 'Rolling 30-Day Demand' = CALCULATE([Total Units Sold], DATESINPERIOD(DimDate[date], MAX(DimDate[date]), -30, DAY))
+		formatString: #,0
+		displayFolder: 07 Demand Forecasting
+		lineageTag: 01a7b0ca-5b37-445d-8ae0-d184a9ec002d
+
+	/// Trailing 90-day demand.
+	measure 'Rolling 90-Day Demand' = CALCULATE([Total Units Sold], DATESINPERIOD(DimDate[date], MAX(DimDate[date]), -90, DAY))
+		formatString: #,0
+		displayFolder: 07 Demand Forecasting
+		lineageTag: 22f2a70b-303a-4412-98b0-9776ee9ce161
+
+	/// Holdout order items scored by ML.
+	measure 'Scored Holdout Shipments' = COUNTROWS(FactDelayPredictions)
+		formatString: #,0
+		displayFolder: 08 Delay Prediction ML
+		lineageTag: bf2c88d5-cb96-43fd-ad5f-b868de6fad67
+
+	/// Mean predicted delay probability.
+	measure 'Avg Delay Probability' = AVERAGE(FactDelayPredictions[predicted_delay_prob])
+		formatString: 0.0%
+		displayFolder: 08 Delay Prediction ML
+		lineageTag: b54dfac0-691f-4510-b880-7d3d41d48fc7
+
+	/// Shipments with delay prob >= 55%.
+	measure 'Predicted High-Risk Shipments' = CALCULATE(COUNTROWS(FactDelayPredictions), FactDelayPredictions[predicted_late_flag] = 1)
+		formatString: #,0
+		displayFolder: 08 Delay Prediction ML
+		lineageTag: 7543744e-5044-44c1-b82b-ebd01cdd1f73
+
+	/// Probability-weighted delay cost.
+	measure 'Estimated Delay-Related Cost' = SUM(FactDelayPredictions[estimated_delay_cost_usd])
+		formatString: $#,0
+		displayFolder: 08 Delay Prediction ML
+		lineageTag: 378a008e-3c23-49d7-a038-e4bd3188952d
+
+	/// Champion model holdout precision.
+	measure 'Model Precision' = AVERAGE(FactDelayPredictions[model_precision])
+		formatString: 0.0%
+		displayFolder: 08 Delay Prediction ML
+		lineageTag: 567f31fd-cb24-4148-aaa6-06cc0dadc237
+
+	/// Champion model holdout recall.
+	measure 'Model Recall' = AVERAGE(FactDelayPredictions[model_recall])
+		formatString: 0.0%
+		displayFolder: 08 Delay Prediction ML
+		lineageTag: 57787055-77f8-41ca-80f4-e989e0744317
+
+	/// Champion model holdout ROC-AUC.
+	measure 'Model ROC-AUC' = AVERAGE(FactDelayPredictions[model_roc_auc])
+		formatString: 0.000
+		displayFolder: 08 Delay Prediction ML
+		lineageTag: 71415ca6-b118-4fa2-aba8-655186119cb7
+
+	/// Composite heuristic risk index (0-100).
+	measure 'Overall Risk Index' = DIVIDE([Supplier Risk Index] * 0.45 + AVERAGE(FactDisruptionEvents[impact_score]) * 20 * 0.30 + [Avg Stockout Probability] * 100 * 0.25, 1, 0)
+		formatString: 0.0
+		displayFolder: 09 Risk Assessment
+		lineageTag: af43a23b-4523-459c-9b8f-6dfe6e4e9406
+
+	/// Logged disruption events.
+	measure 'Disruption Events' = DISTINCTCOUNT(FactDisruptionEvents[event_id])
+		formatString: #,0
+		displayFolder: 09 Risk Assessment
+		lineageTag: 3d6e6aa9-a5be-4127-8bbf-6a8e75d45624
+
+	/// Active or escalated disruptions.
+	measure 'Active Disruptions' = CALCULATE(COUNTROWS(FactDisruptionEvents), FactDisruptionEvents[mitigation_status] IN {"Active", "Escalated"})
+		formatString: #,0
+		displayFolder: 09 Risk Assessment
+		lineageTag: 8c85c17b-a7db-48e0-9a8a-f516dcc9f535
+
+	/// Critical severity disruptions.
+	measure 'Critical Disruptions' = CALCULATE(COUNTROWS(FactDisruptionEvents), FactDisruptionEvents[severity_level] = "Critical")
+		formatString: #,0
+		displayFolder: 09 Risk Assessment
+		lineageTag: ea3d92f8-0add-472c-ac8e-eb6a58f7f3a5
+
+	/// Simulated disruption exposure.
+	measure 'Total Financial Exposure' = SUM(FactDisruptionEvents[estimated_financial_exposure_usd])
+		formatString: $#,0
+		displayFolder: 09 Risk Assessment
+		lineageTag: c32d870d-e076-43b4-ab68-849604c2b4ff
+
+	/// Average event duration (days).
+	measure 'Avg Disruption Duration' = AVERAGE(FactDisruptionEvents[duration_days])
+		formatString: 0.0" d"
+		displayFolder: 09 Risk Assessment
+		lineageTag: 51cf800f-049f-4ad9-bf3e-4abff8679086
+
+	/// Average disruption impact score.
+	measure 'Avg Disruption Impact' = AVERAGE(FactDisruptionEvents[impact_score])
+		formatString: 0.00" / 5"
+		displayFolder: 09 Risk Assessment
+		lineageTag: 809d4882-9fc5-4f83-a4ba-0372fd87604e
+
+	/// Non-duplicated sum of ops costs.
+	measure 'Total Operational Cost' = SUM(FactOperationalCosts[actual_cost_usd])
+		formatString: $#,0
+		displayFolder: 10 Operational Costs
+		lineageTag: e95fb340-1e62-4c8f-80d5-d55413edf348
+
+	/// Budgeted ops cost baseline.
+	measure 'Operational Cost Budget' = SUM(FactOperationalCosts[budget_cost_usd])
+		formatString: $#,0
+		displayFolder: 10 Operational Costs
+		lineageTag: 527b29f7-45b2-4c5c-9c1e-af93dba4acca
+
+	/// Actual minus budget cost.
+	measure 'Cost Variance' = [Total Operational Cost] - [Operational Cost Budget]
+		formatString: +$#,0;-$#,0;$0
+		displayFolder: 10 Operational Costs
+		lineageTag: 3a22f047-896a-41b4-9d0b-872b86e88388
+
+	/// Cost variance % vs budget.
+	measure 'Cost Variance %' = DIVIDE([Cost Variance], [Operational Cost Budget], 0)
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: 10 Operational Costs
+		lineageTag: d205fa60-fb3e-4b40-9b71-25416f7bc42c
+
+	/// Total ops cost per order.
+	measure 'Cost per Order (Total)' = DIVIDE([Total Operational Cost], [Warehouse Orders Processed], 0)
+		formatString: $#,0.00
+		displayFolder: 10 Operational Costs
+		lineageTag: ba373144-d514-4f67-ac35-3c1a29405bea
+
+	/// Warehouse share of ops cost.
+	measure 'Warehouse Ops Cost Share' = DIVIDE(CALCULATE([Total Operational Cost], FactOperationalCosts[cost_category] = "Warehouse Operations"), [Total Operational Cost], 0)
+		formatString: 0.0%
+		displayFolder: 10 Operational Costs
+		lineageTag: 56d4f42c-f5cd-4ac8-a860-f19690526579
+
+	/// Procurement share of ops cost.
+	measure 'Procurement Cost Share' = DIVIDE(CALCULATE([Total Operational Cost], FactOperationalCosts[cost_category] = "Procurement"), [Total Operational Cost], 0)
+		formatString: 0.0%
+		displayFolder: 10 Operational Costs
+		lineageTag: 0943ba0c-3c2a-43ae-9640-335a9b3830f8
+
+	/// Freight share of ops cost.
+	measure 'Logistics Cost Share' = DIVIDE(CALCULATE([Total Operational Cost], FactOperationalCosts[cost_category] = "Logistics & Freight"), [Total Operational Cost], 0)
+		formatString: 0.0%
+		displayFolder: 10 Operational Costs
+		lineageTag: 2f55c235-6256-46fa-b524-2962c1dc6c1e
+
+	/// MoM operational cost growth.
+	measure 'Cost MoM Growth %' = VAR _pm = CALCULATE([Total Operational Cost], DATEADD(DimDate[date], -1, MONTH)) RETURN IF(NOT ISBLANK(_pm) && _pm <> 0, DIVIDE([Total Operational Cost] - _pm, ABS(_pm), 0), BLANK())
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: 10 Operational Costs
+		lineageTag: de696d16-6b97-4905-9b37-87b3bf54d98d
+
+	/// Distinct destination countries.
+	measure 'Countries Served' = DISTINCTCOUNT(DimGeography[country])
+		formatString: #,0
+		displayFolder: 11 Geographic Intelligence
+		lineageTag: ac95dee3-0139-4a22-8275-2adf9398efd8
+
+	/// Distinct destination cities.
+	measure 'Cities Served' = DISTINCTCOUNT(DimGeography[city])
+		formatString: #,0
+		displayFolder: 11 Geographic Intelligence
+		lineageTag: ad256612-ce4d-4a05-9204-6724f52a4d74
+
+	/// Region share of revenue.
+	measure 'Regional Revenue Share %' = DIVIDE([Total Revenue], CALCULATE([Total Revenue], ALLSELECTED(DimGeography)), 0)
+		formatString: 0.0%
+		displayFolder: 11 Geographic Intelligence
+		lineageTag: dbde8fe0-8fd3-4dcc-b9c0-97053142f908
+
+	/// Regional OTD dense rank.
+	measure 'Regional OTD Rank' = IF(HASONEVALUE(DimGeography[region]), RANKX(ALLSELECTED(DimGeography[region]), [On-Time Delivery Rate], , DESC, DENSE), BLANK())
+		formatString: #,0
+		displayFolder: 11 Geographic Intelligence
+		lineageTag: 9b28d797-aaeb-4e45-a190-b853e2e32441
+
+	/// Selected demand growth shock.
+	measure 'Demand Growth Param' = SELECTEDVALUE('Param_DemandGrowth'[Value], 0.05)
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: 12 Scenario Simulation
+		lineageTag: c625ea4a-d842-4936-9bd0-fbc6f109afcc
+
+	/// Selected fuel price shock.
+	measure 'Fuel Increase Param' = SELECTEDVALUE('Param_FuelIncrease'[Value], 0.08)
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: 12 Scenario Simulation
+		lineageTag: 2e906505-dbd2-4a8c-a564-870d155fd8e3
+
+	/// Selected transport cost shock.
+	measure 'Transport Cost Param' = SELECTEDVALUE('Param_TransportIncrease'[Value], 0.06)
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: 12 Scenario Simulation
+		lineageTag: c8c0f197-8337-4a28-abba-d3e3ae3c74bd
+
+	/// Selected warehouse cost shock.
+	measure 'Warehouse Cost Param' = SELECTEDVALUE('Param_WarehouseIncrease'[Value], 0.04)
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: 12 Scenario Simulation
+		lineageTag: e763e440-9ae1-4993-9aa5-93b39b456ee3
+
+	/// Selected lead-time shock.
+	measure 'Lead Time Increase Param' = SELECTEDVALUE('Param_LeadTimeIncrease'[Value], 0.10)
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: 12 Scenario Simulation
+		lineageTag: 343748e9-dc5c-4336-9ac8-628bd22e2563
+
+	/// Selected delay reduction target.
+	measure 'Delay Reduction Param' = SELECTEDVALUE('Param_DelayReduction'[Value], 0.20)
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: 12 Scenario Simulation
+		lineageTag: 247f2ab4-6583-47ad-9f09-906634240603
+
+	/// Simulated revenue.
+	measure 'Projected Revenue' = [Total Revenue] * (1 + [Demand Growth Param])
+		formatString: $#,0
+		displayFolder: 12 Scenario Simulation
+		lineageTag: eb844b68-db9e-4399-8e02-7dd7aa7697ce
+
+	/// Simulated freight expense.
+	measure 'Projected Logistics Cost' = [Total Freight Cost] * (1 + [Transport Cost Param] + [Fuel Increase Param] * 0.45) * (1 + [Demand Growth Param] * 0.65)
+		formatString: $#,0
+		displayFolder: 12 Scenario Simulation
+		lineageTag: 68a5d4d7-b712-4e77-a524-7ba100baa9c9
+
+	/// Simulated combined ops cost.
+	measure 'Projected Operational Cost' = [Total Warehouse Cost] * (1 + [Warehouse Cost Param]) + [Projected Logistics Cost] - ([Estimated Delay-Related Cost] * [Delay Reduction Param])
+		formatString: $#,0
+		displayFolder: 12 Scenario Simulation
+		lineageTag: 70a172f7-ddfa-4181-80a8-6658cc90d343
+
+	/// Simulated profit impact.
+	measure 'Projected Profit' = [Gross Profit] * (1 + [Demand Growth Param]) - ([Projected Logistics Cost] - [Total Freight Cost]) - ([Total Warehouse Cost] * [Warehouse Cost Param]) + ([Estimated Delay-Related Cost] * [Delay Reduction Param])
+		formatString: $#,0
+		displayFolder: 12 Scenario Simulation
+		lineageTag: af952ee2-05b6-4ae5-93bb-edfc979008b5
+
+	/// Simulated profit margin.
+	measure 'Projected Profit Margin %' = DIVIDE([Projected Profit], [Projected Revenue], 0)
+		formatString: 0.0%
+		displayFolder: 12 Scenario Simulation
+		lineageTag: 2a7f7b59-c7fa-4eb0-92f8-cbdcc912459e
+
+	/// Simulated delay reduction savings.
+	measure 'Scenario Cost Savings' = [Estimated Delay-Related Cost] * [Delay Reduction Param]
+		formatString: $#,0
+		displayFolder: 12 Scenario Simulation
+		lineageTag: 85c4d4d9-2cd8-4e76-9d65-a0e9b55ee50b
+
+	/// Simulated required safety stock.
+	measure 'Scenario Safety Stock' = [Total Safety Stock Units] * SQRT(1 + [Lead Time Increase Param]) * (1 + [Demand Growth Param] * 0.5)
+		formatString: #,0
+		displayFolder: 12 Scenario Simulation
+		lineageTag: bbc5ba25-64c5-45c1-afe6-8351fdc2457e
+
+	/// Simulated composite risk index.
+	measure 'Scenario Risk Score' = MIN(100, MAX(0, [Overall Risk Index] + [Lead Time Increase Param] * 35 + [Fuel Increase Param] * 15 - [Delay Reduction Param] * 25))
+		formatString: 0.0
+		displayFolder: 12 Scenario Simulation
+		lineageTag: fe243734-91c0-40e6-976c-2f1d0ec08555
+
+	/// Conditional color for OTD.
+	measure 'OTD Status Color' = IF([On-Time Delivery Rate] >= 0.85, "#22C55E", IF([On-Time Delivery Rate] >= 0.65, "#F59E0B", "#EF4444"))
+		formatString: @
+		displayFolder: 13 UI & Formatting
+		lineageTag: ae9fa1a2-91a7-44cf-932f-2d166b196508
+
+	/// Conditional color for risk.
+	measure 'Risk Status Color' = IF([Supplier Risk Index] < 35, "#22C55E", IF([Supplier Risk Index] < 60, "#F59E0B", "#EF4444"))
+		formatString: @
+		displayFolder: 13 UI & Formatting
+		lineageTag: 4598bebb-339b-4e7c-b640-a6109b79596e
+
+	/// Dynamic header title.
+	measure 'Executive Dynamic Title' = "SupplySphere Executive Control Tower  |  " & COALESCE(SELECTEDVALUE(DimSourceSystem[source_system_name]), "All Sources")
+		formatString: @
+		displayFolder: 13 UI & Formatting
+		lineageTag: dc9b3455-90aa-489e-93a5-99ec9ce7d8d2
+
+	/// Data provenance banner text.
+	measure 'Data Provenance Notice' = "Real: DataCo (USD) & Olist (BRL->USD proxy)  |  Synthetic: Suppliers, POs, Inventory, Warehouses, Disruptions"
+		formatString: @
+		displayFolder: 13 UI & Formatting
+		lineageTag: 3ef1c119-232f-47ac-9a29-2fb78048810b
+
+	column _Placeholder
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: acea32a0-e09f-4812-b244-60dd3e47accc
+		summarizeBy: none
+		sourceColumn: _Placeholder
+
+	partition _Measures = calculated
+		mode: import
+		source = DATATABLE("_Placeholder", INTEGER, {{1}})

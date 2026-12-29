@@ -1,0 +1,61 @@
+table DimGeography
+	lineageTag: 9340c16e-d30b-4a7c-a5ec-9584abf0a9f7
+
+	column region
+		dataType: string
+		lineageTag: 3ebf6554-ebd5-45e8-be6e-a7a64fec291f
+		summarizeBy: none
+		sourceColumn: region
+
+	column country
+		dataType: string
+		lineageTag: c7f90d31-d5c5-42c5-be99-cbd8413c7a6e
+		summarizeBy: none
+		sourceColumn: country
+		dataCategory: Country
+
+	column state
+		dataType: string
+		lineageTag: 08710edb-07be-495e-b7a8-0d6c1eaa5413
+		summarizeBy: none
+		sourceColumn: state
+		dataCategory: State
+
+	column city
+		dataType: string
+		lineageTag: fe15fe0e-b3e7-45d5-91ee-17f8fdd7a823
+		summarizeBy: none
+		sourceColumn: city
+		dataCategory: City
+
+	column latitude
+		dataType: double
+		formatString: #,0.00
+		lineageTag: ffb4c227-3820-4cbc-be84-f2ab5d340bdd
+		summarizeBy: none
+		sourceColumn: latitude
+		dataCategory: Latitude
+
+	column longitude
+		dataType: double
+		formatString: #,0.00
+		lineageTag: f7ae68eb-a65c-43f3-a4cd-15d5ae1cfade
+		summarizeBy: none
+		sourceColumn: longitude
+		dataCategory: Longitude
+
+	column geo_key
+		dataType: string
+		lineageTag: 5973ee46-05b6-4122-8445-9dc4fe8bad58
+		summarizeBy: none
+		sourceColumn: geo_key
+
+	partition DimGeography = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataRoot & "\DimGeography.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"region", type text}, {"country", type text}, {"state", type text}, {"city", type text}, {"latitude", type number}, {"longitude", type number}, {"geo_key", type text}})
+				in
+				    Typed

@@ -1,0 +1,13 @@
+table Param_FuelIncrease
+	lineageTag: efffa3a1-6b06-4292-8c55-b75ba50df1d3
+
+	column Value
+		dataType: double
+		formatString: 0.0%
+		lineageTag: fb5478f0-b48d-4fdc-bd31-b73e9dd60cc4
+		summarizeBy: none
+		sourceColumn: [Value]
+
+	partition Param_FuelIncrease = calculated
+		mode: import
+		source = GENERATESERIES(-0.1, 0.5, 0.05)

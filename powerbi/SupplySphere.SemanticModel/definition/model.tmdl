@@ -1,0 +1,48 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+annotation PBIDesktopVersion = "2.154.1260.0 (26.05)"
+
+ref table DimDate
+ref table DimProduct
+ref table DimProductCategory
+ref table DimCustomer
+ref table DimSupplier
+ref table DimWarehouse
+ref table DimGeography
+ref table DimShippingMode
+ref table DimCarrier
+ref table DimSourceSystem
+ref table DimRiskCategory
+ref table DimCurrency
+ref table FactOrders
+ref table FactOrderItems
+ref table FactShipments
+ref table FactInventorySnapshots
+ref table FactInventoryMovements
+ref table FactProcurement
+ref table FactWarehouseOperations
+ref table FactSupplierPerformance
+ref table FactOperationalCosts
+ref table FactDemandForecast
+ref table FactDelayPredictions
+ref table FactSupplierRisk
+ref table FactDisruptionEvents
+ref table DimModelComparison
+ref table DimDelayFeatureImportance
+ref table DimCostForecast
+ref table _Measures
+ref table Param_DemandGrowth
+ref table Param_FuelIncrease
+ref table Param_TransportIncrease
+ref table Param_WarehouseIncrease
+ref table Param_LeadTimeIncrease
+ref table Param_DelayReduction
+
+ref cultureInfo en-US

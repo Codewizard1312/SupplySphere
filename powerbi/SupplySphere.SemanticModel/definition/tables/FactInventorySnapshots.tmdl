@@ -1,0 +1,232 @@
+table FactInventorySnapshots
+	lineageTag: aaaf01d4-2af3-4e89-ad11-012304191b85
+
+	column snapshot_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: a8bc8b5b-76b6-4044-bb24-f1704d6ad20a
+		summarizeBy: none
+		sourceColumn: snapshot_date
+
+	column product_key
+		dataType: string
+		lineageTag: 2799d656-f9bc-4c22-bd9f-890ec02682af
+		summarizeBy: none
+		sourceColumn: product_key
+
+	column category_name
+		dataType: string
+		lineageTag: bcdf6c31-67b0-4f8a-ba3c-3d27a4691c6d
+		summarizeBy: none
+		sourceColumn: category_name
+
+	column warehouse_id
+		dataType: string
+		lineageTag: b779e929-75c7-43fd-baf5-ce1b02030526
+		summarizeBy: none
+		sourceColumn: warehouse_id
+
+	column supplier_id
+		dataType: string
+		lineageTag: 04102a46-65d2-4e3c-beb7-29fbe25923d3
+		summarizeBy: none
+		sourceColumn: supplier_id
+
+	column opening_qty
+		dataType: int64
+		formatString: 0
+		lineageTag: 94b61eff-82ca-4fb6-bb42-f24becb07969
+		summarizeBy: sum
+		sourceColumn: opening_qty
+
+	column receipts_qty
+		dataType: int64
+		formatString: 0
+		lineageTag: d9e77a22-7c5e-427b-9253-88892183dc76
+		summarizeBy: sum
+		sourceColumn: receipts_qty
+
+	column demand_qty
+		dataType: int64
+		formatString: 0
+		lineageTag: d8d5cd3e-fee8-4021-bf08-a1498bcfa08a
+		summarizeBy: sum
+		sourceColumn: demand_qty
+
+	column shipped_qty
+		dataType: int64
+		formatString: 0
+		lineageTag: 7a5210d5-b6c8-4b1e-9eb5-ab4c67f4eb4d
+		summarizeBy: sum
+		sourceColumn: shipped_qty
+
+	column stockout_units
+		dataType: int64
+		formatString: 0
+		lineageTag: eddf7c19-a856-41df-b964-c9ee57c4a470
+		summarizeBy: sum
+		sourceColumn: stockout_units
+
+	column damaged_qty
+		dataType: int64
+		formatString: 0
+		lineageTag: bcf03ae8-8150-467d-9788-4814ea767d44
+		summarizeBy: sum
+		sourceColumn: damaged_qty
+
+	column closing_qty
+		dataType: int64
+		formatString: 0
+		lineageTag: 5d636234-6a1e-4829-90c9-66ff9575bbb1
+		summarizeBy: sum
+		sourceColumn: closing_qty
+
+	column unit_cost_usd
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 9bc06a91-d9d7-458d-8aea-b3048b414223
+		summarizeBy: sum
+		sourceColumn: unit_cost_usd
+
+	column inventory_value_usd
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 32a85272-b772-4250-ae98-9773bb384e75
+		summarizeBy: sum
+		sourceColumn: inventory_value_usd
+
+	column carrying_cost_usd
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 47486d2a-7601-45cf-80ec-d1142a88fd09
+		summarizeBy: sum
+		sourceColumn: carrying_cost_usd
+
+	column avg_lead_time_days
+		dataType: double
+		formatString: #,0.00
+		lineageTag: dc467bb3-f992-45fb-9cec-ba1af685fdbb
+		summarizeBy: sum
+		sourceColumn: avg_lead_time_days
+
+	column lead_time_std_days
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 9dc32e2c-b305-49fc-98eb-cb7c93d39433
+		summarizeBy: sum
+		sourceColumn: lead_time_std_days
+
+	column avg_inventory_age_days
+		dataType: int64
+		formatString: 0
+		lineageTag: 5c84bbfb-ba7f-4698-bfbb-d9b55c313660
+		summarizeBy: sum
+		sourceColumn: avg_inventory_age_days
+
+	column stockout_flag
+		dataType: int64
+		formatString: 0
+		lineageTag: cb546fe0-7117-4a73-aa68-e3264f803217
+		summarizeBy: sum
+		sourceColumn: stockout_flag
+
+	column is_dead_stock_candidate
+		dataType: boolean
+		lineageTag: 8958bc20-030e-456c-9e0b-0d029a02a765
+		summarizeBy: none
+		sourceColumn: is_dead_stock_candidate
+
+	column source_system_id
+		dataType: string
+		lineageTag: edc38229-2b44-486b-b43f-44fb5ab2ffa6
+		summarizeBy: none
+		sourceColumn: source_system_id
+
+	column is_synthetic
+		dataType: boolean
+		lineageTag: 2544b9ec-8108-4c29-b629-349f2fc2fb82
+		summarizeBy: none
+		sourceColumn: is_synthetic
+
+	column eoq_qty
+		dataType: double
+		formatString: #,0.00
+		lineageTag: bee1bab5-8c14-43aa-a814-8431ba571e58
+		summarizeBy: sum
+		sourceColumn: eoq_qty
+
+	column safety_stock_qty
+		dataType: double
+		formatString: #,0.00
+		lineageTag: ae06f7ff-5273-4262-b28d-c76112489136
+		summarizeBy: sum
+		sourceColumn: safety_stock_qty
+
+	column reorder_point_qty
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 99039195-c1a4-49ca-80e3-ec54f183148a
+		summarizeBy: sum
+		sourceColumn: reorder_point_qty
+
+	column stockout_probability
+		dataType: double
+		formatString: #,0.00
+		lineageTag: d3b369ab-7974-4d8c-a01e-046974592f15
+		summarizeBy: sum
+		sourceColumn: stockout_probability
+
+	column reorder_alert_flag
+		dataType: int64
+		formatString: 0
+		lineageTag: 1de33525-52a4-4d85-b921-503d52470854
+		summarizeBy: sum
+		sourceColumn: reorder_alert_flag
+
+	column recommended_order_qty
+		dataType: double
+		formatString: #,0.00
+		lineageTag: a47e1966-a3fb-48e5-859d-bf3900193840
+		summarizeBy: sum
+		sourceColumn: recommended_order_qty
+
+	column abc_class
+		dataType: string
+		lineageTag: ffd522f3-04ba-47f6-b813-ed33363762e4
+		summarizeBy: none
+		sourceColumn: abc_class
+
+	column xyz_class
+		dataType: string
+		lineageTag: fecde9ae-a8df-41c9-97a9-d81f0dd32af6
+		summarizeBy: none
+		sourceColumn: xyz_class
+
+	column abc_xyz_segment
+		dataType: string
+		lineageTag: 696842f6-d3e4-4cde-b0ea-4fa19eb235cf
+		summarizeBy: none
+		sourceColumn: abc_xyz_segment
+
+	column demand_cv
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 31b75d5a-ebf6-4629-9b6f-e03222fc07a0
+		summarizeBy: sum
+		sourceColumn: demand_cv
+
+	column category_key
+		dataType: string
+		lineageTag: 84d7eb96-7e04-44ab-8f2b-76ef48ef02fe
+		summarizeBy: none
+		sourceColumn: category_key
+
+	partition FactInventorySnapshots = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataRoot & "\FactInventorySnapshots.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"snapshot_date", type date}, {"product_key", type text}, {"category_name", type text}, {"warehouse_id", type text}, {"supplier_id", type text}, {"opening_qty", Int64.Type}, {"receipts_qty", Int64.Type}, {"demand_qty", Int64.Type}, {"shipped_qty", Int64.Type}, {"stockout_units", Int64.Type}, {"damaged_qty", Int64.Type}, {"closing_qty", Int64.Type}, {"unit_cost_usd", type number}, {"inventory_value_usd", type number}, {"carrying_cost_usd", type number}, {"avg_lead_time_days", type number}, {"lead_time_std_days", type number}, {"avg_inventory_age_days", Int64.Type}, {"stockout_flag", Int64.Type}, {"is_dead_stock_candidate", type logical}, {"source_system_id", type text}, {"is_synthetic", type logical}, {"eoq_qty", type number}, {"safety_stock_qty", type number}, {"reorder_point_qty", type number}, {"stockout_probability", type number}, {"reorder_alert_flag", Int64.Type}, {"recommended_order_qty", type number}, {"abc_class", type text}, {"xyz_class", type text}, {"abc_xyz_segment", type text}, {"demand_cv", type number}, {"category_key", type text}})
+				in
+				    Typed

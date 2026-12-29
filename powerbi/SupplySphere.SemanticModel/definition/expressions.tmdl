@@ -1,0 +1,2 @@
+expression DataRoot = "C:\Users\Ayush Bhushan\Desktop\B.tech CSE AIML\Data_Analytics_Portfolio\PowerBI_Projects\SupplySphere\data\processed\gold" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: 48b3e346-48aa-40db-8a84-c9b07c32421a

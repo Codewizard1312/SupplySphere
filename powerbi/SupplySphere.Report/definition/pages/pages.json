@@ -1,0 +1,20 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/pagesMetadata/1.0.0/schema.json",
+  "pageOrder": [
+    "p01_exec",
+    "p02_supplier",
+    "p03_inventory",
+    "p04_warehouse",
+    "p05_logistics",
+    "p06_procurement",
+    "p07_forecast",
+    "p08_delay",
+    "p09_risk",
+    "p10_cost",
+    "p11_geo",
+    "p12_scenario",
+    "tt_kpi",
+    "dt_supplier"
+  ],
+  "activePageName": "p01_exec"
+}

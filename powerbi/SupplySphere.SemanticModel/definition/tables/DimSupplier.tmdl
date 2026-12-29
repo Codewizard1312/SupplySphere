@@ -1,0 +1,174 @@
+table DimSupplier
+	lineageTag: c95e7553-f99c-4ddf-82cc-3d4d82442f77
+
+	column supplier_id
+		dataType: string
+		lineageTag: 3504504e-9e50-4f9d-bbd3-af2dcb38f321
+		summarizeBy: none
+		sourceColumn: supplier_id
+
+	column supplier_name
+		dataType: string
+		lineageTag: c4715475-a5ab-4dac-844f-07d381ff86d5
+		summarizeBy: none
+		sourceColumn: supplier_name
+
+	column supplier_tier
+		dataType: string
+		lineageTag: d8af7b32-995f-4797-9f30-9cf986b35b78
+		summarizeBy: none
+		sourceColumn: supplier_tier
+
+	column primary_category
+		dataType: string
+		lineageTag: 0ac5b589-0b32-4c73-a744-778621dbc8bf
+		summarizeBy: none
+		sourceColumn: primary_category
+
+	column country
+		dataType: string
+		lineageTag: b2ddb451-bbdd-41ac-9280-4cee39799224
+		summarizeBy: none
+		sourceColumn: country
+
+	column region
+		dataType: string
+		lineageTag: 7a2a004e-485c-4c00-8c75-57c73eab8d8b
+		summarizeBy: none
+		sourceColumn: region
+
+	column city
+		dataType: string
+		lineageTag: 7a8f7823-8586-4615-9bdc-7900f435634a
+		summarizeBy: none
+		sourceColumn: city
+
+	column latitude
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 145b1098-4824-4201-bca9-b2145704e838
+		summarizeBy: none
+		sourceColumn: latitude
+
+	column longitude
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 1f179094-c8fb-495d-8944-ce5d6a862402
+		summarizeBy: none
+		sourceColumn: longitude
+
+	column contract_compliance_target
+		dataType: double
+		formatString: #,0.00
+		lineageTag: e1e5850a-8da4-435c-9d0b-2b1b5090b0b0
+		summarizeBy: sum
+		sourceColumn: contract_compliance_target
+
+	column payment_terms_days
+		dataType: int64
+		formatString: 0
+		lineageTag: 7ae9fc31-4e6d-461d-ae31-0e68529965c1
+		summarizeBy: sum
+		sourceColumn: payment_terms_days
+
+	column contract_status
+		dataType: string
+		lineageTag: eb69f5b6-73cc-4690-89f9-453a2397e47e
+		summarizeBy: none
+		sourceColumn: contract_status
+
+	column base_otd_rate
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 5d5878f1-ceec-48cc-90bb-4030532f858f
+		summarizeBy: sum
+		sourceColumn: base_otd_rate
+
+	column base_defect_rate
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 7636aa4c-b529-40dd-a56c-0bc44faa5814
+		summarizeBy: sum
+		sourceColumn: base_defect_rate
+
+	column base_lead_time_days
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 42781b98-8bee-42ce-aaa3-7335e400e851
+		summarizeBy: sum
+		sourceColumn: base_lead_time_days
+
+	column lead_time_std_days
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 0ea4e044-bac2-4929-8329-f1b7d125c2f4
+		summarizeBy: sum
+		sourceColumn: lead_time_std_days
+
+	column single_source_flag
+		dataType: boolean
+		lineageTag: 4b83f3dc-2901-4e22-8a99-96fd2643498e
+		summarizeBy: none
+		sourceColumn: single_source_flag
+
+	column annual_capacity_usd
+		dataType: double
+		formatString: #,0.00
+		lineageTag: e4859a17-53fd-4b43-bf12-5fe0471b76ec
+		summarizeBy: sum
+		sourceColumn: annual_capacity_usd
+
+	column source_system_id
+		dataType: string
+		lineageTag: 5c0cffe5-e35e-43d1-a5ae-50fcf3f1cd54
+		summarizeBy: none
+		sourceColumn: source_system_id
+
+	column is_synthetic
+		dataType: boolean
+		lineageTag: 25aec7d1-eef9-474c-a0b7-4dab3f062e64
+		summarizeBy: none
+		sourceColumn: is_synthetic
+
+	column contract_id
+		dataType: string
+		lineageTag: e483cd33-c821-4160-afcd-b603f2e78854
+		summarizeBy: none
+		sourceColumn: contract_id
+
+	column sla_otd_pct
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 783b9864-8c5a-4a16-84ff-0825803e6817
+		summarizeBy: sum
+		sourceColumn: sla_otd_pct
+
+	column sla_max_defect_pct
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 3e297bca-8b5a-4346-82ed-ac30ae1ddb38
+		summarizeBy: sum
+		sourceColumn: sla_max_defect_pct
+
+	column annual_committed_spend_usd
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 2df434df-1c44-4039-a66f-19a4e95ad58b
+		summarizeBy: sum
+		sourceColumn: annual_committed_spend_usd
+
+	column price_lock_flag
+		dataType: boolean
+		lineageTag: b74ce4e2-7415-4b5f-ad6b-f9f770608117
+		summarizeBy: none
+		sourceColumn: price_lock_flag
+
+	partition DimSupplier = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataRoot & "\DimSupplier.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"supplier_id", type text}, {"supplier_name", type text}, {"supplier_tier", type text}, {"primary_category", type text}, {"country", type text}, {"region", type text}, {"city", type text}, {"latitude", type number}, {"longitude", type number}, {"contract_compliance_target", type number}, {"payment_terms_days", Int64.Type}, {"contract_status", type text}, {"base_otd_rate", type number}, {"base_defect_rate", type number}, {"base_lead_time_days", type number}, {"lead_time_std_days", type number}, {"single_source_flag", type logical}, {"annual_capacity_usd", type number}, {"source_system_id", type text}, {"is_synthetic", type logical}, {"contract_id", type text}, {"sla_otd_pct", type number}, {"sla_max_defect_pct", type number}, {"annual_committed_spend_usd", type number}, {"price_lock_flag", type logical}})
+				in
+				    Typed

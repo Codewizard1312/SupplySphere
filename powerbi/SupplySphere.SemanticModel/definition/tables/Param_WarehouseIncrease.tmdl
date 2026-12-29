@@ -1,0 +1,13 @@
+table Param_WarehouseIncrease
+	lineageTag: f5c34e44-89d6-46c4-9920-e42ceab354e4
+
+	column Value
+		dataType: double
+		formatString: 0.0%
+		lineageTag: a3472599-07c2-40b1-914a-df8969b39747
+		summarizeBy: none
+		sourceColumn: [Value]
+
+	partition Param_WarehouseIncrease = calculated
+		mode: import
+		source = GENERATESERIES(-0.1, 0.3, 0.05)

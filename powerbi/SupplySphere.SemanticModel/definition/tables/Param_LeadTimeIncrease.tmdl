@@ -1,0 +1,13 @@
+table Param_LeadTimeIncrease
+	lineageTag: 8fd28174-decc-473c-94d6-97091181c5d7
+
+	column Value
+		dataType: double
+		formatString: 0.0%
+		lineageTag: 4437b87d-45c5-40e0-a1c6-afa47447b327
+		summarizeBy: none
+		sourceColumn: [Value]
+
+	partition Param_LeadTimeIncrease = calculated
+		mode: import
+		source = GENERATESERIES(-0.1, 0.6, 0.05)

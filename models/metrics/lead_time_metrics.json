@@ -1,0 +1,22 @@
+{
+  "models": {
+    "Ridge": {
+      "mae_days": 2.386,
+      "rmse_days": 3.35,
+      "r2": 0.6744
+    },
+    "RandomForest": {
+      "mae_days": 2.461,
+      "rmse_days": 3.403,
+      "r2": 0.664
+    },
+    "XGBoost": {
+      "mae_days": 2.479,
+      "rmse_days": 3.435,
+      "r2": 0.6575
+    }
+  },
+  "train_rows": 3180,
+  "test_rows": 795,
+  "champion_model": "Ridge"
+}

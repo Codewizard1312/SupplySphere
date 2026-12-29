@@ -1,0 +1,60 @@
+table DimCustomer
+	lineageTag: 8ac34a5a-7577-42ea-b4ee-52e4581e2d30
+
+	column customer_key
+		dataType: string
+		lineageTag: 968ac5aa-d974-4d01-a53b-e1fba3dea7e6
+		summarizeBy: none
+		sourceColumn: customer_key
+
+	column source_system_id
+		dataType: string
+		lineageTag: 0f25c63c-7291-4765-9b20-e1fdac80b9be
+		summarizeBy: none
+		sourceColumn: source_system_id
+
+	column customer_segment
+		dataType: string
+		lineageTag: d0c842f5-7735-4431-93c2-d33424f9f2c7
+		summarizeBy: none
+		sourceColumn: customer_segment
+
+	column region
+		dataType: string
+		lineageTag: e4652e98-d57d-4dd6-943c-9d81349abdac
+		summarizeBy: none
+		sourceColumn: region
+
+	column country
+		dataType: string
+		lineageTag: 90b3a4d0-5cbd-45d0-b938-92449ba5688f
+		summarizeBy: none
+		sourceColumn: country
+
+	column state
+		dataType: string
+		lineageTag: 2b1b5cfa-5cd3-43ae-9d0e-89180818ddb0
+		summarizeBy: none
+		sourceColumn: state
+
+	column city
+		dataType: string
+		lineageTag: 051d3bef-cb31-4bfd-a539-b0a38e6d7f36
+		summarizeBy: none
+		sourceColumn: city
+
+	column geo_key
+		dataType: string
+		lineageTag: 0a837fda-dc66-4683-87bc-e572d7367c65
+		summarizeBy: none
+		sourceColumn: geo_key
+
+	partition DimCustomer = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataRoot & "\DimCustomer.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"customer_key", type text}, {"source_system_id", type text}, {"customer_segment", type text}, {"region", type text}, {"country", type text}, {"state", type text}, {"city", type text}, {"geo_key", type text}})
+				in
+				    Typed

@@ -1,0 +1,61 @@
+table DimProduct
+	lineageTag: 2792d4f6-1d94-4931-b519-8987a5d55757
+
+	column product_key
+		dataType: string
+		lineageTag: 82324ac2-2765-49c5-8793-5b563daff39c
+		summarizeBy: none
+		sourceColumn: product_key
+
+	column source_system_id
+		dataType: string
+		lineageTag: a3fcc4a6-6bc3-46d7-94e3-1ae518c9e48b
+		summarizeBy: none
+		sourceColumn: source_system_id
+
+	column product_name
+		dataType: string
+		lineageTag: 5ae83745-3827-4afe-8444-8fe7e137b71a
+		summarizeBy: none
+		sourceColumn: product_name
+
+	column category_name
+		dataType: string
+		lineageTag: 10a03855-c512-4a44-b310-8f9ef9188e6e
+		summarizeBy: none
+		sourceColumn: category_name
+
+	column department_name
+		dataType: string
+		lineageTag: f50fe19d-5408-4138-93ad-d8f68a221cb9
+		summarizeBy: none
+		sourceColumn: department_name
+
+	column unit_price_usd
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 9e1bd1d9-4172-43af-b955-54ddc4ecb74f
+		summarizeBy: sum
+		sourceColumn: unit_price_usd
+
+	column category_key
+		dataType: string
+		lineageTag: 0c7dc959-3eb2-44aa-94b6-e848b2d4fb5f
+		summarizeBy: none
+		sourceColumn: category_key
+
+	column is_synthetic
+		dataType: boolean
+		lineageTag: b3525200-e248-4bfa-b1d6-896f4276eaf6
+		summarizeBy: none
+		sourceColumn: is_synthetic
+
+	partition DimProduct = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataRoot & "\DimProduct.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"product_key", type text}, {"source_system_id", type text}, {"product_name", type text}, {"category_name", type text}, {"department_name", type text}, {"unit_price_usd", type number}, {"category_key", type text}, {"is_synthetic", type logical}})
+				in
+				    Typed

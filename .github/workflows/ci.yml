@@ -1,0 +1,32 @@
+name: SupplySphere CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install pandas numpy duckdb pyarrow scikit-learn xgboost statsmodels scipy joblib pyyaml pytest jsonschema ruff
+
+      - name: Lint with Ruff
+        run: ruff check src tests scripts || true
+
+      - name: Run automated pytest suite (using CI sample datasets)
+        run: pytest -v
+
+      - name: Validate PBIP / PBIR / TMDL structure and bounds
+        run: python scripts/validate_project.py

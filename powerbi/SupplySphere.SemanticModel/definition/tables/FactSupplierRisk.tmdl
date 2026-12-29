@@ -1,0 +1,200 @@
+table FactSupplierRisk
+	lineageTag: 96aa9238-c713-42a3-817f-2940bac131e9
+
+	column supplier_id
+		dataType: string
+		lineageTag: 6e9159b6-63e7-4eb3-ad03-fe2b6c9e1e89
+		summarizeBy: none
+		sourceColumn: supplier_id
+
+	column supplier_tier
+		dataType: string
+		lineageTag: a08703f3-9375-4dee-82bb-af0e09a3d265
+		summarizeBy: none
+		sourceColumn: supplier_tier
+
+	column country
+		dataType: string
+		lineageTag: a0039c40-9ff0-4204-9b1c-0afeb1ae68b8
+		summarizeBy: none
+		sourceColumn: country
+
+	column region
+		dataType: string
+		lineageTag: 00f5a606-6b61-409e-80f5-15d971fa4170
+		summarizeBy: none
+		sourceColumn: region
+
+	column total_pos
+		dataType: int64
+		formatString: 0
+		lineageTag: 6a32fd5f-84f6-4c08-a159-cc97be15ac3e
+		summarizeBy: sum
+		sourceColumn: total_pos
+
+	column total_spend_usd
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 817ff078-28ee-4e1f-b1ec-969a177072b7
+		summarizeBy: sum
+		sourceColumn: total_spend_usd
+
+	column otd_rate
+		dataType: double
+		formatString: #,0.00
+		lineageTag: a414651d-4d5c-46c1-bf93-2e02cdbc9fb2
+		summarizeBy: sum
+		sourceColumn: otd_rate
+
+	column in_full_rate
+		dataType: double
+		formatString: #,0.00
+		lineageTag: df11583a-b4da-4a06-9e40-7f37637c07d5
+		summarizeBy: sum
+		sourceColumn: in_full_rate
+
+	column defect_rate
+		dataType: double
+		formatString: #,0.00
+		lineageTag: d60c153c-69b4-4213-bb0c-1d289448a2c5
+		summarizeBy: sum
+		sourceColumn: defect_rate
+
+	column avg_lead_time_days
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 107e205b-f603-4f85-a6d4-55f64313f7b0
+		summarizeBy: sum
+		sourceColumn: avg_lead_time_days
+
+	column lead_time_cv
+		dataType: double
+		formatString: #,0.00
+		lineageTag: b417bdb4-6093-4791-95c7-92320f72c623
+		summarizeBy: sum
+		sourceColumn: lead_time_cv
+
+	column contract_compliance_rate
+		dataType: double
+		formatString: #,0.00
+		lineageTag: c09ad1e8-238f-47ff-ae71-790b11838a7c
+		summarizeBy: sum
+		sourceColumn: contract_compliance_rate
+
+	column maverick_spend_usd
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 4d5534fd-39e8-4a85-86ed-3c8c71cc67a4
+		summarizeBy: sum
+		sourceColumn: maverick_spend_usd
+
+	column spend_share_pct
+		dataType: double
+		formatString: #,0.00
+		lineageTag: cd82b500-7191-445e-8154-b4e09a04c5f4
+		summarizeBy: sum
+		sourceColumn: spend_share_pct
+
+	column pass_rate
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 224e7b91-c6fc-44e6-880a-386c567359f9
+		summarizeBy: sum
+		sourceColumn: pass_rate
+
+	column disruption_count
+		dataType: int64
+		formatString: 0
+		lineageTag: fbb02bb5-77c5-4633-a36a-725b4da0e443
+		summarizeBy: sum
+		sourceColumn: disruption_count
+
+	column financial_exposure_usd
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 6d421fe6-06ad-43b3-a6eb-5b258c22a82a
+		summarizeBy: sum
+		sourceColumn: financial_exposure_usd
+
+	column risk_delivery
+		dataType: double
+		formatString: #,0.00
+		lineageTag: ed39c7ce-9b3c-4761-9e8f-eb1b9aae4350
+		summarizeBy: sum
+		sourceColumn: risk_delivery
+
+	column risk_quality
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 778d8b3b-5edd-4f17-aaf9-c4d79e920fe8
+		summarizeBy: sum
+		sourceColumn: risk_quality
+
+	column risk_lead_time_var
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 7ee091b5-b4df-49c2-8a65-aa9f696d7213
+		summarizeBy: sum
+		sourceColumn: risk_lead_time_var
+
+	column risk_concentration
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 02929713-7e4d-466b-a7cf-e9b38ff8f13c
+		summarizeBy: sum
+		sourceColumn: risk_concentration
+
+	column risk_cost_var
+		dataType: double
+		formatString: #,0.00
+		lineageTag: e99e9d18-1a6a-49fb-af69-7ecbb4b10388
+		summarizeBy: sum
+		sourceColumn: risk_cost_var
+
+	column risk_disruption
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 7001c6ad-f9de-4b71-8900-4f8c1e9ea336
+		summarizeBy: sum
+		sourceColumn: risk_disruption
+
+	column supplier_risk_score
+		dataType: double
+		formatString: #,0.00
+		lineageTag: fb759a1f-2153-45b5-be18-9c1e257d3eca
+		summarizeBy: sum
+		sourceColumn: supplier_risk_score
+
+	column risk_tier
+		dataType: string
+		lineageTag: 10c09fc8-53d3-4529-8f7e-2416532d96fa
+		summarizeBy: none
+		sourceColumn: risk_tier
+
+	column is_heuristic_score
+		dataType: boolean
+		lineageTag: c95af8e7-09fe-4083-9dad-62e5454cc287
+		summarizeBy: none
+		sourceColumn: is_heuristic_score
+
+	column source_system_id
+		dataType: string
+		lineageTag: 5fcd44f8-daf3-4a8b-9530-d7e866066710
+		summarizeBy: none
+		sourceColumn: source_system_id
+
+	column is_synthetic
+		dataType: boolean
+		lineageTag: 75b67565-ed72-4605-9616-0cbdcb91094b
+		summarizeBy: none
+		sourceColumn: is_synthetic
+
+	partition FactSupplierRisk = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataRoot & "\FactSupplierRisk.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"supplier_id", type text}, {"supplier_tier", type text}, {"country", type text}, {"region", type text}, {"total_pos", Int64.Type}, {"total_spend_usd", type number}, {"otd_rate", type number}, {"in_full_rate", type number}, {"defect_rate", type number}, {"avg_lead_time_days", type number}, {"lead_time_cv", type number}, {"contract_compliance_rate", type number}, {"maverick_spend_usd", type number}, {"spend_share_pct", type number}, {"pass_rate", type number}, {"disruption_count", Int64.Type}, {"financial_exposure_usd", type number}, {"risk_delivery", type number}, {"risk_quality", type number}, {"risk_lead_time_var", type number}, {"risk_concentration", type number}, {"risk_cost_var", type number}, {"risk_disruption", type number}, {"supplier_risk_score", type number}, {"risk_tier", type text}, {"is_heuristic_score", type logical}, {"source_system_id", type text}, {"is_synthetic", type logical}})
+				in
+				    Typed

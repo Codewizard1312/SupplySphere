@@ -1,0 +1,46 @@
+{
+  "sql_scripts_executed": 6,
+  "validation_total_issues": 0,
+  "validation_results": [
+    {
+      "check_name": "FactOrders_dup_pk",
+      "issue_count": 0
+    },
+    {
+      "check_name": "FactOrderItems_dup_pk",
+      "issue_count": 0
+    },
+    {
+      "check_name": "FactShipments_dup_pk",
+      "issue_count": 0
+    },
+    {
+      "check_name": "FactProcurement_dup_pk",
+      "issue_count": 0
+    },
+    {
+      "check_name": "Negative_Revenue_Orders",
+      "issue_count": 0
+    },
+    {
+      "check_name": "Negative_Op_Costs",
+      "issue_count": 0
+    },
+    {
+      "check_name": "Invalid_Delay_Probs",
+      "issue_count": 0
+    },
+    {
+      "check_name": "Invalid_Risk_Scores",
+      "issue_count": 0
+    },
+    {
+      "check_name": "Source_ID_Leak_DataCo",
+      "issue_count": 0
+    },
+    {
+      "check_name": "Source_ID_Leak_Olist",
+      "issue_count": 0
+    }
+  ]
+}

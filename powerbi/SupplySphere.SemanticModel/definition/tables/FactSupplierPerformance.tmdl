@@ -1,0 +1,119 @@
+table FactSupplierPerformance
+	lineageTag: a26e8697-0eff-4166-b9fd-92d88ad99eaf
+
+	column perf_month
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: a924cb9b-0bfb-437c-9e6d-ac7fd409d90b
+		summarizeBy: none
+		sourceColumn: perf_month
+
+	column supplier_id
+		dataType: string
+		lineageTag: 78161622-eafd-46b0-904b-d9e75278d5c6
+		summarizeBy: none
+		sourceColumn: supplier_id
+
+	column category_name
+		dataType: string
+		lineageTag: 9d281ec2-946b-4283-a5f4-67208d4fae6b
+		summarizeBy: none
+		sourceColumn: category_name
+
+	column po_count
+		dataType: int64
+		formatString: 0
+		lineageTag: 65109189-976d-4cfa-9a62-c4849ce8061b
+		summarizeBy: sum
+		sourceColumn: po_count
+
+	column spend_usd
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 4992736e-9ff7-47d3-b5b6-ed5afce6cc75
+		summarizeBy: sum
+		sourceColumn: spend_usd
+
+	column ppv_usd
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 38549f5f-84d1-44c5-8ee3-dcd9d64b0e42
+		summarizeBy: sum
+		sourceColumn: ppv_usd
+
+	column ordered_qty
+		dataType: int64
+		formatString: 0
+		lineageTag: 3ffdbd7d-1eae-45a6-bbdf-47f5d9030160
+		summarizeBy: sum
+		sourceColumn: ordered_qty
+
+	column received_qty
+		dataType: int64
+		formatString: 0
+		lineageTag: 0fb2401e-c6a4-42b9-a50a-b868ffc6259b
+		summarizeBy: sum
+		sourceColumn: received_qty
+
+	column defective_units
+		dataType: int64
+		formatString: 0
+		lineageTag: b7525ed4-a11d-46aa-862d-6fdc815b588e
+		summarizeBy: sum
+		sourceColumn: defective_units
+
+	column avg_lead_time_days
+		dataType: double
+		formatString: #,0.00
+		lineageTag: dfba23e4-a73e-4a76-8218-56881438c635
+		summarizeBy: sum
+		sourceColumn: avg_lead_time_days
+
+	column otd_rate
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 7e7d22d2-7afd-48a2-8bca-4bf68916ebbc
+		summarizeBy: sum
+		sourceColumn: otd_rate
+
+	column in_full_rate
+		dataType: double
+		formatString: #,0.00
+		lineageTag: e5791e4f-c066-4b7f-a0c3-750ef487703a
+		summarizeBy: sum
+		sourceColumn: in_full_rate
+
+	column compliant_pos
+		dataType: int64
+		formatString: 0
+		lineageTag: 16ac118d-b39a-4708-be6d-75ed64b6660f
+		summarizeBy: sum
+		sourceColumn: compliant_pos
+
+	column category_key
+		dataType: string
+		lineageTag: 8145291f-ba15-43bf-a3f3-8f5a1c66d0d9
+		summarizeBy: none
+		sourceColumn: category_key
+
+	column source_system_id
+		dataType: string
+		lineageTag: 3c8af8fb-f060-4e9a-9be9-67a580858d90
+		summarizeBy: none
+		sourceColumn: source_system_id
+
+	column is_synthetic
+		dataType: boolean
+		lineageTag: d5dde9e7-11be-40c2-81cc-10a1535e03fa
+		summarizeBy: none
+		sourceColumn: is_synthetic
+
+	partition FactSupplierPerformance = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataRoot & "\FactSupplierPerformance.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"perf_month", type date}, {"supplier_id", type text}, {"category_name", type text}, {"po_count", Int64.Type}, {"spend_usd", type number}, {"ppv_usd", type number}, {"ordered_qty", Int64.Type}, {"received_qty", Int64.Type}, {"defective_units", Int64.Type}, {"avg_lead_time_days", type number}, {"otd_rate", type number}, {"in_full_rate", type number}, {"compliant_pos", Int64.Type}, {"category_key", type text}, {"source_system_id", type text}, {"is_synthetic", type logical}})
+				in
+				    Typed

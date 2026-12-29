@@ -1,0 +1,37 @@
+table DimShippingMode
+	lineageTag: 10be4b8a-c30a-4f94-b858-0627fbdb177f
+
+	column shipping_mode_key
+		dataType: string
+		lineageTag: d0104501-54ec-4451-b1b6-ab2c3637f979
+		summarizeBy: none
+		sourceColumn: shipping_mode_key
+
+	column shipping_mode
+		dataType: string
+		lineageTag: 1445c05e-172a-43f2-a284-72148db30bcc
+		summarizeBy: none
+		sourceColumn: shipping_mode
+
+	column mode_tier
+		dataType: string
+		lineageTag: ac96132b-6dc1-415a-9dad-aef9c40b327a
+		summarizeBy: none
+		sourceColumn: mode_tier
+
+	column target_sla_days
+		dataType: int64
+		formatString: 0
+		lineageTag: e42f93c6-e27b-4938-99d5-8a8b19ba71e2
+		summarizeBy: sum
+		sourceColumn: target_sla_days
+
+	partition DimShippingMode = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataRoot & "\DimShippingMode.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"shipping_mode_key", type text}, {"shipping_mode", type text}, {"mode_tier", type text}, {"target_sla_days", Int64.Type}})
+				in
+				    Typed

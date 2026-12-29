@@ -1,0 +1,38 @@
+table DimDelayFeatureImportance
+	lineageTag: 38791192-938f-4ec4-b3e5-5c9a952ff89e
+
+	column feature_name
+		dataType: string
+		lineageTag: f9383f77-40c6-4ebc-a401-90cec4c12e87
+		summarizeBy: none
+		sourceColumn: feature_name
+
+	column importance_score
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 0c67a76a-3914-4465-9ee4-a463d88a4342
+		summarizeBy: sum
+		sourceColumn: importance_score
+
+	column rank
+		dataType: int64
+		formatString: 0
+		lineageTag: 3aa84466-49e6-4c35-9d7d-162b0b15608a
+		summarizeBy: sum
+		sourceColumn: rank
+
+	column model_name
+		dataType: string
+		lineageTag: dcdf3272-947a-4135-b0c2-2d29a2b26d1e
+		summarizeBy: none
+		sourceColumn: model_name
+
+	partition DimDelayFeatureImportance = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataRoot & "\DimDelayFeatureImportance.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"feature_name", type text}, {"importance_score", type number}, {"rank", Int64.Type}, {"model_name", type text}})
+				in
+				    Typed

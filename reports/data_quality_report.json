@@ -1,0 +1,129 @@
+{
+  "generated_at": "2026-12-29T18:20:28.123372+00:00",
+  "total_checks": 24,
+  "passed_checks": 24,
+  "failed_checks": 0,
+  "overall_passed": true,
+  "checks": [
+    {
+      "check": "All 25 core star-schema tables exist",
+      "passed": true,
+      "detail": "25/25 present"
+    },
+    {
+      "check": "PK unique & non-null: DimDate.date_key",
+      "passed": true,
+      "detail": "rows=4199, dups=0, nulls=0"
+    },
+    {
+      "check": "PK unique & non-null: DimProduct.product_key",
+      "passed": true,
+      "detail": "rows=33069, dups=0, nulls=0"
+    },
+    {
+      "check": "PK unique & non-null: DimProductCategory.category_key",
+      "passed": true,
+      "detail": "rows=126, dups=0, nulls=0"
+    },
+    {
+      "check": "PK unique & non-null: DimCustomer.customer_key",
+      "passed": true,
+      "detail": "rows=116072, dups=0, nulls=0"
+    },
+    {
+      "check": "PK unique & non-null: DimSupplier.supplier_id",
+      "passed": true,
+      "detail": "rows=120, dups=0, nulls=0"
+    },
+    {
+      "check": "PK unique & non-null: DimWarehouse.warehouse_id",
+      "passed": true,
+      "detail": "rows=12, dups=0, nulls=0"
+    },
+    {
+      "check": "PK unique & non-null: DimGeography.geo_key",
+      "passed": true,
+      "detail": "rows=8072, dups=0, nulls=0"
+    },
+    {
+      "check": "PK unique & non-null: DimShippingMode.shipping_mode_key",
+      "passed": true,
+      "detail": "rows=7, dups=0, nulls=0"
+    },
+    {
+      "check": "PK unique & non-null: DimCarrier.carrier_id",
+      "passed": true,
+      "detail": "rows=8, dups=0, nulls=0"
+    },
+    {
+      "check": "PK unique & non-null: DimSourceSystem.source_system_id",
+      "passed": true,
+      "detail": "rows=3, dups=0, nulls=0"
+    },
+    {
+      "check": "PK unique & non-null: DimRiskCategory.risk_category_id",
+      "passed": true,
+      "detail": "rows=7, dups=0, nulls=0"
+    },
+    {
+      "check": "PK unique & non-null: DimCurrency.currency_code",
+      "passed": true,
+      "detail": "rows=2, dups=0, nulls=0"
+    },
+    {
+      "check": "PK unique & non-null: FactOrders.order_key",
+      "passed": true,
+      "detail": "rows=164418, dups=0, nulls=0"
+    },
+    {
+      "check": "PK unique & non-null: FactOrderItems.order_item_key",
+      "passed": true,
+      "detail": "rows=293169, dups=0, nulls=0"
+    },
+    {
+      "check": "PK unique & non-null: FactShipments.shipment_id",
+      "passed": true,
+      "detail": "rows=164418, dups=0, nulls=0"
+    },
+    {
+      "check": "PK unique & non-null: FactProcurement.po_id",
+      "passed": true,
+      "detail": "rows=4500, dups=0, nulls=0"
+    },
+    {
+      "check": "PK unique & non-null: FactDisruptionEvents.event_id",
+      "passed": true,
+      "detail": "rows=180, dups=0, nulls=0"
+    },
+    {
+      "check": "Source identity separation (DC- vs OL-)",
+      "passed": true,
+      "detail": "DATACO=65752, OLIST=98666"
+    },
+    {
+      "check": "Non-negative order revenue",
+      "passed": true,
+      "detail": "negative_rows=0"
+    },
+    {
+      "check": "Non-negative operational costs",
+      "passed": true,
+      "detail": "negative_rows=0"
+    },
+    {
+      "check": "Delay probabilities bounded in [0,1]",
+      "passed": true,
+      "detail": "invalid=0, total=58143"
+    },
+    {
+      "check": "Supplier risk scores bounded in [0,100]",
+      "passed": true,
+      "detail": "invalid=0, suppliers=120"
+    },
+    {
+      "check": "FK integrity: FactProcurement -> DimSupplier & DimWarehouse",
+      "passed": true,
+      "detail": "rows=4500"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+table Param_DemandGrowth
+	lineageTag: d91d8a0b-146c-4712-9d9f-21770417eeb0
+
+	column Value
+		dataType: double
+		formatString: 0.0%
+		lineageTag: 7dabed4e-33e3-45bf-82d3-7d6783070cb6
+		summarizeBy: none
+		sourceColumn: [Value]
+
+	partition Param_DemandGrowth = calculated
+		mode: import
+		source = GENERATESERIES(-0.2, 0.4, 0.05)

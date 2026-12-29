@@ -1,0 +1,42 @@
+{
+  "generated_at": "2026-12-29T18:21:11.377496+00:00",
+  "total_checks": 6,
+  "passed_checks": 6,
+  "total_main_pages": 12,
+  "total_visuals_on_main_pages": 412,
+  "total_dax_measures": 144,
+  "total_tmdl_tables": 35,
+  "overall_passed": true,
+  "checks": [
+    {
+      "check": "All Power BI & Theme JSON valid",
+      "passed": true,
+      "detail": "463 files checked, errors=0"
+    },
+    {
+      "check": "12 main dashboard pages exist",
+      "passed": true,
+      "detail": "found=12 main + 2 hidden"
+    },
+    {
+      "check": "All visuals within 1600x900 canvas",
+      "passed": true,
+      "detail": "412 visuals checked, overflows=0"
+    },
+    {
+      "check": "TMDL table files present",
+      "passed": true,
+      "detail": "35 TMDL files"
+    },
+    {
+      "check": "All visual measure refs resolve in _Measures",
+      "passed": true,
+      "detail": "missing=0 []"
+    },
+    {
+      "check": "DAX measure count >= 100",
+      "passed": true,
+      "detail": "count=144"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+table Param_TransportIncrease
+	lineageTag: ea1075ee-19ac-43c7-945c-d5ef22c65300
+
+	column Value
+		dataType: double
+		formatString: 0.0%
+		lineageTag: d3cd0308-6819-47f4-9c61-3a5f082af70e
+		summarizeBy: none
+		sourceColumn: [Value]
+
+	partition Param_TransportIncrease = calculated
+		mode: import
+		source = GENERATESERIES(-0.1, 0.4, 0.05)

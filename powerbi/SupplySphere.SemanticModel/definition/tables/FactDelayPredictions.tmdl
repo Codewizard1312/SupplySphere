@@ -1,0 +1,141 @@
+table FactDelayPredictions
+	lineageTag: 219e3070-42eb-4f88-8fb4-2c18757dc99c
+
+	column order_item_key
+		dataType: string
+		lineageTag: 2331ef42-8041-473c-b802-9594bf6c8c4b
+		summarizeBy: none
+		sourceColumn: order_item_key
+
+	column order_key
+		dataType: string
+		lineageTag: 0305abeb-f755-4b50-baad-f00398d70c6e
+		summarizeBy: none
+		sourceColumn: order_key
+
+	column order_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 67f95c36-bff0-4b8b-bc2c-d1e1f10f32b7
+		summarizeBy: none
+		sourceColumn: order_date
+
+	column source_system_id
+		dataType: string
+		lineageTag: 3aaffd29-419f-4d52-bc0c-508d784aa753
+		summarizeBy: none
+		sourceColumn: source_system_id
+
+	column shipping_mode
+		dataType: string
+		lineageTag: 6779e4c8-3558-4a86-b2fc-cea0e9106b7e
+		summarizeBy: none
+		sourceColumn: shipping_mode
+
+	column region
+		dataType: string
+		lineageTag: e8bde125-e3f4-495a-9b54-3ac375bdd427
+		summarizeBy: none
+		sourceColumn: region
+
+	column country
+		dataType: string
+		lineageTag: 59025532-6e1a-4303-a35a-c7a8869ae62d
+		summarizeBy: none
+		sourceColumn: country
+
+	column category_name
+		dataType: string
+		lineageTag: 99a9ee55-5719-431b-8c46-93de34b63fcd
+		summarizeBy: none
+		sourceColumn: category_name
+
+	column scheduled_shipping_days
+		dataType: double
+		formatString: #,0.00
+		lineageTag: f5f9ca3c-7d51-4cdf-b07d-09ee7be57311
+		summarizeBy: sum
+		sourceColumn: scheduled_shipping_days
+
+	column actual_delay_label
+		dataType: int64
+		formatString: 0
+		lineageTag: 754b7af1-52e2-486f-b7dc-612f7e1ed5d7
+		summarizeBy: sum
+		sourceColumn: actual_delay_label
+
+	column predicted_delay_prob
+		dataType: double
+		formatString: #,0.00
+		lineageTag: b74b5fda-5ad0-4e49-894e-80922e84b0ef
+		summarizeBy: sum
+		sourceColumn: predicted_delay_prob
+
+	column predicted_late_flag
+		dataType: int64
+		formatString: 0
+		lineageTag: 0a817556-e746-4e09-803d-859eee1f56df
+		summarizeBy: sum
+		sourceColumn: predicted_late_flag
+
+	column risk_band
+		dataType: string
+		lineageTag: 7fb3efb5-1cc8-40c6-827d-1d63614c38cd
+		summarizeBy: none
+		sourceColumn: risk_band
+
+	column estimated_delay_cost_usd
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 352c7d48-3887-4cd3-99ce-46166e5d0772
+		summarizeBy: sum
+		sourceColumn: estimated_delay_cost_usd
+
+	column model_name
+		dataType: string
+		lineageTag: acb0be97-ce8f-418e-b8b4-9b18d1fee7ac
+		summarizeBy: none
+		sourceColumn: model_name
+
+	column model_roc_auc
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 0683590a-b3b6-42fa-9de6-62b4a3f3e2d2
+		summarizeBy: sum
+		sourceColumn: model_roc_auc
+
+	column model_precision
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 86c94868-1498-4d8f-a612-f227338dd448
+		summarizeBy: sum
+		sourceColumn: model_precision
+
+	column model_recall
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 41aa9a65-3ece-48ac-8849-6558a3ba5e21
+		summarizeBy: sum
+		sourceColumn: model_recall
+
+	column is_holdout_prediction
+		dataType: boolean
+		lineageTag: d671ac2e-94fa-4e87-b915-cdfbaa99677f
+		summarizeBy: none
+		sourceColumn: is_holdout_prediction
+
+	column is_synthetic
+		dataType: boolean
+		lineageTag: 74a3cc93-a42e-4379-be91-11a485e6c051
+		summarizeBy: none
+		sourceColumn: is_synthetic
+
+	partition FactDelayPredictions = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataRoot & "\FactDelayPredictions.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"order_item_key", type text}, {"order_key", type text}, {"order_date", type date}, {"source_system_id", type text}, {"shipping_mode", type text}, {"region", type text}, {"country", type text}, {"category_name", type text}, {"scheduled_shipping_days", type number}, {"actual_delay_label", Int64.Type}, {"predicted_delay_prob", type number}, {"predicted_late_flag", Int64.Type}, {"risk_band", type text}, {"estimated_delay_cost_usd", type number}, {"model_name", type text}, {"model_roc_auc", type number}, {"model_precision", type number}, {"model_recall", type number}, {"is_holdout_prediction", type logical}, {"is_synthetic", type logical}})
+				in
+				    Typed

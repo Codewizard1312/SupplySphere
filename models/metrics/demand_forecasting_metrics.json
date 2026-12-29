@@ -1,0 +1,107 @@
+{
+  "models_compared": [
+    "Seasonal_Naive",
+    "Moving_Average_4W",
+    "Holt_Winters_ETS",
+    "SARIMA",
+    "XGBoost_Lags"
+  ],
+  "series_results": {
+    "DATACO_TOTAL": {
+      "source_system_id": "DATACO",
+      "history_weeks": 160,
+      "validation_weeks": 12,
+      "champion_model": "Moving_Average_4W",
+      "models": {
+        "Seasonal_Naive": {
+          "mae": 2170.67,
+          "rmse": 2171.79,
+          "wape": 4.5269,
+          "mape": 4.527,
+          "forecast_accuracy": 0.0,
+          "bias": 4.5269
+        },
+        "Moving_Average_4W": {
+          "mae": 0.5,
+          "rmse": 0.5,
+          "wape": 0.001,
+          "mape": 0.001,
+          "forecast_accuracy": 0.999,
+          "bias": 0.0
+        },
+        "Holt_Winters_ETS": {
+          "mae": 405.73,
+          "rmse": 421.22,
+          "wape": 0.8462,
+          "mape": 0.8462,
+          "forecast_accuracy": 0.1538,
+          "bias": -0.8462
+        },
+        "SARIMA": {
+          "mae": 23.38,
+          "rmse": 33.71,
+          "wape": 0.0487,
+          "mape": 0.0488,
+          "forecast_accuracy": 0.9513,
+          "bias": 0.0476
+        },
+        "XGBoost_Lags": {
+          "mae": 15.03,
+          "rmse": 16.07,
+          "wape": 0.0314,
+          "mape": 0.0314,
+          "forecast_accuracy": 0.9686,
+          "bias": 0.0314
+        }
+      }
+    },
+    "OLIST_TOTAL": {
+      "source_system_id": "OLIST",
+      "history_weeks": 103,
+      "validation_weeks": 12,
+      "champion_model": "Moving_Average_4W",
+      "models": {
+        "Seasonal_Naive": {
+          "mae": 727.42,
+          "rmse": 816.78,
+          "wape": 0.4255,
+          "mape": 0.3944,
+          "forecast_accuracy": 0.5745,
+          "bias": -0.4225
+        },
+        "Moving_Average_4W": {
+          "mae": 320.83,
+          "rmse": 399.39,
+          "wape": 0.1877,
+          "mape": 0.2059,
+          "forecast_accuracy": 0.8123,
+          "bias": -0.034
+        },
+        "Holt_Winters_ETS": {
+          "mae": 424.19,
+          "rmse": 480.39,
+          "wape": 0.2482,
+          "mape": 0.2458,
+          "forecast_accuracy": 0.7518,
+          "bias": -0.1634
+        },
+        "SARIMA": {
+          "mae": 327.48,
+          "rmse": 390.14,
+          "wape": 0.1916,
+          "mape": 0.2126,
+          "forecast_accuracy": 0.8084,
+          "bias": -0.0313
+        },
+        "XGBoost_Lags": {
+          "mae": 348.43,
+          "rmse": 428.21,
+          "wape": 0.2038,
+          "mape": 0.2486,
+          "forecast_accuracy": 0.7962,
+          "bias": 0.0769
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "dataco_order_items": {
+    "rows": 180519,
+    "unique_orders": 65752,
+    "null_pct": {
+      "review_score": 100.0
+    },
+    "date_min": "2015-01-01",
+    "date_max": "2018-01-31",
+    "revenue_usd_sum": 33054402.04
+  },
+  "olist_order_items": {
+    "rows": 112650,
+    "unique_orders": 98666,
+    "null_pct": {
+      "ship_date": 1.06,
+      "actual_delivery_date": 2.18,
+      "actual_shipping_days": 2.18,
+      "delay_days": 2.18,
+      "review_score": 0.84
+    },
+    "date_min": "2016-09-04",
+    "date_max": "2018-09-03",
+    "revenue_usd_sum": 3883137.93
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "table_counts": {
+    "DimDate": 4199,
+    "DimProduct": 33069,
+    "DimProductCategory": 126,
+    "DimCustomer": 116072,
+    "DimSupplier": 120,
+    "DimWarehouse": 12,
+    "DimGeography": 8072,
+    "DimShippingMode": 7,
+    "DimCarrier": 8,
+    "DimSourceSystem": 3,
+    "DimRiskCategory": 7,
+    "DimCurrency": 2,
+    "FactOrders": 164418,
+    "FactOrderItems": 293169,
+    "FactShipments": 164418,
+    "FactInventorySnapshots": 3840,
+    "FactInventoryMovements": 7144,
+    "FactProcurement": 4500,
+    "FactWarehouseOperations": 288,
+    "FactSupplierPerformance": 2167,
+    "FactOperationalCosts": 1152,
+    "FactDemandForecast": 520,
+    "FactDelayPredictions": 58143,
+    "FactSupplierRisk": 120,
+    "FactDisruptionEvents": 180,
+    "DimModelComparison": 16,
+    "DimCostForecast": 27,
+    "DimDelayFeatureImportance": 15
+  },
+  "duckdb_path": "C:\\Users\\Ayush Bhushan\\Desktop\\B.tech CSE AIML\\Data_Analytics_Portfolio\\PowerBI_Projects\\SupplySphere\\data\\processed\\supplysphere.duckdb"
+}

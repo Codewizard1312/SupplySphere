@@ -1,0 +1,142 @@
+table FactWarehouseOperations
+	lineageTag: 3975bde1-3796-498f-b6f2-915515e7afa8
+
+	column ops_month
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 3546a034-1266-4b68-b0ac-6da7761cdc55
+		summarizeBy: none
+		sourceColumn: ops_month
+
+	column warehouse_id
+		dataType: string
+		lineageTag: 97493bb2-828b-4843-a8f4-9abff84a6563
+		summarizeBy: none
+		sourceColumn: warehouse_id
+
+	column storage_capacity_units
+		dataType: int64
+		formatString: 0
+		lineageTag: 410f4974-d4d2-4b1a-8293-291d4351bd39
+		summarizeBy: sum
+		sourceColumn: storage_capacity_units
+
+	column stored_units
+		dataType: int64
+		formatString: 0
+		lineageTag: 0f4d8777-ffbf-4d70-8c1a-b0631f06b180
+		summarizeBy: sum
+		sourceColumn: stored_units
+
+	column utilization_rate
+		dataType: double
+		formatString: #,0.00
+		lineageTag: e9a10c49-0898-4941-b2e3-94c311bbbb01
+		summarizeBy: sum
+		sourceColumn: utilization_rate
+
+	column inbound_units
+		dataType: int64
+		formatString: 0
+		lineageTag: eb4ce161-a5d7-42ac-a228-382fcea48b2d
+		summarizeBy: sum
+		sourceColumn: inbound_units
+
+	column outbound_units
+		dataType: int64
+		formatString: 0
+		lineageTag: a5035c7a-9f34-46a5-817f-6ceecef17a19
+		summarizeBy: sum
+		sourceColumn: outbound_units
+
+	column orders_processed
+		dataType: int64
+		formatString: 0
+		lineageTag: 66c34556-1f8b-4494-8a9e-da9c5146d2ca
+		summarizeBy: sum
+		sourceColumn: orders_processed
+
+	column orders_fulfilled_on_time
+		dataType: int64
+		formatString: 0
+		lineageTag: 4f8ab9db-8d04-4d25-af76-a5206218e672
+		summarizeBy: sum
+		sourceColumn: orders_fulfilled_on_time
+
+	column picking_accuracy_rate
+		dataType: double
+		formatString: #,0.00
+		lineageTag: f618e4ee-13f7-4541-bb40-1f5ff1ff3d3f
+		summarizeBy: sum
+		sourceColumn: picking_accuracy_rate
+
+	column avg_processing_hours
+		dataType: double
+		formatString: #,0.00
+		lineageTag: e204dc92-afd6-4f13-ba6c-40cd934ed7f2
+		summarizeBy: sum
+		sourceColumn: avg_processing_hours
+
+	column fixed_cost_usd
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 6c2445e8-65b3-411c-bb49-c3098f51a705
+		summarizeBy: sum
+		sourceColumn: fixed_cost_usd
+
+	column labor_cost_usd
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 95d43442-016f-4ab7-ac0f-7c2de93b1503
+		summarizeBy: sum
+		sourceColumn: labor_cost_usd
+
+	column utility_cost_usd
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 0bcb28bb-04fa-4544-8bcf-5647e0881e35
+		summarizeBy: sum
+		sourceColumn: utility_cost_usd
+
+	column maintenance_cost_usd
+		dataType: double
+		formatString: #,0.00
+		lineageTag: b0f16378-6591-40c1-93ef-6b01056f68cc
+		summarizeBy: sum
+		sourceColumn: maintenance_cost_usd
+
+	column total_warehouse_cost_usd
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 4963cf80-9eb0-4549-9579-62df4fcab0c3
+		summarizeBy: sum
+		sourceColumn: total_warehouse_cost_usd
+
+	column budget_cost_usd
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 267300b2-5fd0-4e34-bf04-5ec115fcd7a5
+		summarizeBy: sum
+		sourceColumn: budget_cost_usd
+
+	column source_system_id
+		dataType: string
+		lineageTag: 319a8877-113e-47d4-8b7d-f58e328570fd
+		summarizeBy: none
+		sourceColumn: source_system_id
+
+	column is_synthetic
+		dataType: boolean
+		lineageTag: fd728283-e347-418e-a00a-a8d90effe956
+		summarizeBy: none
+		sourceColumn: is_synthetic
+
+	partition FactWarehouseOperations = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataRoot & "\FactWarehouseOperations.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"ops_month", type date}, {"warehouse_id", type text}, {"storage_capacity_units", Int64.Type}, {"stored_units", Int64.Type}, {"utilization_rate", type number}, {"inbound_units", Int64.Type}, {"outbound_units", Int64.Type}, {"orders_processed", Int64.Type}, {"orders_fulfilled_on_time", Int64.Type}, {"picking_accuracy_rate", type number}, {"avg_processing_hours", type number}, {"fixed_cost_usd", type number}, {"labor_cost_usd", type number}, {"utility_cost_usd", type number}, {"maintenance_cost_usd", type number}, {"total_warehouse_cost_usd", type number}, {"budget_cost_usd", type number}, {"source_system_id", type text}, {"is_synthetic", type logical}})
+				in
+				    Typed

@@ -1,0 +1,43 @@
+table DimCurrency
+	lineageTag: 1c4736f7-9203-4edd-861c-b44445c511e3
+
+	column currency_code
+		dataType: string
+		lineageTag: d08c38ca-244d-48d2-8746-0e8bf4e3fe82
+		summarizeBy: none
+		sourceColumn: currency_code
+
+	column currency_name
+		dataType: string
+		lineageTag: 22b8b4a8-cbd0-43e7-aea9-4a684dae02de
+		summarizeBy: none
+		sourceColumn: currency_name
+
+	column symbol
+		dataType: string
+		lineageTag: 8f5a6937-72b7-404f-a85d-cf9020c54292
+		summarizeBy: none
+		sourceColumn: symbol
+
+	column to_usd_rate
+		dataType: double
+		formatString: #,0.00
+		lineageTag: f6c554c1-351b-4898-9f66-51d0e4c3d239
+		summarizeBy: sum
+		sourceColumn: to_usd_rate
+
+	column conversion_note
+		dataType: string
+		lineageTag: a7599c70-b3b3-44ee-9ed2-0c1a23ee70e5
+		summarizeBy: none
+		sourceColumn: conversion_note
+
+	partition DimCurrency = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataRoot & "\DimCurrency.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"currency_code", type text}, {"currency_name", type text}, {"symbol", type text}, {"to_usd_rate", type number}, {"conversion_note", type text}})
+				in
+				    Typed

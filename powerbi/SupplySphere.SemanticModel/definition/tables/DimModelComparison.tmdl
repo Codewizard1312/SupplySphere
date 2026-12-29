@@ -1,0 +1,75 @@
+table DimModelComparison
+	lineageTag: f94ae227-612d-4159-813f-c0f77a0a59f5
+
+	column pipeline
+		dataType: string
+		lineageTag: 9dc6a045-7062-47bb-9ef1-1c18087a21b1
+		summarizeBy: none
+		sourceColumn: pipeline
+
+	column dataset_scope
+		dataType: string
+		lineageTag: 46dd42f0-f520-43aa-be39-1d672b4628d6
+		summarizeBy: none
+		sourceColumn: dataset_scope
+
+	column model_name
+		dataType: string
+		lineageTag: e8f81e80-2b8f-4956-b3cc-8237478dfd77
+		summarizeBy: none
+		sourceColumn: model_name
+
+	column is_champion
+		dataType: boolean
+		lineageTag: 60036a76-6f10-4f89-afc9-da3d07472caa
+		summarizeBy: none
+		sourceColumn: is_champion
+
+	column primary_metric_name
+		dataType: string
+		lineageTag: babaf2f0-509e-4c9b-981e-45c76a8b7647
+		summarizeBy: none
+		sourceColumn: primary_metric_name
+
+	column primary_metric_value
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 740adc87-f6a9-499b-9164-6a36eab912d3
+		summarizeBy: sum
+		sourceColumn: primary_metric_value
+
+	column secondary_metric_name
+		dataType: string
+		lineageTag: ebab7f47-badd-4e46-9597-4172cde71082
+		summarizeBy: none
+		sourceColumn: secondary_metric_name
+
+	column secondary_metric_value
+		dataType: double
+		formatString: #,0.00
+		lineageTag: b8beeadd-f53e-4d4b-9e33-b4986306dc45
+		summarizeBy: sum
+		sourceColumn: secondary_metric_value
+
+	column tertiary_metric_name
+		dataType: string
+		lineageTag: 51ef8759-f479-45e6-ad21-8d52ef125234
+		summarizeBy: none
+		sourceColumn: tertiary_metric_name
+
+	column tertiary_metric_value
+		dataType: double
+		formatString: #,0.00
+		lineageTag: f1fb506b-d63e-4777-a8a3-09fbd44cab16
+		summarizeBy: sum
+		sourceColumn: tertiary_metric_value
+
+	partition DimModelComparison = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataRoot & "\DimModelComparison.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"pipeline", type text}, {"dataset_scope", type text}, {"model_name", type text}, {"is_champion", type logical}, {"primary_metric_name", type text}, {"primary_metric_value", type number}, {"secondary_metric_name", type text}, {"secondary_metric_value", type number}, {"tertiary_metric_name", type text}, {"tertiary_metric_value", type number}})
+				in
+				    Typed

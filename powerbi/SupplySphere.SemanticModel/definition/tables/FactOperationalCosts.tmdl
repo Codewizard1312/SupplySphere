@@ -1,0 +1,57 @@
+table FactOperationalCosts
+	lineageTag: 13fd835c-85d9-4908-9584-32ac65cafce8
+
+	column cost_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 744c30cf-1c17-4b43-b29f-993f266c96b7
+		summarizeBy: none
+		sourceColumn: cost_date
+
+	column warehouse_id
+		dataType: string
+		lineageTag: 4c0c46cb-ad0c-4b87-b338-448b40a19076
+		summarizeBy: none
+		sourceColumn: warehouse_id
+
+	column source_system_id
+		dataType: string
+		lineageTag: 0082ae7b-a9ef-4e61-aea4-38ec682ec74b
+		summarizeBy: none
+		sourceColumn: source_system_id
+
+	column cost_category
+		dataType: string
+		lineageTag: bd5013a0-8694-45d9-b592-ed037e6002d0
+		summarizeBy: none
+		sourceColumn: cost_category
+
+	column actual_cost_usd
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 6467458d-eee7-49a8-8a11-3d692ab3d5c9
+		summarizeBy: sum
+		sourceColumn: actual_cost_usd
+
+	column budget_cost_usd
+		dataType: double
+		formatString: #,0.00
+		lineageTag: c33351eb-2c15-4213-b028-83aed0cf8cc4
+		summarizeBy: sum
+		sourceColumn: budget_cost_usd
+
+	column is_synthetic
+		dataType: boolean
+		lineageTag: f75028f8-8555-4a20-ae6b-49f90a28e195
+		summarizeBy: none
+		sourceColumn: is_synthetic
+
+	partition FactOperationalCosts = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataRoot & "\FactOperationalCosts.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"cost_date", type date}, {"warehouse_id", type text}, {"source_system_id", type text}, {"cost_category", type text}, {"actual_cost_usd", type number}, {"budget_cost_usd", type number}, {"is_synthetic", type logical}})
+				in
+				    Typed

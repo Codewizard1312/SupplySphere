@@ -1,0 +1,9 @@
+{
+  "model": "Holt_Linear_ETS",
+  "history_months": 24,
+  "validation_months": 4,
+  "mae_usd": 15953.47,
+  "rmse_usd": 16809.39,
+  "wape": 0.0052,
+  "note": "Forecasts synthetic warehouse + freight operating costs (3 months ahead)."
+}
