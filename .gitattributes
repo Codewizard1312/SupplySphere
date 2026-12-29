@@ -1,0 +1,16 @@
+* text=auto
+*.pbip text eol=lf
+*.pbir text eol=lf
+*.tmdl text eol=lf
+*.json text eol=lf
+*.sql text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.dax text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.png binary
+*.jpg binary
+*.parquet binary
+*.duckdb binary
+*.pbix binary

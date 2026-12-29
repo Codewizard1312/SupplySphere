@@ -1,0 +1,86 @@
+route_id,origin_country,origin_region,origin_city,origin_lat,origin_lon,destination_warehouse_id,destination_country,destination_region,destination_city,destination_lat,destination_lon,carrier_id,transport_mode,estimated_distance_km,is_distance_estimated,est_transit_days,base_cost_per_shipment_usd,co2_kg_per_shipment_est,route_risk_factor,source_system_id,is_synthetic
+RT-001,Brazil,Latin America,Curitiba,-25.2563,-49.6139,WH-012,Japan,Asia Pacific,Tokyo,35.6762,139.6503,CAR-002,Ocean,21897.3,True,37.7,5594.82,570.73,0.29,SYN_OPS,True
+RT-002,Vietnam,Asia Pacific,Ho Chi Minh City,11.5207,106.8053,WH-011,China,Asia Pacific,Shanghai,31.2304,121.4737,CAR-006,Road,3138.7,True,4.9,2645.48,769.06,0.292,SYN_OPS,True
+RT-003,USA,North America,Dallas,32.2648,-96.1243,WH-003,USA,North America,Chicago,41.8781,-87.6298,CAR-004,Road,1541.5,True,4.0,1469.53,309.02,0.314,SYN_OPS,True
+RT-004,India,Asia Pacific,Pune,17.9275,72.9233,WH-006,Netherlands,Europe,Rotterdam,51.9244,4.4777,CAR-001,Air,8233.4,True,3.8,7902.35,8056.41,0.372,SYN_OPS,True
+RT-005,China,Asia Pacific,Shanghai,31.8214,121.2567,WH-004,Brazil,Latin America,Sao Paulo,-23.5505,-46.6333,CAR-002,Ocean,21843.1,True,37.4,10550.35,483.58,0.397,SYN_OPS,True
+RT-006,China,Asia Pacific,Shanghai,30.6595,120.7667,WH-012,Japan,Asia Pacific,Tokyo,35.6762,139.6503,CAR-001,Air,2171.8,True,1.1,2168.99,2071.9,0.179,SYN_OPS,True
+RT-007,India,Asia Pacific,Pune,18.9042,73.2508,WH-012,Japan,Asia Pacific,Tokyo,35.6762,139.6503,CAR-007,Ocean,7901.8,True,13.7,3250.04,110.91,0.263,SYN_OPS,True
+RT-008,India,Asia Pacific,Pune,17.9275,72.9233,WH-012,Japan,Asia Pacific,Tokyo,35.6762,139.6503,CAR-005,Air,8003.1,True,1.9,11880.24,9166.01,0.306,SYN_OPS,True
+RT-009,Japan,Asia Pacific,Osaka,34.7068,135.0157,WH-010,India,Asia Pacific,Mumbai,19.076,72.8777,CAR-001,Air,7438.2,True,3.1,7605.68,8191.19,0.222,SYN_OPS,True
+RT-010,USA,North America,Dallas,32.2855,-97.1676,WH-001,USA,North America,Newark,40.7357,-74.1724,CAR-008,Rail,2655.9,True,5.1,1693.28,138.21,0.05,SYN_OPS,True
+RT-011,China,Asia Pacific,Shanghai,31.3863,121.5147,WH-002,USA,North America,Ontario,34.0633,-117.6509,CAR-002,Ocean,12341.4,True,21.8,4487.96,315.98,0.249,SYN_OPS,True
+RT-012,Vietnam,Asia Pacific,Ho Chi Minh City,11.1822,107.2813,WH-006,Netherlands,Europe,Rotterdam,51.9244,4.4777,CAR-002,Ocean,11669.1,True,20.8,4556.4,321.18,0.477,SYN_OPS,True
+RT-013,USA,North America,Dallas,32.0441,-96.9312,WH-008,United Kingdom,Europe,Birmingham,52.4862,-1.8904,CAR-002,Ocean,8915.0,True,16.4,3406.93,235.17,0.056,SYN_OPS,True
+RT-014,USA,North America,Dallas,31.9711,-96.4787,WH-002,USA,North America,Ontario,34.0633,-117.6509,CAR-005,Air,2341.3,True,2.2,3961.32,2787.17,0.176,SYN_OPS,True
+RT-015,USA,North America,Dallas,32.2648,-96.1243,WH-008,United Kingdom,Europe,Birmingham,52.4862,-1.8904,CAR-007,Ocean,8834.4,True,16.6,3745.49,216.11,0.201,SYN_OPS,True
+RT-016,China,Asia Pacific,Shanghai,30.5558,121.1432,WH-004,Brazil,Latin America,Sao Paulo,-23.5505,-46.6333,CAR-005,Air,21921.1,True,5.0,35741.27,27019.92,0.275,SYN_OPS,True
+RT-017,Brazil,Latin America,Curitiba,-25.5978,-49.4815,WH-005,Mexico,Latin America,Monterrey,25.6866,-100.3161,CAR-005,Air,9312.4,True,2.3,9564.47,8376.1,0.228,SYN_OPS,True
+RT-018,Mexico,Latin America,Guadalajara,20.96,-102.6213,WH-005,Mexico,Latin America,Monterrey,25.6866,-100.3161,CAR-008,Rail,679.5,True,1.8,440.12,24.23,0.157,SYN_OPS,True
+RT-019,India,Asia Pacific,Pune,18.9042,73.2508,WH-005,Mexico,Latin America,Monterrey,25.6866,-100.3161,CAR-005,Air,17709.8,True,5.2,16735.27,19895.94,0.163,SYN_OPS,True
+RT-020,Mexico,Latin America,Guadalajara,21.0594,-103.3106,WH-003,USA,North America,Chicago,41.8781,-87.6298,CAR-003,Rail,3234.7,True,4.2,2568.34,210.87,0.411,SYN_OPS,True
+RT-021,Netherlands,Europe,Eindhoven,51.3469,4.7574,WH-007,Germany,Europe,Frankfurt,50.1109,8.6821,CAR-008,Rail,364.0,True,3.0,362.56,8.64,0.247,SYN_OPS,True
+RT-022,China,Asia Pacific,Shanghai,31.8563,121.329,WH-010,India,Asia Pacific,Mumbai,19.076,72.8777,CAR-001,Air,5927.8,True,3.5,5872.33,3214.54,0.407,SYN_OPS,True
+RT-023,Japan,Asia Pacific,Osaka,34.2982,135.6824,WH-012,Japan,Asia Pacific,Tokyo,35.6762,139.6503,CAR-008,Rail,463.2,True,2.6,416.01,18.0,0.05,SYN_OPS,True
+RT-024,USA,North America,Dallas,33.2568,-96.6813,WH-004,Brazil,Latin America,Sao Paulo,-23.5505,-46.6333,CAR-001,Air,9729.1,True,2.6,13957.06,6057.16,0.13,SYN_OPS,True
+RT-025,India,Asia Pacific,Pune,19.4507,74.4633,WH-007,Germany,Europe,Frankfurt,50.1109,8.6821,CAR-007,Ocean,7841.6,True,13.6,2855.67,154.71,0.323,SYN_OPS,True
+RT-026,China,Asia Pacific,Shanghai,31.8563,121.329,WH-004,Brazil,Latin America,Sao Paulo,-23.5505,-46.6333,CAR-002,Ocean,21847.1,True,36.1,10215.56,721.3,0.175,SYN_OPS,True
+RT-027,Mexico,Latin America,Guadalajara,20.9455,-102.5507,WH-008,United Kingdom,Europe,Birmingham,52.4862,-1.8904,CAR-002,Ocean,10460.9,True,19.0,4376.71,137.76,0.611,SYN_OPS,True
+RT-028,China,Asia Pacific,Shanghai,30.9727,121.4496,WH-011,China,Asia Pacific,Shanghai,31.2304,121.4737,CAR-008,Rail,180.0,True,2.7,240.62,4.12,0.302,SYN_OPS,True
+RT-029,USA,North America,Dallas,32.7697,-97.158,WH-007,Germany,Europe,Frankfurt,50.1109,8.6821,CAR-005,Air,9768.3,True,2.9,10531.92,10219.81,0.32,SYN_OPS,True
+RT-030,India,Asia Pacific,Pune,17.6737,73.112,WH-001,USA,North America,Newark,40.7357,-74.1724,CAR-005,Air,14979.2,True,3.2,17029.56,12340.61,0.495,SYN_OPS,True
+RT-031,Vietnam,Asia Pacific,Ho Chi Minh City,10.4632,106.7056,WH-006,Netherlands,Europe,Rotterdam,51.9244,4.4777,CAR-002,Ocean,11699.8,True,21.7,3683.58,331.32,0.408,SYN_OPS,True
+RT-032,Mexico,Latin America,Guadalajara,20.8575,-102.9601,WH-003,USA,North America,Chicago,41.8781,-87.6298,CAR-005,Air,3237.5,True,2.2,2938.1,3664.96,0.467,SYN_OPS,True
+RT-033,USA,North America,Dallas,32.4948,-96.8688,WH-009,Singapore,Asia Pacific,Singapore,1.3521,103.8198,CAR-001,Air,18488.8,True,4.9,19799.35,9832.47,0.593,SYN_OPS,True
+RT-034,China,Asia Pacific,Shanghai,30.8836,121.5214,WH-006,Netherlands,Europe,Rotterdam,51.9244,4.4777,CAR-007,Ocean,10574.8,True,20.0,2447.39,250.72,0.322,SYN_OPS,True
+RT-035,USA,North America,Dallas,32.7353,-96.8082,WH-010,India,Asia Pacific,Mumbai,19.076,72.8777,CAR-005,Air,16697.5,True,4.6,24708.99,22737.64,0.286,SYN_OPS,True
+RT-036,USA,North America,Dallas,32.2308,-96.8993,WH-004,Brazil,Latin America,Sao Paulo,-23.5505,-46.6333,CAR-005,Air,9655.1,True,2.2,9925.46,5288.17,0.261,SYN_OPS,True
+RT-037,China,Asia Pacific,Shanghai,31.8214,121.2567,WH-005,Mexico,Latin America,Monterrey,25.6866,-100.3161,CAR-007,Ocean,14451.4,True,24.9,4600.49,406.39,0.343,SYN_OPS,True
+RT-038,India,Asia Pacific,Pune,18.3369,73.7394,WH-010,India,Asia Pacific,Mumbai,19.076,72.8777,CAR-008,Rail,180.0,True,1.0,234.25,10.48,0.06,SYN_OPS,True
+RT-039,China,Asia Pacific,Shanghai,31.2936,121.7848,WH-005,Mexico,Latin America,Monterrey,25.6866,-100.3161,CAR-001,Air,14466.8,True,5.1,15700.08,15556.11,0.446,SYN_OPS,True
+RT-040,USA,North America,Dallas,32.5302,-96.8061,WH-009,Singapore,Asia Pacific,Singapore,1.3521,103.8198,CAR-001,Air,18488.8,True,3.4,16026.83,19027.28,0.05,SYN_OPS,True
+RT-041,USA,North America,Dallas,31.9711,-96.4787,WH-008,United Kingdom,Europe,Birmingham,52.4862,-1.8904,CAR-007,Ocean,8889.3,True,17.1,3750.89,198.67,0.382,SYN_OPS,True
+RT-042,Germany,Europe,Stuttgart,48.771,9.0986,WH-002,USA,North America,Ontario,34.0633,-117.6509,CAR-007,Ocean,11096.9,True,19.6,3033.07,333.78,0.558,SYN_OPS,True
+RT-043,India,Asia Pacific,Pune,19.4507,74.4633,WH-011,China,Asia Pacific,Shanghai,31.2304,121.4737,CAR-005,Air,5739.7,True,3.8,6133.64,8214.07,0.169,SYN_OPS,True
+RT-044,Germany,Europe,Stuttgart,48.6942,8.9862,WH-002,USA,North America,Ontario,34.0633,-117.6509,CAR-007,Ocean,11097.9,True,19.8,3410.2,200.42,0.684,SYN_OPS,True
+RT-045,Germany,Europe,Stuttgart,48.4844,9.4915,WH-001,USA,North America,Newark,40.7357,-74.1724,CAR-007,Ocean,7484.2,True,14.8,2848.95,171.69,0.189,SYN_OPS,True
+RT-046,China,Asia Pacific,Shanghai,31.3863,121.5147,WH-003,USA,North America,Chicago,41.8781,-87.6298,CAR-002,Ocean,13380.1,True,22.6,6005.58,230.72,0.475,SYN_OPS,True
+RT-047,USA,North America,Dallas,33.0399,-95.7127,WH-010,India,Asia Pacific,Mumbai,19.076,72.8777,CAR-007,Ocean,16631.7,True,29.5,4840.21,507.5,0.546,SYN_OPS,True
+RT-048,USA,North America,Dallas,32.829,-96.4675,WH-012,Japan,Asia Pacific,Tokyo,35.6762,139.6503,CAR-007,Ocean,12293.1,True,22.0,5211.44,403.89,0.395,SYN_OPS,True
+RT-049,Brazil,Latin America,Curitiba,-25.4079,-49.5795,WH-010,India,Asia Pacific,Mumbai,19.076,72.8777,CAR-001,Air,16631.3,True,4.2,24975.94,13943.01,0.05,SYN_OPS,True
+RT-050,Germany,Europe,Stuttgart,49.0023,8.9631,WH-007,Germany,Europe,Frankfurt,50.1109,8.6821,CAR-006,Road,180.0,True,1.3,307.02,27.32,0.353,SYN_OPS,True
+RT-051,Mexico,Latin America,Guadalajara,20.7921,-103.4706,WH-003,USA,North America,Chicago,41.8781,-87.6298,CAR-003,Rail,3274.9,True,6.2,2560.91,94.12,0.107,SYN_OPS,True
+RT-052,Brazil,Latin America,Curitiba,-26.11,-49.6065,WH-005,Mexico,Latin America,Monterrey,25.6866,-100.3161,CAR-005,Air,9346.8,True,3.5,11766.66,8631.89,0.05,SYN_OPS,True
+RT-053,USA,North America,Dallas,32.7697,-97.158,WH-007,Germany,Europe,Frankfurt,50.1109,8.6821,CAR-002,Ocean,9768.3,True,17.4,4409.67,288.19,0.21,SYN_OPS,True
+RT-054,China,Asia Pacific,Shanghai,31.3892,121.6959,WH-008,United Kingdom,Europe,Birmingham,52.4862,-1.8904,CAR-005,Air,10862.4,True,4.3,10741.51,11934.63,0.295,SYN_OPS,True
+RT-055,USA,North America,Dallas,31.9711,-96.4787,WH-009,Singapore,Asia Pacific,Singapore,1.3521,103.8198,CAR-005,Air,18570.0,True,5.0,19985.22,19138.36,0.162,SYN_OPS,True
+RT-056,Brazil,Latin America,Curitiba,-25.4079,-49.5795,WH-005,Mexico,Latin America,Monterrey,25.6866,-100.3161,CAR-002,Ocean,9287.0,True,17.7,4595.06,300.87,0.43,SYN_OPS,True
+RT-057,Germany,Europe,Stuttgart,48.6754,8.1906,WH-010,India,Asia Pacific,Mumbai,19.076,72.8777,CAR-007,Ocean,7765.7,True,14.0,3388.02,205.51,0.414,SYN_OPS,True
+RT-058,China,Asia Pacific,Shanghai,31.1296,121.5347,WH-001,USA,North America,Newark,40.7357,-74.1724,CAR-002,Ocean,13997.5,True,25.1,5876.31,326.03,0.295,SYN_OPS,True
+RT-059,USA,North America,Dallas,32.7697,-97.158,WH-003,USA,North America,Chicago,41.8781,-87.6298,CAR-003,Rail,1552.5,True,3.8,1336.28,56.94,0.05,SYN_OPS,True
+RT-060,Brazil,Latin America,Curitiba,-25.0029,-49.7301,WH-001,USA,North America,Newark,40.7357,-74.1724,CAR-005,Air,9125.9,True,2.5,11957.16,13573.1,0.363,SYN_OPS,True
+RT-061,China,Asia Pacific,Shanghai,30.7969,121.6115,WH-007,Germany,Europe,Frankfurt,50.1109,8.6821,CAR-007,Ocean,10461.8,True,19.4,3253.81,215.69,0.264,SYN_OPS,True
+RT-062,China,Asia Pacific,Shanghai,30.8836,121.5214,WH-004,Brazil,Latin America,Sao Paulo,-23.5505,-46.6333,CAR-002,Ocean,21935.5,True,37.8,5962.55,474.1,0.277,SYN_OPS,True
+RT-063,Netherlands,Europe,Eindhoven,51.5141,5.1051,WH-001,USA,North America,Newark,40.7357,-74.1724,CAR-007,Ocean,6984.9,True,13.2,2184.33,123.72,0.398,SYN_OPS,True
+RT-064,China,Asia Pacific,Shanghai,31.4402,120.8759,WH-010,India,Asia Pacific,Mumbai,19.076,72.8777,CAR-007,Ocean,5873.3,True,11.3,2371.06,141.44,0.05,SYN_OPS,True
+RT-065,Vietnam,Asia Pacific,Ho Chi Minh City,11.5622,106.56,WH-011,China,Asia Pacific,Shanghai,31.2304,121.4737,CAR-005,Air,3151.0,True,2.9,3810.43,4062.27,0.082,SYN_OPS,True
+RT-066,Brazil,Latin America,Curitiba,-25.0029,-49.7301,WH-010,India,Asia Pacific,Mumbai,19.076,72.8777,CAR-001,Air,16643.8,True,4.3,12942.04,11510.15,0.05,SYN_OPS,True
+RT-067,USA,North America,Dallas,33.2568,-96.6813,WH-011,China,Asia Pacific,Shanghai,31.2304,121.4737,CAR-007,Ocean,13926.3,True,25.2,5726.09,421.46,0.473,SYN_OPS,True
+RT-068,USA,North America,Dallas,32.8699,-96.7032,WH-007,Germany,Europe,Frankfurt,50.1109,8.6821,CAR-002,Ocean,9726.0,True,17.5,3986.67,324.73,0.457,SYN_OPS,True
+RT-069,India,Asia Pacific,Pune,18.6564,73.9831,WH-004,Brazil,Latin America,Sao Paulo,-23.5505,-46.6333,CAR-007,Ocean,16369.9,True,29.3,5356.95,428.6,0.384,SYN_OPS,True
+RT-070,India,Asia Pacific,Pune,19.1669,73.0314,WH-010,India,Asia Pacific,Mumbai,19.076,72.8777,CAR-004,Road,180.0,True,1.2,316.08,38.6,0.433,SYN_OPS,True
+RT-071,China,Asia Pacific,Shanghai,30.5558,121.1432,WH-010,India,Asia Pacific,Mumbai,19.076,72.8777,CAR-002,Ocean,5895.9,True,11.6,2265.71,109.77,0.346,SYN_OPS,True
+RT-072,Germany,Europe,Stuttgart,48.771,9.0986,WH-006,Netherlands,Europe,Rotterdam,51.9244,4.4777,CAR-006,Road,566.2,True,1.5,604.75,81.94,0.05,SYN_OPS,True
+RT-073,Taiwan,Asia Pacific,Taichung,23.5239,121.0605,WH-009,Singapore,Asia Pacific,Singapore,1.3521,103.8198,CAR-004,Road,3643.0,True,6.9,3984.89,512.41,0.615,SYN_OPS,True
+RT-074,USA,North America,Dallas,32.8858,-97.0216,WH-009,Singapore,Asia Pacific,Singapore,1.3521,103.8198,CAR-002,Ocean,18436.8,True,32.1,8991.31,585.62,0.246,SYN_OPS,True
+RT-075,USA,North America,Dallas,33.2568,-96.6813,WH-008,United Kingdom,Europe,Birmingham,52.4862,-1.8904,CAR-005,Air,8777.0,True,3.5,13644.23,13115.52,0.543,SYN_OPS,True
+RT-076,Germany,Europe,Stuttgart,48.771,9.0986,WH-008,United Kingdom,Europe,Birmingham,52.4862,-1.8904,CAR-008,Rail,1034.9,True,3.1,603.04,33.11,0.483,SYN_OPS,True
+RT-077,USA,North America,Dallas,32.829,-96.4675,WH-009,Singapore,Asia Pacific,Singapore,1.3521,103.8198,CAR-005,Air,18476.9,True,3.8,16344.34,25411.67,0.152,SYN_OPS,True
+RT-078,USA,North America,Dallas,32.0441,-96.9312,WH-006,Netherlands,Europe,Rotterdam,51.9244,4.4777,CAR-001,Air,9405.6,True,2.0,11379.97,6971.82,0.493,SYN_OPS,True
+RT-079,Mexico,Latin America,Guadalajara,20.9455,-102.5507,WH-006,Netherlands,Europe,Rotterdam,51.9244,4.4777,CAR-001,Air,10959.5,True,2.9,14306.36,5950.13,0.209,SYN_OPS,True
+RT-080,Germany,Europe,Stuttgart,48.8121,9.897,WH-012,Japan,Asia Pacific,Tokyo,35.6762,139.6503,CAR-007,Ocean,11080.0,True,20.2,3722.82,184.15,0.209,SYN_OPS,True
+RT-081,Mexico,Latin America,Guadalajara,21.1258,-102.6906,WH-009,Singapore,Asia Pacific,Singapore,1.3521,103.8198,CAR-001,Air,19115.6,True,4.6,21499.2,23193.48,0.412,SYN_OPS,True
+RT-082,China,Asia Pacific,Shanghai,30.5558,121.1432,WH-005,Mexico,Latin America,Monterrey,25.6866,-100.3161,CAR-002,Ocean,14587.3,True,25.7,4503.93,308.18,0.409,SYN_OPS,True
+RT-083,USA,North America,Dallas,32.0441,-96.9312,WH-010,India,Asia Pacific,Mumbai,19.076,72.8777,CAR-005,Air,16789.1,True,4.2,17932.46,12480.56,0.4,SYN_OPS,True
+RT-084,India,Asia Pacific,Pune,18.6216,73.6551,WH-011,China,Asia Pacific,Shanghai,31.2304,121.4737,CAR-007,Ocean,5877.1,True,10.1,2456.14,116.99,0.311,SYN_OPS,True
+RT-085,Germany,Europe,Stuttgart,48.8725,8.9373,WH-006,Netherlands,Europe,Rotterdam,51.9244,4.4777,CAR-004,Road,547.0,True,2.1,662.2,121.51,0.237,SYN_OPS,True

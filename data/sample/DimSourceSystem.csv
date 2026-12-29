@@ -1,0 +1,4 @@
+source_system_id,source_system_name,data_origin_type,native_currency,is_synthetic
+DATACO,DataCo Global Supply Chain,Real (Mendeley CC BY 4.0),USD,False
+OLIST,Olist Brazilian E-Commerce,Real (GitHub MIT),BRL,False
+SYN_OPS,Synthetic Enterprise Ops,Synthetic Supplementary,USD,True

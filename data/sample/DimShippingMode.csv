@@ -1,0 +1,8 @@
+shipping_mode_key,shipping_mode,mode_tier,target_sla_days
+SM-01,Same Day,Express Air,1
+SM-02,First Class,Priority Air,2
+SM-03,Second Class,Expedited Ground,3
+SM-04,Standard Class,Standard Ground,5
+SM-05,Express Parcel,Courier Express,4
+SM-06,Standard Parcel,Regional Parcel,7
+SM-07,Economy Parcel,Economy Ground,10

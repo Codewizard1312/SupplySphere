@@ -1,0 +1,20 @@
+[project]
+name = "supplysphere"
+version = "1.0.0"
+description = "Enterprise Global Supply Chain Intelligence Platform with Power BI (.pbip), Python ETL, DuckDB SQL Analytics, and Predictive ML."
+requires-python = ">=3.11"
+authors = [{ name = "Ayush Bhushan" }]
+license = { text = "MIT" }
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-q --tb=short"
+
+[tool.ruff]
+line-length = 110
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W"]
+ignore = ["E501"]

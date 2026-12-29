@@ -1,0 +1,8 @@
+risk_category_id,risk_category,description
+RC-01,Supplier,"Supplier reliability, defects, and concentration"
+RC-02,Inventory,"Stockouts, dead stock, and safety stock exposure"
+RC-03,Transportation,"Port congestion, customs, and transit delays"
+RC-04,Demand Volatility,Forecast error and demand spikes
+RC-05,Geographic,"Regional weather, concentration, and geopolitics"
+RC-06,Operational,"Warehouse bottlenecks, ERP, and labor strikes"
+RC-07,Financial,"Tariff shifts, FX, and purchase price variance"

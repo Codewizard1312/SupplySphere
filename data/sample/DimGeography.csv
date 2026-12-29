@@ -1,0 +1,501 @@
+region,country,state,city,latitude,longitude,geo_key
+Africa,Angola,Benguela,Benguela,33.64875412,-73.83003998,GEO-00001
+Africa,Angola,Bié,Kuito,38.81283569,-77.18642426,GEO-00002
+Africa,Angola,Huambo,Huambo,35.81311417,-77.0072937,GEO-00003
+Africa,Angola,Huila,Lubango,39.68975067,-105.0245895,GEO-00004
+Africa,Angola,Luanda,Luanda,32.68590164,-77.21334839,GEO-00005
+Africa,Angola,Malanje,Malanje,18.25786972,-66.37051392000001,GEO-00006
+Africa,Angola,Namibe,Namibe,41.09885407,-81.98916626,GEO-00007
+Africa,Argelia,Alger,Algiers,32.95711899,-80.19422913,GEO-00008
+Africa,Argelia,Annaba,Annaba,37.01370621,-77.96917725,GEO-00009
+Africa,Argelia,Batna,Barika,41.89546967,-87.71355438,GEO-00010
+Africa,Argelia,Batna,Batna,30.98091316,-82.25298309,GEO-00011
+Africa,Argelia,Bugía,Bugía,32.19872284,-104.7084274,GEO-00012
+Africa,Argelia,Béchar,Béchar,32.6425972,-97.02174377,GEO-00013
+Africa,Argelia,Constantina,Constantina,40.1901207,-88.30726624,GEO-00014
+Africa,Argelia,Djelfa,Ain Oussera,34.14176559,-117.2896729,GEO-00015
+Africa,Argelia,Djelfa,Dar Chioukh,34.0141983,-117.8547363,GEO-00016
+Africa,Argelia,Djelfa,Messaad,34.0500412,-90.34640503,GEO-00017
+Africa,Argelia,Guelma,Guelma,35.323106765,-73.8874588,GEO-00018
+Africa,Argelia,Laghouat,Laghouat,18.21690559,-66.37051392,GEO-00019
+Africa,Argelia,Mostaganem,Mostaganem,25.90687752,-97.49913788,GEO-00020
+Africa,Argelia,Orán,Orán,34.464977265,-78.80055237,GEO-00021
+Africa,Argelia,Saida,Saida,39.41918373,-74.25527954,GEO-00022
+Africa,Argelia,Sidi Bel Abbes,Sidi Bel Abbes,39.80426407,-97.697963725,GEO-00023
+Africa,Argelia,Skikda,Skikda,18.27358627,-66.37063599,GEO-00024
+Africa,Argelia,Tipaza,Baraki,25.81123352,-80.26307678,GEO-00025
+Africa,Argelia,Tizi Ouzou,Boghni,36.264586449999996,-84.917331695,GEO-00026
+Africa,Argelia,Tlemcen,Tlemcen,34.26791382,-118.6712112,GEO-00027
+Africa,Benín,Alibori,Kandi,42.41957855,-71.07949829,GEO-00028
+Africa,Benín,Atakora,Natitingou,18.38011932,-66.276817325,GEO-00029
+Africa,Benín,Borgou,Parakou,29.7805748,-95.17199707,GEO-00030
+Africa,Benín,Departamento Atlántico,Ouidah,33.86329651,-117.9716263,GEO-00031
+Africa,Benín,Donga,Djougou,23.959560395,-70.8723793,GEO-00032
+Africa,Benín,Littoral,Cotonou,18.31857681,-66.37059784,GEO-00033
+Africa,Benín,Mono,Lokossa,26.174191475,-92.13902283499999,GEO-00034
+Africa,Benín,Ouémé,Porto-Novo,42.24145126,-75.01617432,GEO-00035
+Africa,Botsuana,Sudeste,Gaborone,18.27591515,-66.37059784,GEO-00036
+Africa,Burkina Faso,Centro,Ouagadougou,34.08978653,-117.084259,GEO-00037
+Africa,Burundi,Buyumbura Mairie,Bujumbura,26.11425972,-80.16235352,GEO-00038
+Africa,Camerún,Adamaoua,Ngaoundere,33.93642426,-97.74343870499999,GEO-00039
+Africa,Camerún,Centro,Yaounde,30.57155609,-77.01538086,GEO-00040
+Africa,Camerún,Est,Bertoua,34.22301102,-118.4487534,GEO-00041
+Africa,Camerún,Extreme-Nord,Maroua,18.2063961,-66.37051392,GEO-00042
+Africa,Camerún,Littoral,Edea,32.86539459,-96.86858368,GEO-00043
+Africa,Camerún,Littoral,Loum,32.31599045,-106.7980957,GEO-00044
+Africa,Camerún,Littoral,Nkongsamba,40.31143951,-74.15991974,GEO-00045
+Africa,Camerún,Nord,Garoua,18.28966141,-66.3706131,GEO-00046
+Africa,Camerún,Nord-Ouest,Bamenda,22.11237526,-73.28243255999999,GEO-00047
+Africa,Camerún,Ouest,Bafoussam,39.13246918,-73.98577118,GEO-00048
+Africa,Camerún,Ouest,Foumban,22.07853508,-69.978816985,GEO-00049
+Africa,Camerún,Ouest del Sur,Kumba,33.22548676,-117.3070679,GEO-00050
+Africa,Camerún,Ouest del Sur,Limbe,40.6487999,-73.94863892,GEO-00051
+Africa,Camerún,Sud,Ebolowa,38.44896698,-99.07034684,GEO-00052
+Africa,Chad,Mandoul,Koumra,41.69280624,-87.61715698,GEO-00053
+Africa,Costa de Marfil,Dix-Huit Montagnes,Man,35.36254501,-119.0186996,GEO-00054
+Africa,Costa de Marfil,Fromager,Gagnoa,39.53384209,-79.87221909,GEO-00055
+Africa,Costa de Marfil,Haut-Sassandra,Daloa,41.72254562,-88.27864075,GEO-00056
+Africa,Costa de Marfil,Lacs,Yamoussoukro,34.03779984,-117.0759964,GEO-00057
+Africa,Costa de Marfil,Lagunes,Abidjan,33.9598465,-87.83589935,GEO-00058
+Africa,Costa de Marfil,Savanes,Korhogo,44.72552109,-93.20613098,GEO-00059
+Africa,Costa de Marfil,Vallée du Bandama,Bouake,38.88529015,-82.98953247,GEO-00060
+Africa,Egipto,Al Bahr al Ahmar,Hurghada,33.71754074,-83.919601445,GEO-00061
+Africa,Egipto,Al Buhayrah,Damanhur,34.47901917,-117.3552856,GEO-00062
+Africa,Egipto,Al Buhayrah,Kafr ad Dawwar,18.22298622,-66.37062836,GEO-00063
+Africa,Egipto,Alejandría,Alexandria,34.05233765,-77.1787262,GEO-00064
+Africa,Egipto,Ash Sharqiyah,Abu Kabir,33.68110275,-77.1828537,GEO-00065
+Africa,Egipto,Ash Sharqiyah,Bilbeis,18.37199974,-66.09887695,GEO-00066
+Africa,Egipto,Asiut,Asiut,18.25357056,-66.37062836,GEO-00067
+Africa,Egipto,Aswan,Aswan,18.24756813,-66.37054443,GEO-00068
+Africa,Egipto,Aswan,Idfu,33.97483063,-96.03789519,GEO-00069
+Africa,Egipto,Bani Suwayf,Beni Suef,32.79130173,-88.09660339,GEO-00070
+Africa,Egipto,El Cairo,Cairo,33.53858185,-76.9917984,GEO-00071
+Africa,Egipto,Fayún,Fayún,31.090881345,-98.6422348,GEO-00072
+Africa,Egipto,Gharbia,Al Mahallah al Kubra,39.95856094,-75.21888733,GEO-00073
+Africa,Egipto,Gharbia,Tanta,38.25131607,-122.0456543,GEO-00074
+Africa,Egipto,Kafr el Sheij,Disuq,32.75012589,-117.1374207,GEO-00075
+Africa,Egipto,Matruh,Marsa Matruh,25.19852924,-85.69759367,GEO-00076
+Africa,Egipto,Menia,Mallawi,18.24355507,-66.37062836,GEO-00077
+Africa,Egipto,Menia,Menia,18.44488907,-66.37055969,GEO-00078
+Africa,Egipto,Menia,Samalut,44.05007172,-123.1093521,GEO-00079
+Africa,Egipto,Puerto Saíd,Port Said,33.92345047,-117.0898895,GEO-00080
+Africa,Egipto,Qina,Qena,18.46923065,-66.727211,GEO-00081
+Africa,Egipto,Suhaj,Girga,18.22081566,-66.37062836,GEO-00082
+Africa,Egipto,Suhaj,Sohag,39.64164352,-91.22014618,GEO-00083
+Africa,Egipto,Suhaj,Tahta,26.115296365,-92.32266996999999,GEO-00084
+Africa,Eritrea,Anseba,Keren,34.01664734,-117.7035217,GEO-00085
+Africa,Etiopía,Dire Dawa,Dire Dawa,18.23279953,-66.6129303,GEO-00086
+Africa,Gabón,Estuaire,Libreville,25.75678062,-80.19624329,GEO-00087
+Africa,Ghana,Ashanti,Kumasi,25.90393829,-73.93228149,GEO-00088
+Africa,Ghana,Central,Cape Coast,44.07599258,-120.9686584,GEO-00089
+Africa,Ghana,Gran Accra,Accra,36.27093124,-81.27587128,GEO-00090
+Africa,Ghana,Septentrional,Tamale,34.19039154,-99.8810196,GEO-00091
+Africa,Guinea,Kankan,Kankan,38.00168991,-117.9219055,GEO-00092
+Africa,Guinea,Kindia,Kindia,37.27426529,-95.65072253,GEO-00093
+Africa,Guinea,Nzérékoré,Nzerekore,32.87014008,-73.8972168,GEO-00094
+Africa,Guinea Ecuatorial,Litoral,Bata,30.085834505,-77.046360015,GEO-00095
+Africa,Guinea-Bissau,Bisáu,Bisáu,39.29225159,-84.10180283,GEO-00096
+Africa,Kenia,Central,Thika,34.13899231,-85.84623718,GEO-00097
+Africa,Kenia,Costa,Mombasa,33.40357971,-84.43538666,GEO-00098
+Africa,Kenia,Gran Valle del Rift,Nakuru,34.04317856,-85.31741333,GEO-00099
+Africa,Kenia,Nairobi,Nairobi,33.06581879,-83.811149595,GEO-00100
+Africa,Kenia,Nyanza,Kisumu,26.226215359999998,-70.29690170500001,GEO-00101
+Africa,Kenia,Oriental,Marsabit,18.28707123,-66.37059784,GEO-00102
+Africa,Lesoto,Maseru,Maseru,18.28741455,-66.37062073,GEO-00103
+Africa,Liberia,Grand Gedeh,Zwedru,18.38011932,-66.18312836,GEO-00104
+Africa,Liberia,Montserrado,Monrovia,33.99339294,-73.8950882,GEO-00105
+Africa,Libia,Al Marqab,Al Khums,18.275147439999998,-66.370609285,GEO-00106
+Africa,Libia,Bengasi,Benghazi,32.83925629,-85.68525696,GEO-00107
+Africa,Libia,Misurata,Misurata,29.73701477,-80.03579712,GEO-00108
+Africa,Madagascar,Analamanga,Antananarivo,32.13871384,-75.45603943,GEO-00109
+Africa,Madagascar,Atsimo-Andrefana,Toliara,18.20778656,-66.37054443,GEO-00110
+Africa,Madagascar,Atsinanana,Toamasina,18.20643425,-66.37052155,GEO-00111
+Africa,Madagascar,Boeny,Mahajanga,30.35012245,-79.31320953,GEO-00112
+Africa,Madagascar,Diana,Antsiranana,34.17499161,-77.41979218,GEO-00113
+Africa,Madagascar,Haute-Matsiatra,Fianarantsoa,34.14195919,-81.876750945,GEO-00114
+Africa,Mali,Bamako,Bamako,18.28282166,-66.37062836,GEO-00115
+Africa,Mali,Kayes,Kayes,27.499331474999998,-80.97257232999999,GEO-00116
+Africa,Mali,Mopti,Mopti,40.63330841,-73.94656372,GEO-00117
+Africa,Mali,Sikasso,Sikasso,18.25485992,-66.37055206,GEO-00118
+Africa,Marruecos,Chauía-Uardiga,Berrechid,23.44557762,-73.912349705,GEO-00119
+Africa,Marruecos,Chauía-Uardiga,Khouribga,40.3957901,-87.76747131,GEO-00120
+Africa,Marruecos,Chauía-Uardiga,Settat,33.04647064,-117.2896729,GEO-00121
+Africa,Marruecos,Dukala-Abda,El Jadida,18.20360184,-66.37059021,GEO-00122
+Africa,Marruecos,Dukala-Abda,Safi,25.74613953,-80.39176178,GEO-00123
+Africa,Marruecos,Fez-Bulmán,Fes,36.70524979,-86.11961365,GEO-00124
+Africa,Marruecos,Garb-Chrarda-Beni Hsen,Kenitra,18.23285675,-66.37057495,GEO-00125
+Africa,Marruecos,Garb-Chrarda-Beni Hsen,Sidi Qacem,37.1289444,-83.13726807,GEO-00126
+Africa,Marruecos,Gran Casablanca,Casablanca,32.81010819,-75.13288879,GEO-00127
+Africa,Marruecos,Gran Casablanca,Mohammedia,33.84238815,-87.67304993,GEO-00128
+Africa,Marruecos,Guelmim-Esmara,Guelmim,18.23367119,-66.37059784,GEO-00129
+Africa,Marruecos,Marrakech-Tensift-Al Hauz,Marrakech,33.98516083,-84.15899658,GEO-00130
+Africa,Marruecos,Mequinez-Tafilalet,Khenifra,40.05984879,-75.08175659,GEO-00131
+Africa,Marruecos,Mequinez-Tafilalet,Meknes,18.29243469,-66.37059021,GEO-00132
+Africa,Marruecos,Rabat-Salé-Zemur-Zaer,Khemisset,39.92448425,-75.1757431,GEO-00133
+Africa,Marruecos,Rabat-Salé-Zemur-Zaer,Rabat,21.39421082,-66.37062073,GEO-00134
+Africa,Marruecos,Rabat-Salé-Zemur-Zaer,Sale,32.81010819,-76.54219818,GEO-00135
+Africa,Marruecos,Sus-Masa-Draa,Agadir,18.36678124,-66.3706131,GEO-00136
+Africa,Marruecos,Tadla-Azilal,Beni Mellal,18.26543617,-66.37058258,GEO-00137
+Africa,Marruecos,Taza-Alhucemas-Taunat,Taza,32.75362015,-84.28598023,GEO-00138
+Africa,Marruecos,Tánger-Tetuán,Larache,39.96376801,-83.39046478,GEO-00139
+Africa,Marruecos,Tánger-Tetuán,Tangier,33.01840973,-82.8732605,GEO-00140
+Africa,Marruecos,Tánger-Tetuán,Tetouan,34.16209412,-106.7167816,GEO-00141
+Africa,Mauritania,Nouakchott,Nouakchott,18.27892685,-66.37062836,GEO-00142
+Africa,Mozambique,Cabo Delgado,Pemba,18.29579163,-66.37052918,GEO-00143
+Africa,Mozambique,Cidade De Maputo,Maputo,29.81035423,-73.94426727,GEO-00144
+Africa,Mozambique,Inhambane,Maxixe,18.27931404,-66.37056732,GEO-00145
+Africa,Mozambique,Manica,Chimoio,33.97376633,-97.42577362,GEO-00146
+Africa,Mozambique,Maputo,Matola,31.83481979,-81.46910095499999,GEO-00147
+Africa,Mozambique,Nampula,Nampula,36.32823181,-117.2267685,GEO-00148
+Africa,Mozambique,Niassa,Lichinga,42.26944733,-86.19662476,GEO-00149
+Africa,Mozambique,Sofala,Beira,32.74953461,-77.148513795,GEO-00150
+Africa,Mozambique,Tete,Tete,34.769263269999996,-82.10938644500001,GEO-00151
+Africa,Mozambique,Zambezia,Quelimane,33.60445786,-73.98880768,GEO-00152
+Africa,Namibia,Khomas,Windhoek,33.00526428,-96.82467651,GEO-00153
+Africa,Nigeria,Abia,Aba,33.78668976,-91.20412064,GEO-00154
+Africa,Nigeria,Adamawa,Mubi,38.83726883,-97.6128006,GEO-00155
+Africa,Nigeria,Akwa Ibom,Ikot Ekpene,32.79130173,-116.9535141,GEO-00156
+Africa,Nigeria,Anambra,Onitsha,37.65920639,-87.77980042,GEO-00157
+Africa,Nigeria,Bauchi,Bauchi,31.246492385,-86.34354782,GEO-00158
+Africa,Nigeria,Benue,Makurdi,34.1971817,-73.97971344,GEO-00159
+Africa,Nigeria,Borno,Maiduguri,34.2707634,-85.68525696,GEO-00160
+Africa,Nigeria,Cross River,Calabar,33.70288849,-83.0442276,GEO-00161
+Africa,Nigeria,Cross River,Ugep,29.58863449,-80.27095032,GEO-00162
+Africa,Nigeria,Delta,Sapele,37.67551041,-122.0496826,GEO-00163
+Africa,Nigeria,Delta,Warri,18.29110909,-66.3706131,GEO-00164
+Africa,Nigeria,Ebonyi,Abakaliki,18.242300035,-66.370510105,GEO-00165
+Africa,Nigeria,Edo,Benin City,31.65174103,-71.51410675,GEO-00166
+Africa,Nigeria,Enugu,Enugu,33.40760803,-74.2411499,GEO-00167
+Africa,Nigeria,Gombe,Gombe,34.50935745,-100.243152595,GEO-00168
+Africa,Nigeria,Imo,Owerri,34.41292954,-117.3364029,GEO-00169
+Africa,Nigeria,Kaduna,Kaduna,34.12150574,-93.28409576,GEO-00170
+Africa,Nigeria,Kaduna,Zaria,18.25468445,-66.37059784,GEO-00171
+Africa,Nigeria,Kano,Kano,33.86104965,-82.98252869,GEO-00172
+Africa,Nigeria,Katsina,Funtua,33.450330735,-100.79256441000001,GEO-00173
+Africa,Nigeria,Katsina,Katsina,40.03164673,-75.12759399,GEO-00174
+Africa,Nigeria,Kwara,Ilorin,30.49506187,-73.8972168,GEO-00175
+Africa,Nigeria,Lagos,Lagos,33.83950424,-77.41419983,GEO-00176
+Africa,Nigeria,Níger,Minna,33.64781952,-73.8950882,GEO-00177
+Africa,Nigeria,Ogun,Abeokuta,36.54824066,-87.37922669,GEO-00178
+Africa,Nigeria,Ogun,Shagamu,18.25136662,-66.37052918,GEO-00179
+Africa,Nigeria,Ondo,Akure,37.34466934,-122.0356674,GEO-00180
+Africa,Nigeria,Ondo,Owo,18.26918602,-66.37062836,GEO-00181
+Africa,Nigeria,Osun,Ilesha,34.00405884,-73.84850311,GEO-00182
+Africa,Nigeria,Oyo,Ibadan,27.46435738,-76.12958527,GEO-00183
+Africa,Nigeria,Plateau,Jos,32.23588181,-77.03946686,GEO-00184
+Africa,Nigeria,Ríos,Port Harcourt,27.952367785,-73.98577118,GEO-00185
+Africa,Nigeria,Sokoto,Sokoto,33.80669785,-86.11961365,GEO-00186
+Africa,Nigeria,Yobe,Damaturu,28.51498604,-85.59016417000001,GEO-00187
+Africa,Nigeria,Zamfara,Gusau,29.80868912,-95.26977539,GEO-00188
+Africa,Níger,Diffa,Nguigmi,30.530033115000002,-75.40296936,GEO-00189
+Africa,Níger,Maradi,Maradi,35.562545775000004,-84.78625869499999,GEO-00190
+Africa,Níger,Niamey,Niamey,29.45694161,-74.1746521,GEO-00191
+Africa,Níger,Zinder,Zinder,18.283657075,-66.370559695,GEO-00192
+Africa,República Centroafricana,Bangui,Bangui,33.93185043,-87.76984406,GEO-00193
+Africa,República Democrática del Congo,Bajo Congo,Matadi,37.79001999,-80.69784546,GEO-00194
+Africa,República Democrática del Congo,Bandundu,Bandundu,26.0984993,-74.30169677500001,GEO-00195
+Africa,República Democrática del Congo,Bandundu,Kikwit,39.49591446,-98.98998261,GEO-00196
+Africa,República Democrática del Congo,Kasai Occidental,Kananga,32.57044601,-81.57466888,GEO-00197
+Africa,República Democrática del Congo,Kasai Oriental,Mbuji-mayi,32.78041458,-76.35184479,GEO-00198
+Africa,República Democrática del Congo,Katanga,Kalemie,33.98527527,-111.1423111,GEO-00199
+Africa,República Democrática del Congo,Katanga,Kamina,47.30304337,-122.3528137,GEO-00200
+Africa,República Democrática del Congo,Katanga,Kolwezi,29.58597183,-75.60626221,GEO-00201
+Africa,República Democrática del Congo,Katanga,Likasi,18.28279495,-66.37060547,GEO-00202
+Africa,República Democrática del Congo,Katanga,Lubumbashi,32.73230743,-75.20536804,GEO-00203
+Africa,República Democrática del Congo,Kinshasa,Kinshasa,32.79130173,-76.91746521,GEO-00204
+Africa,República Democrática del Congo,Kivu del Sur,Bukavu,18.222631455,-66.37056732,GEO-00205
+Africa,República Democrática del Congo,Kivu del Sur,Uvira,40.17682266,-75.00785065,GEO-00206
+Africa,República Democrática del Congo,Maniema,Kindu,21.33635902,-77.71981812,GEO-00207
+Africa,República Democrática del Congo,Provincia Oriental,Kisangani,18.44935989,-67.15180206,GEO-00208
+Africa,República Democrática del Congo,Équateur,Mbandaka,28.10211754,-73.95687103,GEO-00209
+Africa,República de Gambia,Occidental,Brikama,36.08470917,-86.69051361,GEO-00210
+Africa,República del Congo,Niari,Loubomo,32.80217743,-80.12522125,GEO-00211
+Africa,Ruanda,Kigali,Kigali,26.060935975,-69.024471285,GEO-00212
+Africa,Ruanda,Meridional,Butare,39.95672989,-75.19525909,GEO-00213
+Africa,Senegal,Dakar,Dakar,33.45428085,-75.86985779,GEO-00214
+Africa,Senegal,Saint-Louis,Saint-Louis,32.79295349,-115.5588074,GEO-00215
+Africa,Senegal,Thiès,Thies Nones,33.84394455,-79.36110687499999,GEO-00216
+Africa,Senegal,Ziguinchor,Ziguinchor,18.25323486,-66.37055206,GEO-00217
+Africa,Sierra Leona,Meridional,Bo,37.55712128,-83.18075562,GEO-00218
+Africa,Sierra Leona,Oriental,Koidu,35.76636124,-78.78697205,GEO-00219
+Africa,Sierra Leona,Septentrional,Makeni,27.50749588,-99.49232483,GEO-00220
+Africa,Somalia,Benadir,Mogadishu,33.98527527,-82.9394455,GEO-00221
+Africa,Somalia,Gobolka Woqooyi Galbeed,Hargeysa,33.91221619,-76.04109955,GEO-00222
+Africa,Somalia,Jubbada Hoose,Kismaayo,18.28306961,-66.37062073,GEO-00223
+Africa,Suazilandia,Manzini,Manzini,37.26375961,-121.8059616,GEO-00224
+Africa,SudAfrica,Cabo Occidental,Cape Town,27.46435738,-76.60325623,GEO-00225
+Africa,SudAfrica,Cabo Occidental,George,18.26254654,-66.37062073,GEO-00226
+Africa,SudAfrica,Cabo Occidental,Stellenbosch,18.24948502,-66.37058258,GEO-00227
+Africa,SudAfrica,Cabo Oriental,East London,33.21642685,-96.6559906,GEO-00228
+Africa,SudAfrica,Cabo Oriental,Port Elizabeth,38.7325592,-82.51211548,GEO-00229
+Africa,SudAfrica,Cabo Oriental,Umtata,26.0984993,-80.27095032,GEO-00230
+Africa,SudAfrica,Estado Libre,Bloemfontein,37.36024094,-121.8450699,GEO-00231
+Africa,SudAfrica,Estado Libre,Botshabelo,18.22757721,-66.04453278,GEO-00232
+Africa,SudAfrica,Gauteng,Benoni,18.29528809,-66.37055206,GEO-00233
+Africa,SudAfrica,Gauteng,Boksburg,35.31580734,-114.3131638,GEO-00234
+Africa,SudAfrica,Gauteng,Centurion,18.28352356,-66.37063599,GEO-00235
+Africa,SudAfrica,Gauteng,Johannesburg,34.60979843,-80.34568787,GEO-00236
+Africa,SudAfrica,Gauteng,Krugersdorp,39.96376801,-75.60626221,GEO-00237
+Africa,SudAfrica,Gauteng,Mabopane,25.961720465,-89.28186037,GEO-00238
+Africa,SudAfrica,Gauteng,Pretoria,34.2816906,-84.47109222,GEO-00239
+Africa,SudAfrica,Gauteng,Randfontein,41.48466873,-81.77624512,GEO-00240
+Africa,SudAfrica,Gauteng,Roodepoort,33.75519276,-83.611896515,GEO-00241
+Africa,SudAfrica,Gauteng,Soweto,29.86195946,-74.21524048,GEO-00242
+Africa,SudAfrica,Gauteng,Springs,35.24817276,-106.6763763,GEO-00243
+Africa,SudAfrica,Gauteng,Tembisa,35.0965271,-90.06786346,GEO-00244
+Africa,SudAfrica,Gauteng,Vanderbijlpark,18.220644,-66.37058258,GEO-00245
+Africa,SudAfrica,Gauteng,Vereeniging,36.00019455,-115.2961807,GEO-00246
+Africa,SudAfrica,Gauteng,Westonaria,34.2395134,-119.1972198,GEO-00247
+Africa,SudAfrica,KwaZulu-Natal,Durban,18.266298295,-66.37058257999999,GEO-00248
+Africa,SudAfrica,KwaZulu-Natal,Mpumalanga,18.29369354,-66.37056732,GEO-00249
+Africa,SudAfrica,KwaZulu-Natal,Newcastle,34.00455093,-73.87049866,GEO-00250
+Africa,SudAfrica,KwaZulu-Natal,Pietermaritzburg,18.3590107,-66.07817841,GEO-00251
+Africa,SudAfrica,KwaZulu-Natal,Stanger,18.23362732,-66.37056732,GEO-00252
+Africa,SudAfrica,KwaZulu-Natal,Ulundi,21.33635902,-157.8772125,GEO-00253
+Africa,SudAfrica,Limpopo,Giyani,18.27976227,-66.37058258,GEO-00254
+Africa,SudAfrica,Mpumalanga,Volksrust,18.29735184,-66.37058258,GEO-00255
+Africa,SudAfrica,Mpumalanga,eMbalenhle,18.21954918,-66.37059784,GEO-00256
+Africa,SudAfrica,Noroeste,Potchefstroom,18.2833519,-66.37055206,GEO-00257
+Africa,SudAfrica,Noroeste,Rustenburg,38.80710983,-87.64269257,GEO-00258
+Africa,SudAfrica,Noroeste,Vryburg,25.832108499999997,-89.142334,GEO-00259
+Africa,Sudán,Gezira,Al Manaqil,18.23517227,-66.37059021,GEO-00260
+Africa,Sudán,Gezira,Wad Madani,31.835730554999998,-78.726848605,GEO-00261
+Africa,Sudán,Jartum,Jartum,33.92159271,-82.8127594,GEO-00262
+Africa,Sudán,Kasala,Kasala,39.652532574999995,-89.19017029,GEO-00263
+Africa,Sudán,Mar Rojo,Bur Sudan,33.02825165,-96.7928009,GEO-00264
+Africa,Sudán,Nilo Blanco,Ad Diwem,18.24875259,-66.37059021,GEO-00265
+Africa,Sudán del Sur,Ecuatoria Central,Juba,18.2979908,-66.37057495,GEO-00266
+Africa,Sáhara Occidental,El Aaiún,El Aaiún,18.27424431,-66.37056732,GEO-00267
+Africa,Tanzania,Arusha,Arusha,26.15128136,-80.21017456,GEO-00268
+Africa,Tanzania,Dar es Salaam,Dar es Salaam,33.79024124,-78.76384735,GEO-00269
+Africa,Tanzania,Iringa,Iringa,18.35909462,-66.07831574,GEO-00270
+Africa,Tanzania,Kigoma,Kigoma,33.99339294,-118.3464127,GEO-00271
+Africa,Tanzania,Kigoma,Uvinza,18.2646656,-66.37056732,GEO-00272
+Africa,Tanzania,Kilimanjaro,Moshi,38.82551575,-77.21334839,GEO-00273
+Africa,Tanzania,Mara,Musoma,34.50635147,-87.78235626,GEO-00274
+Africa,Tanzania,Mbeya,Igurusi,29.73701477,-84.68437958,GEO-00275
+Africa,Tanzania,Mbeya,Mbeya,30.19924736,-81.72353363,GEO-00276
+Africa,Tanzania,Morogoro,Morogoro,30.03189468,-77.37084961,GEO-00277
+Africa,Tanzania,Mtwara,Mtwara,33.89028168,-84.19355774,GEO-00278
+Africa,Tanzania,Mwanza,Mwanza,38.79660034,-75.08175659,GEO-00279
+Africa,Tanzania,Pwani,Bagamoyo,18.20939827,-66.37062073,GEO-00280
+Africa,Tanzania,Pwani,Chalinze,35.76636124,-78.78697205,GEO-00281
+Africa,Tanzania,Ruvuma,Mbinga,37.68267441,-121.0301971,GEO-00282
+Africa,Tanzania,Shinyanga,Shinyanga,33.79277802,-93.20613098,GEO-00283
+Africa,Tanzania,Tabora,Tabora,18.24617577,-66.37051392,GEO-00284
+Africa,Tanzania,Tanga,Tanga,41.92401886,-87.75383759,GEO-00285
+Africa,Togo,Central,Sokode,18.28994942,-66.37052918,GEO-00286
+Africa,Togo,Kara,Kara,18.23933983,-66.37062073,GEO-00287
+Africa,Togo,Marítima,Lome,33.62078095,-73.97927856,GEO-00288
+Africa,Togo,Plateaux,Atakpame,36.44854927,-103.851287865,GEO-00289
+Africa,Túnez,Túnez,Túnez,38.04042053,-77.17302704,GEO-00290
+Africa,Uganda,Gulu,Gulu,18.26604652,-66.37055969,GEO-00291
+Africa,Uganda,Jinja,Jinja,27.50744438,-70.98806763,GEO-00292
+Africa,Uganda,Kabarole,Fort Portal,38.01280975,-122.1327438,GEO-00293
+Africa,Uganda,Kampala,Kampala,34.62159348,-84.90901184,GEO-00294
+Africa,Yibuti,Yibuti,Yibuti,40.75481033,-81.44708252,GEO-00295
+Africa,Zambia,Central,Kabwe,40.0230751,-82.8732605,GEO-00296
+Africa,Zambia,Copperbelt,Chililabombwe,36.72145081,-87.04050827,GEO-00297
+Africa,Zambia,Copperbelt,Chingola,29.4257412,-98.55130768,GEO-00298
+Africa,Zambia,Copperbelt,Kitwe,41.89978409,-87.94304657,GEO-00299
+Africa,Zambia,Copperbelt,Luanshya,36.27093124,-115.0023575,GEO-00300
+Africa,Zambia,Copperbelt,Mufulira,26.0984993,-80.27095032,GEO-00301
+Africa,Zambia,Copperbelt,Ndola,32.71627045,-73.87735748,GEO-00302
+Africa,Zambia,Lusaka,Lusaka,33.77841568,-75.8779068,GEO-00303
+Africa,Zambia,Meridional,Livingstone,37.26665497,-117.61409,GEO-00304
+Africa,Zambia,Oriental,Chipata,33.15940857,-84.34632111,GEO-00305
+Africa,Zambia,Septentrional,Kasama,40.0032196,-75.20815277,GEO-00306
+Africa,Zimbabue,Bulawayo,Bulawayo,33.60445786,-75.68217849999999,GEO-00307
+Africa,Zimbabue,Harare,Chitungwiza,18.29146767,-66.37062836,GEO-00308
+Africa,Zimbabue,Harare,Epworth,34.05158997,-118.2422943,GEO-00309
+Africa,Zimbabue,Harare,Harare,35.71437836,-78.85501862,GEO-00310
+Africa,Zimbabue,Manicalandia,Mutare,18.26959801,-66.37058258,GEO-00311
+Africa,Zimbabue,Mashonalandia Occidental,Kadoma,18.23828697,-66.37059021,GEO-00312
+Asia Pacific,Afganistán,Herat,Herat,29.82908249,-82.3192749,GEO-00313
+Asia Pacific,Afganistán,Kabul,Kabul,33.33686447,-82.51211548,GEO-00314
+Asia Pacific,Afganistán,Kandahar,Kandahar,18.22885323,-66.37050629,GEO-00315
+Asia Pacific,Afganistán,Nangarhar,Jalalabad,26.877717975000003,-76.12958527,GEO-00316
+Asia Pacific,Arabia Saudí,Al Jawf,Sakaka,26.6548996,-70.33397293,GEO-00317
+Asia Pacific,Arabia Saudí,Ash Sharqiyah,Al Hufuf,18.27131271,-66.37059021,GEO-00318
+Asia Pacific,Arabia Saudí,Ash Sharqiyah,Al Mubarraz,34.6967392,-117.253624,GEO-00319
+Asia Pacific,Arabia Saudí,Asir,Abha,18.27340317,-66.37060547,GEO-00320
+Asia Pacific,Arabia Saudí,Jizán,Jizán,36.9788475,-99.49236298,GEO-00321
+Asia Pacific,Arabia Saudí,Meca,Jeddah,30.437211995,-73.93106842,GEO-00322
+Asia Pacific,Arabia Saudí,Meca,Mecca,18.3256197,-66.37062073,GEO-00323
+Asia Pacific,Arabia Saudí,Medina,Medina,32.72062683,-70.92701721,GEO-00324
+Asia Pacific,Arabia Saudí,Medina,Yanbu al Bahr,25.921016695,-75.24106216499999,GEO-00325
+Asia Pacific,Arabia Saudí,Riad,Riyadh,31.89647102,-77.2270813,GEO-00326
+Asia Pacific,Arabia Saudí,Tabuk,Tabuk,37.725257875,-74.36590576,GEO-00327
+Asia Pacific,Armenia,Lori,Vanadzor,29.89742088,-90.10965729,GEO-00328
+Asia Pacific,Australia,Australia Occidental,Albany,33.89622116,-87.93047333,GEO-00329
+Asia Pacific,Australia,Australia Occidental,Bunbury,33.991357805,-79.34426880000001,GEO-00330
+Asia Pacific,Australia,Australia Occidental,Geraldton,26.140728,-75.21822357,GEO-00331
+Asia Pacific,Australia,Australia Occidental,Kwinana,31.72096634,-83.18068695,GEO-00332
+Asia Pacific,Australia,Australia Occidental,Mandurah,33.58987427,-83.71060181,GEO-00333
+Asia Pacific,Australia,Australia Occidental,Perth,33.13901901,-76.1240387,GEO-00334
+Asia Pacific,Australia,Australia del Sur,Adelaide,32.98229599,-78.69694519,GEO-00335
+Asia Pacific,Australia,Australia del Sur,Gawler,33.21637344,-71.4989624,GEO-00336
+Asia Pacific,Australia,Australia del Sur,Mount Gambier,29.7805748,-80.30109406,GEO-00337
+Asia Pacific,Australia,Australia del Sur,Murray Bridge,18.29678917,-66.61303711,GEO-00338
+Asia Pacific,Australia,Australia del Sur,Whyalla,33.65735245,-84.36990356,GEO-00339
+Asia Pacific,Australia,Nueva Gales del Sur,Albury,34.623340605,-84.35330582,GEO-00340
+Asia Pacific,Australia,Nueva Gales del Sur,Armidale,29.84051228,-90.30164719000001,GEO-00341
+Asia Pacific,Australia,Nueva Gales del Sur,Broken Hill,18.29652023,-66.37059021,GEO-00342
+Asia Pacific,Australia,Nueva Gales del Sur,Cessnock,29.69653702,-73.85758209,GEO-00343
+Asia Pacific,Australia,Nueva Gales del Sur,Coffs Harbour,28.531905175,-77.0072937,GEO-00344
+Asia Pacific,Australia,Nueva Gales del Sur,Dubbo,33.94717026,-75.21888733,GEO-00345
+Asia Pacific,Australia,Nueva Gales del Sur,Forster,36.0810051,-86.6870575,GEO-00346
+Asia Pacific,Australia,Nueva Gales del Sur,Goulburn,18.26348877,-66.37052918,GEO-00347
+Asia Pacific,Australia,Nueva Gales del Sur,Griffith,18.28893662,-66.37063599,GEO-00348
+Asia Pacific,Australia,Nueva Gales del Sur,Katoomba,37.051494594999994,-74.0328598,GEO-00349
+Asia Pacific,Australia,Nueva Gales del Sur,Lismore,33.14486313,-76.35184479,GEO-00350
+Asia Pacific,Australia,Nueva Gales del Sur,Newcastle,33.661209105,-76.657642365,GEO-00351
+Asia Pacific,Australia,Nueva Gales del Sur,Nowra,33.98832321,-83.79707336,GEO-00352
+Asia Pacific,Australia,Nueva Gales del Sur,Orange,32.86539459,-73.85758209,GEO-00353
+Asia Pacific,Australia,Nueva Gales del Sur,Port Macquarie,34.12744522,-83.15601349,GEO-00354
+Asia Pacific,Australia,Nueva Gales del Sur,Queanbeyan,30.17649269,-81.27587128,GEO-00355
+Asia Pacific,Australia,Nueva Gales del Sur,Sydney,33.70921326,-77.00766754,GEO-00356
+Asia Pacific,Australia,Nueva Gales del Sur,Tamworth,34.012708665000005,-73.8972168,GEO-00357
+Asia Pacific,Australia,Nueva Gales del Sur,Wagga Wagga,32.84292221,-77.04092026000001,GEO-00358
+Asia Pacific,Australia,Nueva Gales del Sur,Wollongong,29.81940842,-76.9909668,GEO-00359
+Asia Pacific,Australia,Queensland,Brisbane,32.79662323,-77.946929935,GEO-00360
+Asia Pacific,Australia,Queensland,Bundaberg,28.63298988,-73.975128175,GEO-00361
+Asia Pacific,Australia,Queensland,Cairns,33.924022675,-80.09656525,GEO-00362
+Asia Pacific,Australia,Queensland,Caloundra,34.0141983,-81.186981205,GEO-00363
+Asia Pacific,Australia,Queensland,Gladstone,18.25016594,-66.37062073,GEO-00364
+Asia Pacific,Australia,Queensland,Gold Coast,33.44208145,-76.61475372,GEO-00365
+Asia Pacific,Australia,Queensland,Mackay,34.11491013,-76.98272705,GEO-00366
+Asia Pacific,Australia,Queensland,Maryborough,18.269491195,-66.37059021,GEO-00367
+Asia Pacific,Australia,Queensland,Mount Isa,33.467380524999996,-77.41979218,GEO-00368
+Asia Pacific,Australia,Queensland,Rockhampton,34.20328903,-97.48326111,GEO-00369
+Asia Pacific,Australia,Queensland,Toowoomba,32.71627045,-80.17208862,GEO-00370
+Asia Pacific,Australia,Queensland,Torquay,18.27573776,-66.37059784,GEO-00371
+Asia Pacific,Australia,Queensland,Townsville,29.59441185,-73.94520569,GEO-00372
+Asia Pacific,Australia,Tasmania,Burnie,38.77738571,-87.75041962,GEO-00373
+Asia Pacific,Australia,Tasmania,Devonport,35.6404953,-81.82923889,GEO-00374
+Asia Pacific,Australia,Tasmania,Hobart,29.77441025,-74.00170898,GEO-00375
+Asia Pacific,Australia,Tasmania,Launceston,38.373085025,-78.64225006500001,GEO-00376
+Asia Pacific,Australia,Territorio de la Capital Australiana,Canberra,32.14681625,-74.4823761,GEO-00377
+Asia Pacific,Australia,Territorio del Norte,Alice Springs,32.8013916,-90.03494263,GEO-00378
+Asia Pacific,Australia,Territorio del Norte,Darwin,33.74645996,-78.74194336,GEO-00379
+Asia Pacific,Australia,Territorio del Norte,Palmerston,39.09303665,-83.05892944,GEO-00380
+Asia Pacific,Australia,Victoria,Ballarat,36.93397141,-83.15601349,GEO-00381
+Asia Pacific,Australia,Victoria,Bendigo,33.99339294,-82.92810822,GEO-00382
+Asia Pacific,Australia,Victoria,Echuca,41.44783402,-82.8425293,GEO-00383
+Asia Pacific,Australia,Victoria,Geelong,34.0256691,-76.14820862,GEO-00384
+Asia Pacific,Australia,Victoria,Melbourne,33.58987427,-76.60715485,GEO-00385
+Asia Pacific,Australia,Victoria,Melton,33.73786926,-118.2830658,GEO-00386
+Asia Pacific,Australia,Victoria,Mildura,33.4926796,-76.19897461,GEO-00387
+Asia Pacific,Australia,Victoria,Sunbury,32.27331924,-76.84790802,GEO-00388
+Asia Pacific,Australia,Victoria,Traralgon,18.287324905,-66.370632175,GEO-00389
+Asia Pacific,Australia,Victoria,Warrnambool,33.40356064,-73.76037598,GEO-00390
+Asia Pacific,Australia,Victoria,Wodonga,37.18563843,-83.630481725,GEO-00391
+Asia Pacific,Azerbaiyán,Baki,Baku,33.83167267,-80.17294312,GEO-00392
+Asia Pacific,Bangladés,Chittagong,Chittagong,35.83008194,-75.34350586,GEO-00393
+Asia Pacific,Bangladés,Chittagong,Coxs B?z?r,32.8493309,-116.6139984,GEO-00394
+Asia Pacific,Bangladés,Daca,Daca,33.53858185,-84.28598023,GEO-00395
+Asia Pacific,Bangladés,Daca,Tongi,33.1927948,-117.3563385,GEO-00396
+Asia Pacific,Bangladés,Khulna,Khulna,35.913944244999996,-82.63729096,GEO-00397
+Asia Pacific,Bangladés,Rajshahi,Rajshahi,35.06880951,-89.9284668,GEO-00398
+Asia Pacific,Bangladés,Sylhet,Sylhet,28.82927036,-71.535572055,GEO-00399
+Asia Pacific,Baréin,Muharraq,Al Muharraq,18.28738594,-66.37055206,GEO-00400
+Asia Pacific,Bután,Chukha,Phuntsholing,21.41555023,-157.803894,GEO-00401
+Asia Pacific,Camboya,Nom Pen,Nom Pen,35.09820175,-86.62832642,GEO-00402
+Asia Pacific,China,Anhui,Anqing,32.76118851,-80.33294678,GEO-00403
+Asia Pacific,China,Anhui,Bengbu,18.25488091,-66.37062836,GEO-00404
+Asia Pacific,China,Anhui,Chaohu,34.69804382,-118.1030502,GEO-00405
+Asia Pacific,China,Anhui,Datong,18.24711037,-66.37055587500001,GEO-00406
+Asia Pacific,China,Anhui,Hefei,40.79811859,-75.20536804,GEO-00407
+Asia Pacific,China,Anhui,Huaibei,18.29694176,-66.37058258,GEO-00408
+Asia Pacific,China,Anhui,Huainan,18.3957901,-66.37060547,GEO-00409
+Asia Pacific,China,Anhui,Huangshan,36.11448288,-115.2232513,GEO-00410
+Asia Pacific,China,Anhui,Jieshou,18.25907707,-66.37057495,GEO-00411
+Asia Pacific,China,Anhui,Suzhou,34.02579689,-81.70665741,GEO-00412
+Asia Pacific,China,Anhui,Tongling,18.20683861,-66.37060547,GEO-00413
+Asia Pacific,China,Chongqing,Chongqing,33.81632614,-81.51878357,GEO-00414
+Asia Pacific,China,Chongqing,Yongchuan,33.43081665,-111.8384018,GEO-00415
+Asia Pacific,China,Fujian,Fuzhou,25.62313175,-72.27121353499999,GEO-00416
+Asia Pacific,China,Fujian,Jinjiang,18.25404358,-66.37059021,GEO-00417
+Asia Pacific,China,Fujian,Luoyang,18.35910225,-66.37057495,GEO-00418
+Asia Pacific,China,Fujian,Quanzhou,40.08982086,-82.99195862,GEO-00419
+Asia Pacific,China,Fujian,Sanming,41.90410233,-87.93784332,GEO-00420
+Asia Pacific,China,Fujian,Xiamen,34.15971375,-87.05867004,GEO-00421
+Asia Pacific,China,Fujian,Zhangzhou,41.8144989,-87.70298767,GEO-00422
+Asia Pacific,China,Gansu,Lanzhou,39.29779434,-84.28598023,GEO-00423
+Asia Pacific,China,Gansu,Suzhou,28.63298988,-73.09238434,GEO-00424
+Asia Pacific,China,Guangdong,Chaozhou,37.331865315,-80.779697415,GEO-00425
+Asia Pacific,China,Guangdong,Dongguan,18.25424767,-66.370578765,GEO-00426
+Asia Pacific,China,Guangdong,Donghai,18.27643013,-66.3706131,GEO-00427
+Asia Pacific,China,Guangdong,Foshan,18.24736404,-66.61289215,GEO-00428
+Asia Pacific,China,Guangdong,Guangzhou,32.82715988,-77.20472717499999,GEO-00429
+Asia Pacific,China,Guangdong,Heyuan,39.49591446,-79.41395187500001,GEO-00430
+Asia Pacific,China,Guangdong,Huizhou,33.59082031,-76.98190308,GEO-00431
+Asia Pacific,China,Guangdong,Jiangmen,34.12594605,-80.482391355,GEO-00432
+Asia Pacific,China,Guangdong,Jieyang,18.26623249,-66.37059021,GEO-00433
+Asia Pacific,China,Guangdong,Lianzhou,33.92366028,-117.2291946,GEO-00434
+Asia Pacific,China,Guangdong,Licheng,38.77356339,-78.67983246,GEO-00435
+Asia Pacific,China,Guangdong,Luoyang,33.30039215,-73.86433411,GEO-00436
+Asia Pacific,China,Guangdong,Meizhou,38.78873444,-90.40839386,GEO-00437
+Asia Pacific,China,Guangdong,Shantou,32.81010819,-74.34090805,GEO-00438
+Asia Pacific,China,Guangdong,Shanwei,35.8944664,-87.73982239,GEO-00439
+Asia Pacific,China,Guangdong,Shenzhen,31.19277573,-73.977233885,GEO-00440
+Asia Pacific,China,Guangdong,Wuchuan,18.26778412,-66.37059784,GEO-00441
+Asia Pacific,China,Guangdong,Xinyi,33.89192963,-84.48126984,GEO-00442
+Asia Pacific,China,Guangdong,Yangjiang,43.16891098,-78.69216156,GEO-00443
+Asia Pacific,China,Guangdong,Zhanjiang,25.74022484,-76.36480713,GEO-00444
+Asia Pacific,China,Guangdong,Zhaoqing,18.23372269,-66.37054443,GEO-00445
+Asia Pacific,China,Guangdong,Zhuhai,29.70199013,-74.00895691,GEO-00446
+Asia Pacific,China,Guangxi,Guilin,33.90942383,-97.69873047,GEO-00447
+Asia Pacific,China,Guangxi,Guiping,29.54194069,-95.60385132,GEO-00448
+Asia Pacific,China,Guangxi,Lianzhou,47.67959595,-117.4249268,GEO-00449
+Asia Pacific,China,Guangxi,Nanning,33.97544098,-74.48561096,GEO-00450
+Asia Pacific,China,Guangxi,Pingnan,27.46435738,-99.46940613,GEO-00451
+Asia Pacific,China,Guangxi,Wuzhou,18.25243187,-66.37056732,GEO-00452
+Asia Pacific,China,Guizhou,Anshun,18.24010468,-66.3706131,GEO-00453
+Asia Pacific,China,Guizhou,Bijie,33.626064299999996,-78.625961305,GEO-00454
+Asia Pacific,China,Guizhou,Guiyang,33.83135605,-117.9124069,GEO-00455
+Asia Pacific,China,Guizhou,Zunyi,33.94717026,-108.47435,GEO-00456
+Asia Pacific,China,Hainan,Haikou,18.26393032,-66.37062073,GEO-00457
+Asia Pacific,China,Hainan,Sanya,29.47656632,-98.579216,GEO-00458
+Asia Pacific,China,Hebei,Baoding,40.70602036,-74.08685303,GEO-00459
+Asia Pacific,China,Hebei,Cangzhou,37.78345108,-88.76895905,GEO-00460
+Asia Pacific,China,Hebei,Handan,39.05631256,-73.9412384,GEO-00461
+Asia Pacific,China,Hebei,Langfang,18.26146317,-66.37054443,GEO-00462
+Asia Pacific,China,Hebei,Renqiu,40.72727966,-74.15975189,GEO-00463
+Asia Pacific,China,Hebei,Shijiazhuang,34.03212357,-84.51288605,GEO-00464
+Asia Pacific,China,Hebei,Tangshan,18.27765274,-66.43621826,GEO-00465
+Asia Pacific,China,Hebei,Xingtai,34.08068848,-117.6271591,GEO-00466
+Asia Pacific,China,Hebei,Xuanhua,33.21853256,-117.1401825,GEO-00467
+Asia Pacific,China,Hebei,Zhangjiakou,33.06927109,-116.5786438,GEO-00468
+Asia Pacific,China,Heilongjiang,Binzhou,39.98681259,-75.54330444,GEO-00469
+Asia Pacific,China,Heilongjiang,Daqing,36.47998619,-73.94992065,GEO-00470
+Asia Pacific,China,Heilongjiang,Hailin,34.708747865,-116.4589081,GEO-00471
+Asia Pacific,China,Heilongjiang,Harbin,34.2168045,-76.35184479,GEO-00472
+Asia Pacific,China,Heilongjiang,Jiamusi,39.8379364,-87.76747131,GEO-00473
+Asia Pacific,China,Heilongjiang,Jixi,36.84069824,-83.15601349,GEO-00474
+Asia Pacific,China,Heilongjiang,Mudanjiang,39.31873703,-76.60951233,GEO-00475
+Asia Pacific,China,Heilongjiang,Qiqihar,34.02759934,-86.11961365,GEO-00476
+Asia Pacific,China,Heilongjiang,Qitaihe,33.77347183,-80.37361145,GEO-00477
+Asia Pacific,China,Heilongjiang,Shangzhi,18.26921082,-66.37062073,GEO-00478
+Asia Pacific,China,Heilongjiang,Shuangcheng,39.84962845,-82.8068161,GEO-00479
+Asia Pacific,China,Heilongjiang,Shuangyashan,25.7758522,-80.1937027,GEO-00480
+Asia Pacific,China,Heilongjiang,Suihua,36.900663375,-77.0072937,GEO-00481
+Asia Pacific,China,Heilongjiang,Wuchang,37.01366043,-74.98467255,GEO-00482
+Asia Pacific,China,Heilongjiang,Yichun,37.3900528,-121.4688492,GEO-00483
+Asia Pacific,China,Heilongjiang,Zhaoyuan,18.28524971,-66.37062073,GEO-00484
+Asia Pacific,China,Henan,Anyang,18.29699707,-66.37054443,GEO-00485
+Asia Pacific,China,Henan,Hebi,26.140728,-97.66805267,GEO-00486
+Asia Pacific,China,Henan,Jiaozuo,33.781719205,-82.574699405,GEO-00487
+Asia Pacific,China,Henan,Kaifeng,33.92758942,-117.5455627,GEO-00488
+Asia Pacific,China,Henan,Luohe,33.86329651,-73.58707428,GEO-00489
+Asia Pacific,China,Henan,Luoyang,18.28668976,-66.37060547,GEO-00490
+Asia Pacific,China,Henan,Nanyang,34.701732635,-75.9048233,GEO-00491
+Asia Pacific,China,Henan,Pingdingshan,40.67181397,-73.94467926,GEO-00492
+Asia Pacific,China,Henan,Puyang,39.96376801,-88.34047699,GEO-00493
+Asia Pacific,China,Henan,Shangqiu,18.21442604,-66.37063599,GEO-00494
+Asia Pacific,China,Henan,Xinxiang,34.81822968,-96.23639298,GEO-00495
+Asia Pacific,China,Henan,Yunyang,18.29062271,-66.3706131,GEO-00496
+Asia Pacific,China,Henan,Zhengzhou,34.35308075,-75.22203064,GEO-00497
+Asia Pacific,China,Henan,Zhoukou,33.89164734,-118.299408,GEO-00498
+Asia Pacific,China,Henan,Zhumadian,18.27447891,-66.37055969,GEO-00499
+Asia Pacific,China,Hubei,Ezhou,38.20446014,-85.76438904,GEO-00500

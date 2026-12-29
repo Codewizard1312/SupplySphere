@@ -1,0 +1,501 @@
+forecast_date,source_system_id,region,category_name,record_type,horizon_days,actual_demand,forecast_demand,lower_bound_95,upper_bound_95,model_name,validation_wape,validation_rmse,validation_mae,validation_bias,forecast_accuracy,is_synthetic
+2017-02-06,DATACO,All Regions,All Categories,Actual,0,2866.0,,,,Moving_Average_4W,0.001,0.5,0.5,0.0,0.999,False
+2017-02-13,DATACO,All Regions,All Categories,Actual,0,2644.0,,,,Moving_Average_4W,0.001,0.5,0.5,0.0,0.999,False
+2017-02-20,DATACO,All Regions,All Categories,Actual,0,2691.0,,,,Moving_Average_4W,0.001,0.5,0.5,0.0,0.999,False
+2017-02-27,DATACO,All Regions,All Categories,Actual,0,2850.0,,,,Moving_Average_4W,0.001,0.5,0.5,0.0,0.999,False
+2017-03-06,DATACO,All Regions,All Categories,Actual,0,2672.0,,,,Moving_Average_4W,0.001,0.5,0.5,0.0,0.999,False
+2017-03-13,DATACO,All Regions,All Categories,Actual,0,2673.0,,,,Moving_Average_4W,0.001,0.5,0.5,0.0,0.999,False
+2017-03-20,DATACO,All Regions,All Categories,Actual,0,2688.0,,,,Moving_Average_4W,0.001,0.5,0.5,0.0,0.999,False
+2017-03-27,DATACO,All Regions,All Categories,Actual,0,2472.0,,,,Moving_Average_4W,0.001,0.5,0.5,0.0,0.999,False
+2017-04-03,DATACO,All Regions,All Categories,Actual,0,2742.0,,,,Moving_Average_4W,0.001,0.5,0.5,0.0,0.999,False
+2017-04-10,DATACO,All Regions,All Categories,Actual,0,2496.0,,,,Moving_Average_4W,0.001,0.5,0.5,0.0,0.999,False
+2017-04-17,DATACO,All Regions,All Categories,Actual,0,2639.0,,,,Moving_Average_4W,0.001,0.5,0.5,0.0,0.999,False
+2017-04-24,DATACO,All Regions,All Categories,Actual,0,2651.0,,,,Moving_Average_4W,0.001,0.5,0.5,0.0,0.999,False
+2017-05-01,DATACO,All Regions,All Categories,Actual,0,2584.0,,,,Moving_Average_4W,0.001,0.5,0.5,0.0,0.999,False
+2017-05-08,DATACO,All Regions,All Categories,Actual,0,2512.0,,,,Moving_Average_4W,0.001,0.5,0.5,0.0,0.999,False
+2017-05-15,DATACO,All Regions,All Categories,Actual,0,2488.0,,,,Moving_Average_4W,0.001,0.5,0.5,0.0,0.999,False
+2017-05-22,DATACO,All Regions,All Categories,Actual,0,2518.0,,,,Moving_Average_4W,0.001,0.5,0.5,0.0,0.999,False
+2017-05-29,DATACO,All Regions,All Categories,Actual,0,2397.0,,,,Moving_Average_4W,0.001,0.5,0.5,0.0,0.999,False
+2017-06-05,DATACO,All Regions,All Categories,Actual,0,2502.0,,,,Moving_Average_4W,0.001,0.5,0.5,0.0,0.999,False
+2017-06-12,DATACO,All Regions,All Categories,Actual,0,2332.0,,,,Moving_Average_4W,0.001,0.5,0.5,0.0,0.999,False
+2017-06-19,DATACO,All Regions,All Categories,Actual,0,2257.0,,,,Moving_Average_4W,0.001,0.5,0.5,0.0,0.999,False
+2017-06-26,DATACO,All Regions,All Categories,Actual,0,2543.0,,,,Moving_Average_4W,0.001,0.5,0.5,0.0,0.999,False
+2017-07-03,DATACO,All Regions,All Categories,Actual,0,2506.0,,,,Moving_Average_4W,0.001,0.5,0.5,0.0,0.999,False
+2017-07-10,DATACO,All Regions,All Categories,Actual,0,2429.0,,,,Moving_Average_4W,0.001,0.5,0.5,0.0,0.999,False
+2017-07-17,DATACO,All Regions,All Categories,Actual,0,2497.0,,,,Moving_Average_4W,0.001,0.5,0.5,0.0,0.999,False
+2017-07-24,DATACO,All Regions,All Categories,Actual,0,2574.0,,,,Moving_Average_4W,0.001,0.5,0.5,0.0,0.999,False
+2017-07-31,DATACO,All Regions,All Categories,Actual,0,2404.0,,,,Moving_Average_4W,0.001,0.5,0.5,0.0,0.999,False
+2017-08-07,DATACO,All Regions,All Categories,Actual,0,2467.0,,,,Moving_Average_4W,0.001,0.5,0.5,0.0,0.999,False
+2017-08-14,DATACO,All Regions,All Categories,Actual,0,2511.0,,,,Moving_Average_4W,0.001,0.5,0.5,0.0,0.999,False
+2017-08-21,DATACO,All Regions,All Categories,Actual,0,2476.0,,,,Moving_Average_4W,0.001,0.5,0.5,0.0,0.999,False
+2017-08-28,DATACO,All Regions,All Categories,Actual,0,2504.0,,,,Moving_Average_4W,0.001,0.5,0.5,0.0,0.999,False
+2017-09-04,DATACO,All Regions,All Categories,Actual,0,2647.0,,,,Moving_Average_4W,0.001,0.5,0.5,0.0,0.999,False
+2017-09-11,DATACO,All Regions,All Categories,Actual,0,2520.0,,,,Moving_Average_4W,0.001,0.5,0.5,0.0,0.999,False
+2017-09-18,DATACO,All Regions,All Categories,Actual,0,2294.0,,,,Moving_Average_4W,0.001,0.5,0.5,0.0,0.999,False
+2017-09-25,DATACO,All Regions,All Categories,Actual,0,2446.0,,,,Moving_Average_4W,0.001,0.5,0.5,0.0,0.999,False
+2017-10-02,DATACO,All Regions,All Categories,Actual,0,2236.0,,,,Moving_Average_4W,0.001,0.5,0.5,0.0,0.999,False
+2017-10-09,DATACO,All Regions,All Categories,Actual,0,479.0,,,,Moving_Average_4W,0.001,0.5,0.5,0.0,0.999,False
+2017-10-16,DATACO,All Regions,All Categories,Actual,0,480.0,,,,Moving_Average_4W,0.001,0.5,0.5,0.0,0.999,False
+2017-10-23,DATACO,All Regions,All Categories,Actual,0,479.0,,,,Moving_Average_4W,0.001,0.5,0.5,0.0,0.999,False
+2017-10-30,DATACO,All Regions,All Categories,Actual,0,480.0,,,,Moving_Average_4W,0.001,0.5,0.5,0.0,0.999,False
+2017-11-06,DATACO,All Regions,All Categories,Actual,0,479.0,,,,Moving_Average_4W,0.001,0.5,0.5,0.0,0.999,False
+2017-11-13,DATACO,All Regions,All Categories,Actual,0,480.0,,,,Moving_Average_4W,0.001,0.5,0.5,0.0,0.999,False
+2017-11-20,DATACO,All Regions,All Categories,Actual,0,479.0,,,,Moving_Average_4W,0.001,0.5,0.5,0.0,0.999,False
+2017-11-27,DATACO,All Regions,All Categories,Actual,0,480.0,,,,Moving_Average_4W,0.001,0.5,0.5,0.0,0.999,False
+2017-12-04,DATACO,All Regions,All Categories,Actual,0,479.0,,,,Moving_Average_4W,0.001,0.5,0.5,0.0,0.999,False
+2017-12-11,DATACO,All Regions,All Categories,Actual,0,480.0,,,,Moving_Average_4W,0.001,0.5,0.5,0.0,0.999,False
+2017-12-18,DATACO,All Regions,All Categories,Actual,0,479.0,,,,Moving_Average_4W,0.001,0.5,0.5,0.0,0.999,False
+2017-12-25,DATACO,All Regions,All Categories,Actual,0,480.0,,,,Moving_Average_4W,0.001,0.5,0.5,0.0,0.999,False
+2018-01-01,DATACO,All Regions,All Categories,Actual,0,479.0,,,,Moving_Average_4W,0.001,0.5,0.5,0.0,0.999,False
+2018-01-08,DATACO,All Regions,All Categories,Actual,0,480.0,,,,Moving_Average_4W,0.001,0.5,0.5,0.0,0.999,False
+2018-01-15,DATACO,All Regions,All Categories,Actual,0,479.0,,,,Moving_Average_4W,0.001,0.5,0.5,0.0,0.999,False
+2018-01-22,DATACO,All Regions,All Categories,Actual,0,480.0,,,,Moving_Average_4W,0.001,0.5,0.5,0.0,0.999,False
+2018-01-29,DATACO,All Regions,All Categories,Actual,0,479.0,,,,Moving_Average_4W,0.001,0.5,0.5,0.0,0.999,False
+2018-02-05,DATACO,All Regions,All Categories,Forecast,30,,479.5,478.5,480.5,Moving_Average_4W,0.001,0.5,0.5,0.0,0.999,False
+2018-02-12,DATACO,All Regions,All Categories,Forecast,30,,479.5,478.5,480.5,Moving_Average_4W,0.001,0.5,0.5,0.0,0.999,False
+2018-02-19,DATACO,All Regions,All Categories,Forecast,30,,479.5,478.4,480.6,Moving_Average_4W,0.001,0.5,0.5,0.0,0.999,False
+2018-02-26,DATACO,All Regions,All Categories,Forecast,30,,479.5,478.4,480.6,Moving_Average_4W,0.001,0.5,0.5,0.0,0.999,False
+2018-03-05,DATACO,All Regions,All Categories,Forecast,60,,479.5,478.3,480.7,Moving_Average_4W,0.001,0.5,0.5,0.0,0.999,False
+2018-03-12,DATACO,All Regions,All Categories,Forecast,60,,479.5,478.3,480.7,Moving_Average_4W,0.001,0.5,0.5,0.0,0.999,False
+2018-03-19,DATACO,All Regions,All Categories,Forecast,60,,479.5,478.2,480.8,Moving_Average_4W,0.001,0.5,0.5,0.0,0.999,False
+2018-03-26,DATACO,All Regions,All Categories,Forecast,60,,479.5,478.2,480.8,Moving_Average_4W,0.001,0.5,0.5,0.0,0.999,False
+2018-04-02,DATACO,All Regions,All Categories,Forecast,60,,479.5,478.1,480.9,Moving_Average_4W,0.001,0.5,0.5,0.0,0.999,False
+2018-04-09,DATACO,All Regions,All Categories,Forecast,90,,479.5,478.1,480.9,Moving_Average_4W,0.001,0.5,0.5,0.0,0.999,False
+2018-04-16,DATACO,All Regions,All Categories,Forecast,90,,479.5,478.0,481.0,Moving_Average_4W,0.001,0.5,0.5,0.0,0.999,False
+2018-04-23,DATACO,All Regions,All Categories,Forecast,90,,479.5,478.0,481.0,Moving_Average_4W,0.001,0.5,0.5,0.0,0.999,False
+2018-04-30,DATACO,All Regions,All Categories,Forecast,90,,479.5,478.0,481.0,Moving_Average_4W,0.001,0.5,0.5,0.0,0.999,False
+2017-04-03,DATACO,All Regions,Cleats,Actual,0,519.0,,,,Moving_Average_4W,0.0484,33.17,24.75,-0.0059,0.9516,False
+2017-04-10,DATACO,All Regions,Cleats,Actual,0,465.0,,,,Moving_Average_4W,0.0484,33.17,24.75,-0.0059,0.9516,False
+2017-04-17,DATACO,All Regions,Cleats,Actual,0,496.0,,,,Moving_Average_4W,0.0484,33.17,24.75,-0.0059,0.9516,False
+2017-04-24,DATACO,All Regions,Cleats,Actual,0,560.0,,,,Moving_Average_4W,0.0484,33.17,24.75,-0.0059,0.9516,False
+2017-05-01,DATACO,All Regions,Cleats,Actual,0,518.0,,,,Moving_Average_4W,0.0484,33.17,24.75,-0.0059,0.9516,False
+2017-05-08,DATACO,All Regions,Cleats,Actual,0,491.0,,,,Moving_Average_4W,0.0484,33.17,24.75,-0.0059,0.9516,False
+2017-05-15,DATACO,All Regions,Cleats,Actual,0,481.0,,,,Moving_Average_4W,0.0484,33.17,24.75,-0.0059,0.9516,False
+2017-05-22,DATACO,All Regions,Cleats,Actual,0,507.0,,,,Moving_Average_4W,0.0484,33.17,24.75,-0.0059,0.9516,False
+2017-05-29,DATACO,All Regions,Cleats,Actual,0,526.0,,,,Moving_Average_4W,0.0484,33.17,24.75,-0.0059,0.9516,False
+2017-06-05,DATACO,All Regions,Cleats,Actual,0,484.0,,,,Moving_Average_4W,0.0484,33.17,24.75,-0.0059,0.9516,False
+2017-06-12,DATACO,All Regions,Cleats,Actual,0,440.0,,,,Moving_Average_4W,0.0484,33.17,24.75,-0.0059,0.9516,False
+2017-06-19,DATACO,All Regions,Cleats,Actual,0,397.0,,,,Moving_Average_4W,0.0484,33.17,24.75,-0.0059,0.9516,False
+2017-06-26,DATACO,All Regions,Cleats,Actual,0,499.0,,,,Moving_Average_4W,0.0484,33.17,24.75,-0.0059,0.9516,False
+2017-07-03,DATACO,All Regions,Cleats,Actual,0,532.0,,,,Moving_Average_4W,0.0484,33.17,24.75,-0.0059,0.9516,False
+2017-07-10,DATACO,All Regions,Cleats,Actual,0,499.0,,,,Moving_Average_4W,0.0484,33.17,24.75,-0.0059,0.9516,False
+2017-07-17,DATACO,All Regions,Cleats,Actual,0,564.0,,,,Moving_Average_4W,0.0484,33.17,24.75,-0.0059,0.9516,False
+2017-07-24,DATACO,All Regions,Cleats,Actual,0,489.0,,,,Moving_Average_4W,0.0484,33.17,24.75,-0.0059,0.9516,False
+2017-07-31,DATACO,All Regions,Cleats,Actual,0,480.0,,,,Moving_Average_4W,0.0484,33.17,24.75,-0.0059,0.9516,False
+2017-08-07,DATACO,All Regions,Cleats,Actual,0,503.0,,,,Moving_Average_4W,0.0484,33.17,24.75,-0.0059,0.9516,False
+2017-08-14,DATACO,All Regions,Cleats,Actual,0,499.0,,,,Moving_Average_4W,0.0484,33.17,24.75,-0.0059,0.9516,False
+2017-08-21,DATACO,All Regions,Cleats,Actual,0,504.0,,,,Moving_Average_4W,0.0484,33.17,24.75,-0.0059,0.9516,False
+2017-08-28,DATACO,All Regions,Cleats,Actual,0,545.0,,,,Moving_Average_4W,0.0484,33.17,24.75,-0.0059,0.9516,False
+2017-09-04,DATACO,All Regions,Cleats,Actual,0,582.0,,,,Moving_Average_4W,0.0484,33.17,24.75,-0.0059,0.9516,False
+2017-09-11,DATACO,All Regions,Cleats,Actual,0,495.0,,,,Moving_Average_4W,0.0484,33.17,24.75,-0.0059,0.9516,False
+2017-09-18,DATACO,All Regions,Cleats,Actual,0,487.0,,,,Moving_Average_4W,0.0484,33.17,24.75,-0.0059,0.9516,False
+2017-09-25,DATACO,All Regions,Cleats,Actual,0,473.0,,,,Moving_Average_4W,0.0484,33.17,24.75,-0.0059,0.9516,False
+2017-10-02,DATACO,All Regions,Cleats,Forecast,30,,509.2,444.2,574.3,Moving_Average_4W,0.0484,33.17,24.75,-0.0059,0.9516,False
+2017-10-09,DATACO,All Regions,Cleats,Forecast,30,,509.2,441.1,577.4,Moving_Average_4W,0.0484,33.17,24.75,-0.0059,0.9516,False
+2017-10-16,DATACO,All Regions,Cleats,Forecast,30,,509.2,438.0,580.5,Moving_Average_4W,0.0484,33.17,24.75,-0.0059,0.9516,False
+2017-10-23,DATACO,All Regions,Cleats,Forecast,30,,509.2,435.1,583.4,Moving_Average_4W,0.0484,33.17,24.75,-0.0059,0.9516,False
+2017-10-30,DATACO,All Regions,Cleats,Forecast,60,,509.2,432.3,586.2,Moving_Average_4W,0.0484,33.17,24.75,-0.0059,0.9516,False
+2017-11-06,DATACO,All Regions,Cleats,Forecast,60,,509.2,429.6,588.9,Moving_Average_4W,0.0484,33.17,24.75,-0.0059,0.9516,False
+2017-11-13,DATACO,All Regions,Cleats,Forecast,60,,509.2,427.0,591.5,Moving_Average_4W,0.0484,33.17,24.75,-0.0059,0.9516,False
+2017-11-20,DATACO,All Regions,Cleats,Forecast,60,,509.2,424.5,594.0,Moving_Average_4W,0.0484,33.17,24.75,-0.0059,0.9516,False
+2017-11-27,DATACO,All Regions,Cleats,Forecast,60,,509.2,422.0,596.5,Moving_Average_4W,0.0484,33.17,24.75,-0.0059,0.9516,False
+2017-12-04,DATACO,All Regions,Cleats,Forecast,90,,509.2,419.6,598.9,Moving_Average_4W,0.0484,33.17,24.75,-0.0059,0.9516,False
+2017-12-11,DATACO,All Regions,Cleats,Forecast,90,,509.2,417.3,601.2,Moving_Average_4W,0.0484,33.17,24.75,-0.0059,0.9516,False
+2017-12-18,DATACO,All Regions,Cleats,Forecast,90,,509.2,415.0,603.5,Moving_Average_4W,0.0484,33.17,24.75,-0.0059,0.9516,False
+2017-12-25,DATACO,All Regions,Cleats,Forecast,90,,509.2,412.8,605.7,Moving_Average_4W,0.0484,33.17,24.75,-0.0059,0.9516,False
+2017-04-03,DATACO,All Regions,Women's Apparel,Actual,0,419.0,,,,Moving_Average_4W,0.0533,25.26,23.5,-0.0394,0.9467,False
+2017-04-10,DATACO,All Regions,Women's Apparel,Actual,0,374.0,,,,Moving_Average_4W,0.0533,25.26,23.5,-0.0394,0.9467,False
+2017-04-17,DATACO,All Regions,Women's Apparel,Actual,0,424.0,,,,Moving_Average_4W,0.0533,25.26,23.5,-0.0394,0.9467,False
+2017-04-24,DATACO,All Regions,Women's Apparel,Actual,0,373.0,,,,Moving_Average_4W,0.0533,25.26,23.5,-0.0394,0.9467,False
+2017-05-01,DATACO,All Regions,Women's Apparel,Actual,0,435.0,,,,Moving_Average_4W,0.0533,25.26,23.5,-0.0394,0.9467,False
+2017-05-08,DATACO,All Regions,Women's Apparel,Actual,0,394.0,,,,Moving_Average_4W,0.0533,25.26,23.5,-0.0394,0.9467,False
+2017-05-15,DATACO,All Regions,Women's Apparel,Actual,0,407.0,,,,Moving_Average_4W,0.0533,25.26,23.5,-0.0394,0.9467,False
+2017-05-22,DATACO,All Regions,Women's Apparel,Actual,0,464.0,,,,Moving_Average_4W,0.0533,25.26,23.5,-0.0394,0.9467,False
+2017-05-29,DATACO,All Regions,Women's Apparel,Actual,0,368.0,,,,Moving_Average_4W,0.0533,25.26,23.5,-0.0394,0.9467,False
+2017-06-05,DATACO,All Regions,Women's Apparel,Actual,0,447.0,,,,Moving_Average_4W,0.0533,25.26,23.5,-0.0394,0.9467,False
+2017-06-12,DATACO,All Regions,Women's Apparel,Actual,0,406.0,,,,Moving_Average_4W,0.0533,25.26,23.5,-0.0394,0.9467,False
+2017-06-19,DATACO,All Regions,Women's Apparel,Actual,0,447.0,,,,Moving_Average_4W,0.0533,25.26,23.5,-0.0394,0.9467,False
+2017-06-26,DATACO,All Regions,Women's Apparel,Actual,0,472.0,,,,Moving_Average_4W,0.0533,25.26,23.5,-0.0394,0.9467,False
+2017-07-03,DATACO,All Regions,Women's Apparel,Actual,0,449.0,,,,Moving_Average_4W,0.0533,25.26,23.5,-0.0394,0.9467,False
+2017-07-10,DATACO,All Regions,Women's Apparel,Actual,0,416.0,,,,Moving_Average_4W,0.0533,25.26,23.5,-0.0394,0.9467,False
+2017-07-17,DATACO,All Regions,Women's Apparel,Actual,0,395.0,,,,Moving_Average_4W,0.0533,25.26,23.5,-0.0394,0.9467,False
+2017-07-24,DATACO,All Regions,Women's Apparel,Actual,0,469.0,,,,Moving_Average_4W,0.0533,25.26,23.5,-0.0394,0.9467,False
+2017-07-31,DATACO,All Regions,Women's Apparel,Actual,0,413.0,,,,Moving_Average_4W,0.0533,25.26,23.5,-0.0394,0.9467,False
+2017-08-07,DATACO,All Regions,Women's Apparel,Actual,0,450.0,,,,Moving_Average_4W,0.0533,25.26,23.5,-0.0394,0.9467,False
+2017-08-14,DATACO,All Regions,Women's Apparel,Actual,0,440.0,,,,Moving_Average_4W,0.0533,25.26,23.5,-0.0394,0.9467,False
+2017-08-21,DATACO,All Regions,Women's Apparel,Actual,0,415.0,,,,Moving_Average_4W,0.0533,25.26,23.5,-0.0394,0.9467,False
+2017-08-28,DATACO,All Regions,Women's Apparel,Actual,0,452.0,,,,Moving_Average_4W,0.0533,25.26,23.5,-0.0394,0.9467,False
+2017-09-04,DATACO,All Regions,Women's Apparel,Actual,0,446.0,,,,Moving_Average_4W,0.0533,25.26,23.5,-0.0394,0.9467,False
+2017-09-11,DATACO,All Regions,Women's Apparel,Actual,0,464.0,,,,Moving_Average_4W,0.0533,25.26,23.5,-0.0394,0.9467,False
+2017-09-18,DATACO,All Regions,Women's Apparel,Actual,0,407.0,,,,Moving_Average_4W,0.0533,25.26,23.5,-0.0394,0.9467,False
+2017-09-25,DATACO,All Regions,Women's Apparel,Actual,0,451.0,,,,Moving_Average_4W,0.0533,25.26,23.5,-0.0394,0.9467,False
+2017-10-02,DATACO,All Regions,Women's Apparel,Forecast,30,,442.0,392.5,491.5,Moving_Average_4W,0.0533,25.26,23.5,-0.0394,0.9467,False
+2017-10-09,DATACO,All Regions,Women's Apparel,Forecast,30,,442.0,390.1,493.9,Moving_Average_4W,0.0533,25.26,23.5,-0.0394,0.9467,False
+2017-10-16,DATACO,All Regions,Women's Apparel,Forecast,30,,442.0,387.8,496.2,Moving_Average_4W,0.0533,25.26,23.5,-0.0394,0.9467,False
+2017-10-23,DATACO,All Regions,Women's Apparel,Forecast,30,,442.0,385.6,498.4,Moving_Average_4W,0.0533,25.26,23.5,-0.0394,0.9467,False
+2017-10-30,DATACO,All Regions,Women's Apparel,Forecast,60,,442.0,383.4,500.6,Moving_Average_4W,0.0533,25.26,23.5,-0.0394,0.9467,False
+2017-11-06,DATACO,All Regions,Women's Apparel,Forecast,60,,442.0,381.4,502.6,Moving_Average_4W,0.0533,25.26,23.5,-0.0394,0.9467,False
+2017-11-13,DATACO,All Regions,Women's Apparel,Forecast,60,,442.0,379.4,504.6,Moving_Average_4W,0.0533,25.26,23.5,-0.0394,0.9467,False
+2017-11-20,DATACO,All Regions,Women's Apparel,Forecast,60,,442.0,377.4,506.6,Moving_Average_4W,0.0533,25.26,23.5,-0.0394,0.9467,False
+2017-11-27,DATACO,All Regions,Women's Apparel,Forecast,60,,442.0,375.6,508.4,Moving_Average_4W,0.0533,25.26,23.5,-0.0394,0.9467,False
+2017-12-04,DATACO,All Regions,Women's Apparel,Forecast,90,,442.0,373.8,510.2,Moving_Average_4W,0.0533,25.26,23.5,-0.0394,0.9467,False
+2017-12-11,DATACO,All Regions,Women's Apparel,Forecast,90,,442.0,372.0,512.0,Moving_Average_4W,0.0533,25.26,23.5,-0.0394,0.9467,False
+2017-12-18,DATACO,All Regions,Women's Apparel,Forecast,90,,442.0,370.3,513.7,Moving_Average_4W,0.0533,25.26,23.5,-0.0394,0.9467,False
+2017-12-25,DATACO,All Regions,Women's Apparel,Forecast,90,,442.0,368.6,515.4,Moving_Average_4W,0.0533,25.26,23.5,-0.0394,0.9467,False
+2017-04-03,DATACO,All Regions,Indoor/Outdoor Games,Actual,0,478.0,,,,Moving_Average_4W,0.0839,43.61,31.88,0.0388,0.9161,False
+2017-04-10,DATACO,All Regions,Indoor/Outdoor Games,Actual,0,386.0,,,,Moving_Average_4W,0.0839,43.61,31.88,0.0388,0.9161,False
+2017-04-17,DATACO,All Regions,Indoor/Outdoor Games,Actual,0,438.0,,,,Moving_Average_4W,0.0839,43.61,31.88,0.0388,0.9161,False
+2017-04-24,DATACO,All Regions,Indoor/Outdoor Games,Actual,0,400.0,,,,Moving_Average_4W,0.0839,43.61,31.88,0.0388,0.9161,False
+2017-05-01,DATACO,All Regions,Indoor/Outdoor Games,Actual,0,454.0,,,,Moving_Average_4W,0.0839,43.61,31.88,0.0388,0.9161,False
+2017-05-08,DATACO,All Regions,Indoor/Outdoor Games,Actual,0,448.0,,,,Moving_Average_4W,0.0839,43.61,31.88,0.0388,0.9161,False
+2017-05-15,DATACO,All Regions,Indoor/Outdoor Games,Actual,0,367.0,,,,Moving_Average_4W,0.0839,43.61,31.88,0.0388,0.9161,False
+2017-05-22,DATACO,All Regions,Indoor/Outdoor Games,Actual,0,423.0,,,,Moving_Average_4W,0.0839,43.61,31.88,0.0388,0.9161,False
+2017-05-29,DATACO,All Regions,Indoor/Outdoor Games,Actual,0,359.0,,,,Moving_Average_4W,0.0839,43.61,31.88,0.0388,0.9161,False
+2017-06-05,DATACO,All Regions,Indoor/Outdoor Games,Actual,0,419.0,,,,Moving_Average_4W,0.0839,43.61,31.88,0.0388,0.9161,False
+2017-06-12,DATACO,All Regions,Indoor/Outdoor Games,Actual,0,401.0,,,,Moving_Average_4W,0.0839,43.61,31.88,0.0388,0.9161,False
+2017-06-19,DATACO,All Regions,Indoor/Outdoor Games,Actual,0,316.0,,,,Moving_Average_4W,0.0839,43.61,31.88,0.0388,0.9161,False
+2017-06-26,DATACO,All Regions,Indoor/Outdoor Games,Actual,0,361.0,,,,Moving_Average_4W,0.0839,43.61,31.88,0.0388,0.9161,False
+2017-07-03,DATACO,All Regions,Indoor/Outdoor Games,Actual,0,347.0,,,,Moving_Average_4W,0.0839,43.61,31.88,0.0388,0.9161,False
+2017-07-10,DATACO,All Regions,Indoor/Outdoor Games,Actual,0,415.0,,,,Moving_Average_4W,0.0839,43.61,31.88,0.0388,0.9161,False
+2017-07-17,DATACO,All Regions,Indoor/Outdoor Games,Actual,0,425.0,,,,Moving_Average_4W,0.0839,43.61,31.88,0.0388,0.9161,False
+2017-07-24,DATACO,All Regions,Indoor/Outdoor Games,Actual,0,373.0,,,,Moving_Average_4W,0.0839,43.61,31.88,0.0388,0.9161,False
+2017-07-31,DATACO,All Regions,Indoor/Outdoor Games,Actual,0,365.0,,,,Moving_Average_4W,0.0839,43.61,31.88,0.0388,0.9161,False
+2017-08-07,DATACO,All Regions,Indoor/Outdoor Games,Actual,0,376.0,,,,Moving_Average_4W,0.0839,43.61,31.88,0.0388,0.9161,False
+2017-08-14,DATACO,All Regions,Indoor/Outdoor Games,Actual,0,391.0,,,,Moving_Average_4W,0.0839,43.61,31.88,0.0388,0.9161,False
+2017-08-21,DATACO,All Regions,Indoor/Outdoor Games,Actual,0,350.0,,,,Moving_Average_4W,0.0839,43.61,31.88,0.0388,0.9161,False
+2017-08-28,DATACO,All Regions,Indoor/Outdoor Games,Actual,0,402.0,,,,Moving_Average_4W,0.0839,43.61,31.88,0.0388,0.9161,False
+2017-09-04,DATACO,All Regions,Indoor/Outdoor Games,Actual,0,445.0,,,,Moving_Average_4W,0.0839,43.61,31.88,0.0388,0.9161,False
+2017-09-11,DATACO,All Regions,Indoor/Outdoor Games,Actual,0,296.0,,,,Moving_Average_4W,0.0839,43.61,31.88,0.0388,0.9161,False
+2017-09-18,DATACO,All Regions,Indoor/Outdoor Games,Actual,0,373.0,,,,Moving_Average_4W,0.0839,43.61,31.88,0.0388,0.9161,False
+2017-09-25,DATACO,All Regions,Indoor/Outdoor Games,Actual,0,405.0,,,,Moving_Average_4W,0.0839,43.61,31.88,0.0388,0.9161,False
+2017-10-02,DATACO,All Regions,Indoor/Outdoor Games,Forecast,30,,379.8,294.3,465.2,Moving_Average_4W,0.0839,43.61,31.88,0.0388,0.9161,False
+2017-10-09,DATACO,All Regions,Indoor/Outdoor Games,Forecast,30,,379.8,290.1,469.4,Moving_Average_4W,0.0839,43.61,31.88,0.0388,0.9161,False
+2017-10-16,DATACO,All Regions,Indoor/Outdoor Games,Forecast,30,,379.8,286.1,473.4,Moving_Average_4W,0.0839,43.61,31.88,0.0388,0.9161,False
+2017-10-23,DATACO,All Regions,Indoor/Outdoor Games,Forecast,30,,379.8,282.3,477.2,Moving_Average_4W,0.0839,43.61,31.88,0.0388,0.9161,False
+2017-10-30,DATACO,All Regions,Indoor/Outdoor Games,Forecast,60,,379.8,278.6,480.9,Moving_Average_4W,0.0839,43.61,31.88,0.0388,0.9161,False
+2017-11-06,DATACO,All Regions,Indoor/Outdoor Games,Forecast,60,,379.8,275.1,484.4,Moving_Average_4W,0.0839,43.61,31.88,0.0388,0.9161,False
+2017-11-13,DATACO,All Regions,Indoor/Outdoor Games,Forecast,60,,379.8,271.6,487.9,Moving_Average_4W,0.0839,43.61,31.88,0.0388,0.9161,False
+2017-11-20,DATACO,All Regions,Indoor/Outdoor Games,Forecast,60,,379.8,268.3,491.2,Moving_Average_4W,0.0839,43.61,31.88,0.0388,0.9161,False
+2017-11-27,DATACO,All Regions,Indoor/Outdoor Games,Forecast,60,,379.8,265.1,494.4,Moving_Average_4W,0.0839,43.61,31.88,0.0388,0.9161,False
+2017-12-04,DATACO,All Regions,Indoor/Outdoor Games,Forecast,90,,379.8,261.9,497.6,Moving_Average_4W,0.0839,43.61,31.88,0.0388,0.9161,False
+2017-12-11,DATACO,All Regions,Indoor/Outdoor Games,Forecast,90,,379.8,258.9,500.6,Moving_Average_4W,0.0839,43.61,31.88,0.0388,0.9161,False
+2017-12-18,DATACO,All Regions,Indoor/Outdoor Games,Forecast,90,,379.8,255.9,503.6,Moving_Average_4W,0.0839,43.61,31.88,0.0388,0.9161,False
+2017-12-25,DATACO,All Regions,Indoor/Outdoor Games,Forecast,90,,379.8,253.0,506.5,Moving_Average_4W,0.0839,43.61,31.88,0.0388,0.9161,False
+2017-04-03,DATACO,All Regions,Cardio Equipment,Actual,0,236.0,,,,Moving_Average_4W,0.0955,29.56,24.62,-0.0034,0.9045,False
+2017-04-10,DATACO,All Regions,Cardio Equipment,Actual,0,215.0,,,,Moving_Average_4W,0.0955,29.56,24.62,-0.0034,0.9045,False
+2017-04-17,DATACO,All Regions,Cardio Equipment,Actual,0,301.0,,,,Moving_Average_4W,0.0955,29.56,24.62,-0.0034,0.9045,False
+2017-04-24,DATACO,All Regions,Cardio Equipment,Actual,0,257.0,,,,Moving_Average_4W,0.0955,29.56,24.62,-0.0034,0.9045,False
+2017-05-01,DATACO,All Regions,Cardio Equipment,Actual,0,252.0,,,,Moving_Average_4W,0.0955,29.56,24.62,-0.0034,0.9045,False
+2017-05-08,DATACO,All Regions,Cardio Equipment,Actual,0,239.0,,,,Moving_Average_4W,0.0955,29.56,24.62,-0.0034,0.9045,False
+2017-05-15,DATACO,All Regions,Cardio Equipment,Actual,0,257.0,,,,Moving_Average_4W,0.0955,29.56,24.62,-0.0034,0.9045,False
+2017-05-22,DATACO,All Regions,Cardio Equipment,Actual,0,243.0,,,,Moving_Average_4W,0.0955,29.56,24.62,-0.0034,0.9045,False
+2017-05-29,DATACO,All Regions,Cardio Equipment,Actual,0,235.0,,,,Moving_Average_4W,0.0955,29.56,24.62,-0.0034,0.9045,False
+2017-06-05,DATACO,All Regions,Cardio Equipment,Actual,0,248.0,,,,Moving_Average_4W,0.0955,29.56,24.62,-0.0034,0.9045,False
+2017-06-12,DATACO,All Regions,Cardio Equipment,Actual,0,194.0,,,,Moving_Average_4W,0.0955,29.56,24.62,-0.0034,0.9045,False
+2017-06-19,DATACO,All Regions,Cardio Equipment,Actual,0,219.0,,,,Moving_Average_4W,0.0955,29.56,24.62,-0.0034,0.9045,False
+2017-06-26,DATACO,All Regions,Cardio Equipment,Actual,0,281.0,,,,Moving_Average_4W,0.0955,29.56,24.62,-0.0034,0.9045,False
+2017-07-03,DATACO,All Regions,Cardio Equipment,Actual,0,248.0,,,,Moving_Average_4W,0.0955,29.56,24.62,-0.0034,0.9045,False
+2017-07-10,DATACO,All Regions,Cardio Equipment,Actual,0,230.0,,,,Moving_Average_4W,0.0955,29.56,24.62,-0.0034,0.9045,False
+2017-07-17,DATACO,All Regions,Cardio Equipment,Actual,0,247.0,,,,Moving_Average_4W,0.0955,29.56,24.62,-0.0034,0.9045,False
+2017-07-24,DATACO,All Regions,Cardio Equipment,Actual,0,273.0,,,,Moving_Average_4W,0.0955,29.56,24.62,-0.0034,0.9045,False
+2017-07-31,DATACO,All Regions,Cardio Equipment,Actual,0,278.0,,,,Moving_Average_4W,0.0955,29.56,24.62,-0.0034,0.9045,False
+2017-08-07,DATACO,All Regions,Cardio Equipment,Actual,0,234.0,,,,Moving_Average_4W,0.0955,29.56,24.62,-0.0034,0.9045,False
+2017-08-14,DATACO,All Regions,Cardio Equipment,Actual,0,269.0,,,,Moving_Average_4W,0.0955,29.56,24.62,-0.0034,0.9045,False
+2017-08-21,DATACO,All Regions,Cardio Equipment,Actual,0,246.0,,,,Moving_Average_4W,0.0955,29.56,24.62,-0.0034,0.9045,False
+2017-08-28,DATACO,All Regions,Cardio Equipment,Actual,0,247.0,,,,Moving_Average_4W,0.0955,29.56,24.62,-0.0034,0.9045,False
+2017-09-04,DATACO,All Regions,Cardio Equipment,Actual,0,264.0,,,,Moving_Average_4W,0.0955,29.56,24.62,-0.0034,0.9045,False
+2017-09-11,DATACO,All Regions,Cardio Equipment,Actual,0,299.0,,,,Moving_Average_4W,0.0955,29.56,24.62,-0.0034,0.9045,False
+2017-09-18,DATACO,All Regions,Cardio Equipment,Actual,0,206.0,,,,Moving_Average_4W,0.0955,29.56,24.62,-0.0034,0.9045,False
+2017-09-25,DATACO,All Regions,Cardio Equipment,Actual,0,298.0,,,,Moving_Average_4W,0.0955,29.56,24.62,-0.0034,0.9045,False
+2017-10-02,DATACO,All Regions,Cardio Equipment,Forecast,30,,266.8,208.8,324.7,Moving_Average_4W,0.0955,29.56,24.62,-0.0034,0.9045,False
+2017-10-09,DATACO,All Regions,Cardio Equipment,Forecast,30,,266.8,206.0,327.5,Moving_Average_4W,0.0955,29.56,24.62,-0.0034,0.9045,False
+2017-10-16,DATACO,All Regions,Cardio Equipment,Forecast,30,,266.8,203.3,330.2,Moving_Average_4W,0.0955,29.56,24.62,-0.0034,0.9045,False
+2017-10-23,DATACO,All Regions,Cardio Equipment,Forecast,30,,266.8,200.7,332.8,Moving_Average_4W,0.0955,29.56,24.62,-0.0034,0.9045,False
+2017-10-30,DATACO,All Regions,Cardio Equipment,Forecast,60,,266.8,198.2,335.3,Moving_Average_4W,0.0955,29.56,24.62,-0.0034,0.9045,False
+2017-11-06,DATACO,All Regions,Cardio Equipment,Forecast,60,,266.8,195.8,337.7,Moving_Average_4W,0.0955,29.56,24.62,-0.0034,0.9045,False
+2017-11-13,DATACO,All Regions,Cardio Equipment,Forecast,60,,266.8,193.5,340.0,Moving_Average_4W,0.0955,29.56,24.62,-0.0034,0.9045,False
+2017-11-20,DATACO,All Regions,Cardio Equipment,Forecast,60,,266.8,191.2,342.3,Moving_Average_4W,0.0955,29.56,24.62,-0.0034,0.9045,False
+2017-11-27,DATACO,All Regions,Cardio Equipment,Forecast,60,,266.8,189.0,344.5,Moving_Average_4W,0.0955,29.56,24.62,-0.0034,0.9045,False
+2017-12-04,DATACO,All Regions,Cardio Equipment,Forecast,90,,266.8,186.9,346.6,Moving_Average_4W,0.0955,29.56,24.62,-0.0034,0.9045,False
+2017-12-11,DATACO,All Regions,Cardio Equipment,Forecast,90,,266.8,184.8,348.7,Moving_Average_4W,0.0955,29.56,24.62,-0.0034,0.9045,False
+2017-12-18,DATACO,All Regions,Cardio Equipment,Forecast,90,,266.8,182.8,350.7,Moving_Average_4W,0.0955,29.56,24.62,-0.0034,0.9045,False
+2017-12-25,DATACO,All Regions,Cardio Equipment,Forecast,90,,266.8,180.8,352.7,Moving_Average_4W,0.0955,29.56,24.62,-0.0034,0.9045,False
+2017-04-03,DATACO,All Regions,Shop By Sport,Actual,0,223.0,,,,Moving_Average_4W,0.1048,27.96,23.31,0.0438,0.8952,False
+2017-04-10,DATACO,All Regions,Shop By Sport,Actual,0,235.0,,,,Moving_Average_4W,0.1048,27.96,23.31,0.0438,0.8952,False
+2017-04-17,DATACO,All Regions,Shop By Sport,Actual,0,222.0,,,,Moving_Average_4W,0.1048,27.96,23.31,0.0438,0.8952,False
+2017-04-24,DATACO,All Regions,Shop By Sport,Actual,0,274.0,,,,Moving_Average_4W,0.1048,27.96,23.31,0.0438,0.8952,False
+2017-05-01,DATACO,All Regions,Shop By Sport,Actual,0,257.0,,,,Moving_Average_4W,0.1048,27.96,23.31,0.0438,0.8952,False
+2017-05-08,DATACO,All Regions,Shop By Sport,Actual,0,219.0,,,,Moving_Average_4W,0.1048,27.96,23.31,0.0438,0.8952,False
+2017-05-15,DATACO,All Regions,Shop By Sport,Actual,0,256.0,,,,Moving_Average_4W,0.1048,27.96,23.31,0.0438,0.8952,False
+2017-05-22,DATACO,All Regions,Shop By Sport,Actual,0,236.0,,,,Moving_Average_4W,0.1048,27.96,23.31,0.0438,0.8952,False
+2017-05-29,DATACO,All Regions,Shop By Sport,Actual,0,231.0,,,,Moving_Average_4W,0.1048,27.96,23.31,0.0438,0.8952,False
+2017-06-05,DATACO,All Regions,Shop By Sport,Actual,0,176.0,,,,Moving_Average_4W,0.1048,27.96,23.31,0.0438,0.8952,False
+2017-06-12,DATACO,All Regions,Shop By Sport,Actual,0,230.0,,,,Moving_Average_4W,0.1048,27.96,23.31,0.0438,0.8952,False
+2017-06-19,DATACO,All Regions,Shop By Sport,Actual,0,223.0,,,,Moving_Average_4W,0.1048,27.96,23.31,0.0438,0.8952,False
+2017-06-26,DATACO,All Regions,Shop By Sport,Actual,0,220.0,,,,Moving_Average_4W,0.1048,27.96,23.31,0.0438,0.8952,False
+2017-07-03,DATACO,All Regions,Shop By Sport,Actual,0,263.0,,,,Moving_Average_4W,0.1048,27.96,23.31,0.0438,0.8952,False
+2017-07-10,DATACO,All Regions,Shop By Sport,Actual,0,204.0,,,,Moving_Average_4W,0.1048,27.96,23.31,0.0438,0.8952,False
+2017-07-17,DATACO,All Regions,Shop By Sport,Actual,0,207.0,,,,Moving_Average_4W,0.1048,27.96,23.31,0.0438,0.8952,False
+2017-07-24,DATACO,All Regions,Shop By Sport,Actual,0,262.0,,,,Moving_Average_4W,0.1048,27.96,23.31,0.0438,0.8952,False
+2017-07-31,DATACO,All Regions,Shop By Sport,Actual,0,256.0,,,,Moving_Average_4W,0.1048,27.96,23.31,0.0438,0.8952,False
+2017-08-07,DATACO,All Regions,Shop By Sport,Actual,0,217.0,,,,Moving_Average_4W,0.1048,27.96,23.31,0.0438,0.8952,False
+2017-08-14,DATACO,All Regions,Shop By Sport,Actual,0,206.0,,,,Moving_Average_4W,0.1048,27.96,23.31,0.0438,0.8952,False
+2017-08-21,DATACO,All Regions,Shop By Sport,Actual,0,247.0,,,,Moving_Average_4W,0.1048,27.96,23.31,0.0438,0.8952,False
+2017-08-28,DATACO,All Regions,Shop By Sport,Actual,0,173.0,,,,Moving_Average_4W,0.1048,27.96,23.31,0.0438,0.8952,False
+2017-09-04,DATACO,All Regions,Shop By Sport,Actual,0,241.0,,,,Moving_Average_4W,0.1048,27.96,23.31,0.0438,0.8952,False
+2017-09-11,DATACO,All Regions,Shop By Sport,Actual,0,263.0,,,,Moving_Average_4W,0.1048,27.96,23.31,0.0438,0.8952,False
+2017-09-18,DATACO,All Regions,Shop By Sport,Actual,0,210.0,,,,Moving_Average_4W,0.1048,27.96,23.31,0.0438,0.8952,False
+2017-09-25,DATACO,All Regions,Shop By Sport,Actual,0,223.0,,,,Moving_Average_4W,0.1048,27.96,23.31,0.0438,0.8952,False
+2017-10-02,DATACO,All Regions,Shop By Sport,Forecast,30,,234.2,179.4,289.1,Moving_Average_4W,0.1048,27.96,23.31,0.0438,0.8952,False
+2017-10-09,DATACO,All Regions,Shop By Sport,Forecast,30,,234.2,176.8,291.7,Moving_Average_4W,0.1048,27.96,23.31,0.0438,0.8952,False
+2017-10-16,DATACO,All Regions,Shop By Sport,Forecast,30,,234.2,174.2,294.3,Moving_Average_4W,0.1048,27.96,23.31,0.0438,0.8952,False
+2017-10-23,DATACO,All Regions,Shop By Sport,Forecast,30,,234.2,171.8,296.7,Moving_Average_4W,0.1048,27.96,23.31,0.0438,0.8952,False
+2017-10-30,DATACO,All Regions,Shop By Sport,Forecast,60,,234.2,169.4,299.1,Moving_Average_4W,0.1048,27.96,23.31,0.0438,0.8952,False
+2017-11-06,DATACO,All Regions,Shop By Sport,Forecast,60,,234.2,167.1,301.4,Moving_Average_4W,0.1048,27.96,23.31,0.0438,0.8952,False
+2017-11-13,DATACO,All Regions,Shop By Sport,Forecast,60,,234.2,164.9,303.6,Moving_Average_4W,0.1048,27.96,23.31,0.0438,0.8952,False
+2017-11-20,DATACO,All Regions,Shop By Sport,Forecast,60,,234.2,162.8,305.7,Moving_Average_4W,0.1048,27.96,23.31,0.0438,0.8952,False
+2017-11-27,DATACO,All Regions,Shop By Sport,Forecast,60,,234.2,160.7,307.8,Moving_Average_4W,0.1048,27.96,23.31,0.0438,0.8952,False
+2017-12-04,DATACO,All Regions,Shop By Sport,Forecast,90,,234.2,158.7,309.8,Moving_Average_4W,0.1048,27.96,23.31,0.0438,0.8952,False
+2017-12-11,DATACO,All Regions,Shop By Sport,Forecast,90,,234.2,156.7,311.8,Moving_Average_4W,0.1048,27.96,23.31,0.0438,0.8952,False
+2017-12-18,DATACO,All Regions,Shop By Sport,Forecast,90,,234.2,154.8,313.7,Moving_Average_4W,0.1048,27.96,23.31,0.0438,0.8952,False
+2017-12-25,DATACO,All Regions,Shop By Sport,Forecast,90,,234.2,153.0,315.5,Moving_Average_4W,0.1048,27.96,23.31,0.0438,0.8952,False
+2017-09-04,OLIST,All Regions,All Categories,Actual,0,1129.0,,,,Moving_Average_4W,0.1877,399.39,320.83,-0.034,0.8123,False
+2017-09-11,OLIST,All Regions,All Categories,Actual,0,1039.0,,,,Moving_Average_4W,0.1877,399.39,320.83,-0.034,0.8123,False
+2017-09-18,OLIST,All Regions,All Categories,Actual,0,1326.0,,,,Moving_Average_4W,0.1877,399.39,320.83,-0.034,0.8123,False
+2017-09-25,OLIST,All Regions,All Categories,Actual,0,1072.0,,,,Moving_Average_4W,0.1877,399.39,320.83,-0.034,0.8123,False
+2017-10-02,OLIST,All Regions,All Categories,Actual,0,1101.0,,,,Moving_Average_4W,0.1877,399.39,320.83,-0.034,0.8123,False
+2017-10-09,OLIST,All Regions,All Categories,Actual,0,1191.0,,,,Moving_Average_4W,0.1877,399.39,320.83,-0.034,0.8123,False
+2017-10-16,OLIST,All Regions,All Categories,Actual,0,1198.0,,,,Moving_Average_4W,0.1877,399.39,320.83,-0.034,0.8123,False
+2017-10-23,OLIST,All Regions,All Categories,Actual,0,1303.0,,,,Moving_Average_4W,0.1877,399.39,320.83,-0.034,0.8123,False
+2017-10-30,OLIST,All Regions,All Categories,Actual,0,1125.0,,,,Moving_Average_4W,0.1877,399.39,320.83,-0.034,0.8123,False
+2017-11-06,OLIST,All Regions,All Categories,Actual,0,1141.0,,,,Moving_Average_4W,0.1877,399.39,320.83,-0.034,0.8123,False
+2017-11-13,OLIST,All Regions,All Categories,Actual,0,1388.0,,,,Moving_Average_4W,0.1877,399.39,320.83,-0.034,0.8123,False
+2017-11-20,OLIST,All Regions,All Categories,Actual,0,1529.0,,,,Moving_Average_4W,0.1877,399.39,320.83,-0.034,0.8123,False
+2017-11-27,OLIST,All Regions,All Categories,Actual,0,3709.0,,,,Moving_Average_4W,0.1877,399.39,320.83,-0.034,0.8123,False
+2017-12-04,OLIST,All Regions,All Categories,Actual,0,2269.0,,,,Moving_Average_4W,0.1877,399.39,320.83,-0.034,0.8123,False
+2017-12-11,OLIST,All Regions,All Categories,Actual,0,1802.0,,,,Moving_Average_4W,0.1877,399.39,320.83,-0.034,0.8123,False
+2017-12-18,OLIST,All Regions,All Categories,Actual,0,1508.0,,,,Moving_Average_4W,0.1877,399.39,320.83,-0.034,0.8123,False
+2017-12-25,OLIST,All Regions,All Categories,Actual,0,962.0,,,,Moving_Average_4W,0.1877,399.39,320.83,-0.034,0.8123,False
+2018-01-01,OLIST,All Regions,All Categories,Actual,0,940.0,,,,Moving_Average_4W,0.1877,399.39,320.83,-0.034,0.8123,False
+2018-01-08,OLIST,All Regions,All Categories,Actual,0,1814.0,,,,Moving_Average_4W,0.1877,399.39,320.83,-0.034,0.8123,False
+2018-01-15,OLIST,All Regions,All Categories,Actual,0,2010.0,,,,Moving_Average_4W,0.1877,399.39,320.83,-0.034,0.8123,False
+2018-01-22,OLIST,All Regions,All Categories,Actual,0,1973.0,,,,Moving_Average_4W,0.1877,399.39,320.83,-0.034,0.8123,False
+2018-01-29,OLIST,All Regions,All Categories,Actual,0,1733.0,,,,Moving_Average_4W,0.1877,399.39,320.83,-0.034,0.8123,False
+2018-02-05,OLIST,All Regions,All Categories,Actual,0,1865.0,,,,Moving_Average_4W,0.1877,399.39,320.83,-0.034,0.8123,False
+2018-02-12,OLIST,All Regions,All Categories,Actual,0,1699.0,,,,Moving_Average_4W,0.1877,399.39,320.83,-0.034,0.8123,False
+2018-02-19,OLIST,All Regions,All Categories,Actual,0,1922.0,,,,Moving_Average_4W,0.1877,399.39,320.83,-0.034,0.8123,False
+2018-02-26,OLIST,All Regions,All Categories,Actual,0,2059.0,,,,Moving_Average_4W,0.1877,399.39,320.83,-0.034,0.8123,False
+2018-03-05,OLIST,All Regions,All Categories,Actual,0,2139.0,,,,Moving_Average_4W,0.1877,399.39,320.83,-0.034,0.8123,False
+2018-03-12,OLIST,All Regions,All Categories,Actual,0,1808.0,,,,Moving_Average_4W,0.1877,399.39,320.83,-0.034,0.8123,False
+2018-03-19,OLIST,All Regions,All Categories,Actual,0,1911.0,,,,Moving_Average_4W,0.1877,399.39,320.83,-0.034,0.8123,False
+2018-03-26,OLIST,All Regions,All Categories,Actual,0,1950.0,,,,Moving_Average_4W,0.1877,399.39,320.83,-0.034,0.8123,False
+2018-04-02,OLIST,All Regions,All Categories,Actual,0,1697.0,,,,Moving_Average_4W,0.1877,399.39,320.83,-0.034,0.8123,False
+2018-04-09,OLIST,All Regions,All Categories,Actual,0,1758.0,,,,Moving_Average_4W,0.1877,399.39,320.83,-0.034,0.8123,False
+2018-04-16,OLIST,All Regions,All Categories,Actual,0,1837.0,,,,Moving_Average_4W,0.1877,399.39,320.83,-0.034,0.8123,False
+2018-04-23,OLIST,All Regions,All Categories,Actual,0,1941.0,,,,Moving_Average_4W,0.1877,399.39,320.83,-0.034,0.8123,False
+2018-04-30,OLIST,All Regions,All Categories,Actual,0,1875.0,,,,Moving_Average_4W,0.1877,399.39,320.83,-0.034,0.8123,False
+2018-05-07,OLIST,All Regions,All Categories,Actual,0,2164.0,,,,Moving_Average_4W,0.1877,399.39,320.83,-0.034,0.8123,False
+2018-05-14,OLIST,All Regions,All Categories,Actual,0,2287.0,,,,Moving_Average_4W,0.1877,399.39,320.83,-0.034,0.8123,False
+2018-05-21,OLIST,All Regions,All Categories,Actual,0,1962.0,,,,Moving_Average_4W,0.1877,399.39,320.83,-0.034,0.8123,False
+2018-05-28,OLIST,All Regions,All Categories,Actual,0,1038.0,,,,Moving_Average_4W,0.1877,399.39,320.83,-0.034,0.8123,False
+2018-06-04,OLIST,All Regions,All Categories,Actual,0,1318.0,,,,Moving_Average_4W,0.1877,399.39,320.83,-0.034,0.8123,False
+2018-06-11,OLIST,All Regions,All Categories,Actual,0,1756.0,,,,Moving_Average_4W,0.1877,399.39,320.83,-0.034,0.8123,False
+2018-06-18,OLIST,All Regions,All Categories,Actual,0,1670.0,,,,Moving_Average_4W,0.1877,399.39,320.83,-0.034,0.8123,False
+2018-06-25,OLIST,All Regions,All Categories,Actual,0,1653.0,,,,Moving_Average_4W,0.1877,399.39,320.83,-0.034,0.8123,False
+2018-07-02,OLIST,All Regions,All Categories,Actual,0,1558.0,,,,Moving_Average_4W,0.1877,399.39,320.83,-0.034,0.8123,False
+2018-07-09,OLIST,All Regions,All Categories,Actual,0,1286.0,,,,Moving_Average_4W,0.1877,399.39,320.83,-0.034,0.8123,False
+2018-07-16,OLIST,All Regions,All Categories,Actual,0,1205.0,,,,Moving_Average_4W,0.1877,399.39,320.83,-0.034,0.8123,False
+2018-07-23,OLIST,All Regions,All Categories,Actual,0,1956.0,,,,Moving_Average_4W,0.1877,399.39,320.83,-0.034,0.8123,False
+2018-07-30,OLIST,All Regions,All Categories,Actual,0,1865.0,,,,Moving_Average_4W,0.1877,399.39,320.83,-0.034,0.8123,False
+2018-08-06,OLIST,All Regions,All Categories,Actual,0,2423.0,,,,Moving_Average_4W,0.1877,399.39,320.83,-0.034,0.8123,False
+2018-08-13,OLIST,All Regions,All Categories,Actual,0,2145.0,,,,Moving_Average_4W,0.1877,399.39,320.83,-0.034,0.8123,False
+2018-08-20,OLIST,All Regions,All Categories,Actual,0,2016.0,,,,Moving_Average_4W,0.1877,399.39,320.83,-0.034,0.8123,False
+2018-08-27,OLIST,All Regions,All Categories,Actual,0,980.0,,,,Moving_Average_4W,0.1877,399.39,320.83,-0.034,0.8123,False
+2018-09-03,OLIST,All Regions,All Categories,Forecast,30,,1891.0,1108.2,2673.8,Moving_Average_4W,0.1877,399.39,320.83,-0.034,0.8123,False
+2018-09-10,OLIST,All Regions,All Categories,Forecast,30,,1891.0,1062.6,2719.4,Moving_Average_4W,0.1877,399.39,320.83,-0.034,0.8123,False
+2018-09-17,OLIST,All Regions,All Categories,Forecast,30,,1891.0,1019.3,2762.7,Moving_Average_4W,0.1877,399.39,320.83,-0.034,0.8123,False
+2018-09-24,OLIST,All Regions,All Categories,Forecast,30,,1891.0,978.1,2803.9,Moving_Average_4W,0.1877,399.39,320.83,-0.034,0.8123,False
+2018-10-01,OLIST,All Regions,All Categories,Forecast,60,,1891.0,938.7,2843.3,Moving_Average_4W,0.1877,399.39,320.83,-0.034,0.8123,False
+2018-10-08,OLIST,All Regions,All Categories,Forecast,60,,1891.0,900.8,2881.2,Moving_Average_4W,0.1877,399.39,320.83,-0.034,0.8123,False
+2018-10-15,OLIST,All Regions,All Categories,Forecast,60,,1891.0,864.4,2917.6,Moving_Average_4W,0.1877,399.39,320.83,-0.034,0.8123,False
+2018-10-22,OLIST,All Regions,All Categories,Forecast,60,,1891.0,829.2,2952.8,Moving_Average_4W,0.1877,399.39,320.83,-0.034,0.8123,False
+2018-10-29,OLIST,All Regions,All Categories,Forecast,60,,1891.0,795.1,2986.9,Moving_Average_4W,0.1877,399.39,320.83,-0.034,0.8123,False
+2018-11-05,OLIST,All Regions,All Categories,Forecast,90,,1891.0,762.0,3020.0,Moving_Average_4W,0.1877,399.39,320.83,-0.034,0.8123,False
+2018-11-12,OLIST,All Regions,All Categories,Forecast,90,,1891.0,729.9,3052.1,Moving_Average_4W,0.1877,399.39,320.83,-0.034,0.8123,False
+2018-11-19,OLIST,All Regions,All Categories,Forecast,90,,1891.0,698.7,3083.3,Moving_Average_4W,0.1877,399.39,320.83,-0.034,0.8123,False
+2018-11-26,OLIST,All Regions,All Categories,Forecast,90,,1891.0,668.2,3113.8,Moving_Average_4W,0.1877,399.39,320.83,-0.034,0.8123,False
+2018-03-05,OLIST,All Regions,Bed Bath Table,Actual,0,169.0,,,,Moving_Average_4W,0.2704,53.48,41.88,0.1655,0.7296,False
+2018-03-12,OLIST,All Regions,Bed Bath Table,Actual,0,156.0,,,,Moving_Average_4W,0.2704,53.48,41.88,0.1655,0.7296,False
+2018-03-19,OLIST,All Regions,Bed Bath Table,Actual,0,191.0,,,,Moving_Average_4W,0.2704,53.48,41.88,0.1655,0.7296,False
+2018-03-26,OLIST,All Regions,Bed Bath Table,Actual,0,200.0,,,,Moving_Average_4W,0.2704,53.48,41.88,0.1655,0.7296,False
+2018-04-02,OLIST,All Regions,Bed Bath Table,Actual,0,178.0,,,,Moving_Average_4W,0.2704,53.48,41.88,0.1655,0.7296,False
+2018-04-09,OLIST,All Regions,Bed Bath Table,Actual,0,165.0,,,,Moving_Average_4W,0.2704,53.48,41.88,0.1655,0.7296,False
+2018-04-16,OLIST,All Regions,Bed Bath Table,Actual,0,184.0,,,,Moving_Average_4W,0.2704,53.48,41.88,0.1655,0.7296,False
+2018-04-23,OLIST,All Regions,Bed Bath Table,Actual,0,186.0,,,,Moving_Average_4W,0.2704,53.48,41.88,0.1655,0.7296,False
+2018-04-30,OLIST,All Regions,Bed Bath Table,Actual,0,160.0,,,,Moving_Average_4W,0.2704,53.48,41.88,0.1655,0.7296,False
+2018-05-07,OLIST,All Regions,Bed Bath Table,Actual,0,189.0,,,,Moving_Average_4W,0.2704,53.48,41.88,0.1655,0.7296,False
+2018-05-14,OLIST,All Regions,Bed Bath Table,Actual,0,178.0,,,,Moving_Average_4W,0.2704,53.48,41.88,0.1655,0.7296,False
+2018-05-21,OLIST,All Regions,Bed Bath Table,Actual,0,192.0,,,,Moving_Average_4W,0.2704,53.48,41.88,0.1655,0.7296,False
+2018-05-28,OLIST,All Regions,Bed Bath Table,Actual,0,136.0,,,,Moving_Average_4W,0.2704,53.48,41.88,0.1655,0.7296,False
+2018-06-04,OLIST,All Regions,Bed Bath Table,Actual,0,141.0,,,,Moving_Average_4W,0.2704,53.48,41.88,0.1655,0.7296,False
+2018-06-11,OLIST,All Regions,Bed Bath Table,Actual,0,203.0,,,,Moving_Average_4W,0.2704,53.48,41.88,0.1655,0.7296,False
+2018-06-18,OLIST,All Regions,Bed Bath Table,Actual,0,186.0,,,,Moving_Average_4W,0.2704,53.48,41.88,0.1655,0.7296,False
+2018-06-25,OLIST,All Regions,Bed Bath Table,Actual,0,174.0,,,,Moving_Average_4W,0.2704,53.48,41.88,0.1655,0.7296,False
+2018-07-02,OLIST,All Regions,Bed Bath Table,Actual,0,159.0,,,,Moving_Average_4W,0.2704,53.48,41.88,0.1655,0.7296,False
+2018-07-09,OLIST,All Regions,Bed Bath Table,Actual,0,120.0,,,,Moving_Average_4W,0.2704,53.48,41.88,0.1655,0.7296,False
+2018-07-16,OLIST,All Regions,Bed Bath Table,Actual,0,88.0,,,,Moving_Average_4W,0.2704,53.48,41.88,0.1655,0.7296,False
+2018-07-23,OLIST,All Regions,Bed Bath Table,Actual,0,189.0,,,,Moving_Average_4W,0.2704,53.48,41.88,0.1655,0.7296,False
+2018-07-30,OLIST,All Regions,Bed Bath Table,Actual,0,158.0,,,,Moving_Average_4W,0.2704,53.48,41.88,0.1655,0.7296,False
+2018-08-06,OLIST,All Regions,Bed Bath Table,Actual,0,194.0,,,,Moving_Average_4W,0.2704,53.48,41.88,0.1655,0.7296,False
+2018-08-13,OLIST,All Regions,Bed Bath Table,Actual,0,207.0,,,,Moving_Average_4W,0.2704,53.48,41.88,0.1655,0.7296,False
+2018-08-20,OLIST,All Regions,Bed Bath Table,Actual,0,197.0,,,,Moving_Average_4W,0.2704,53.48,41.88,0.1655,0.7296,False
+2018-08-27,OLIST,All Regions,Bed Bath Table,Actual,0,86.0,,,,Moving_Average_4W,0.2704,53.48,41.88,0.1655,0.7296,False
+2018-09-03,OLIST,All Regions,Bed Bath Table,Forecast,30,,171.0,66.2,275.8,Moving_Average_4W,0.2704,53.48,41.88,0.1655,0.7296,False
+2018-09-10,OLIST,All Regions,Bed Bath Table,Forecast,30,,171.0,61.1,280.9,Moving_Average_4W,0.2704,53.48,41.88,0.1655,0.7296,False
+2018-09-17,OLIST,All Regions,Bed Bath Table,Forecast,30,,171.0,56.2,285.8,Moving_Average_4W,0.2704,53.48,41.88,0.1655,0.7296,False
+2018-09-24,OLIST,All Regions,Bed Bath Table,Forecast,30,,171.0,51.5,290.5,Moving_Average_4W,0.2704,53.48,41.88,0.1655,0.7296,False
+2018-10-01,OLIST,All Regions,Bed Bath Table,Forecast,60,,171.0,47.0,295.0,Moving_Average_4W,0.2704,53.48,41.88,0.1655,0.7296,False
+2018-10-08,OLIST,All Regions,Bed Bath Table,Forecast,60,,171.0,42.6,299.4,Moving_Average_4W,0.2704,53.48,41.88,0.1655,0.7296,False
+2018-10-15,OLIST,All Regions,Bed Bath Table,Forecast,60,,171.0,38.4,303.6,Moving_Average_4W,0.2704,53.48,41.88,0.1655,0.7296,False
+2018-10-22,OLIST,All Regions,Bed Bath Table,Forecast,60,,171.0,34.3,307.7,Moving_Average_4W,0.2704,53.48,41.88,0.1655,0.7296,False
+2018-10-29,OLIST,All Regions,Bed Bath Table,Forecast,60,,171.0,30.4,311.6,Moving_Average_4W,0.2704,53.48,41.88,0.1655,0.7296,False
+2018-11-05,OLIST,All Regions,Bed Bath Table,Forecast,90,,171.0,26.5,315.5,Moving_Average_4W,0.2704,53.48,41.88,0.1655,0.7296,False
+2018-11-12,OLIST,All Regions,Bed Bath Table,Forecast,90,,171.0,22.8,319.2,Moving_Average_4W,0.2704,53.48,41.88,0.1655,0.7296,False
+2018-11-19,OLIST,All Regions,Bed Bath Table,Forecast,90,,171.0,19.1,322.9,Moving_Average_4W,0.2704,53.48,41.88,0.1655,0.7296,False
+2018-11-26,OLIST,All Regions,Bed Bath Table,Forecast,90,,171.0,15.5,326.5,Moving_Average_4W,0.2704,53.48,41.88,0.1655,0.7296,False
+2018-03-05,OLIST,All Regions,Health Beauty,Actual,0,182.0,,,,Moving_Average_4W,0.2131,48.16,42.25,0.0555,0.7869,False
+2018-03-12,OLIST,All Regions,Health Beauty,Actual,0,171.0,,,,Moving_Average_4W,0.2131,48.16,42.25,0.0555,0.7869,False
+2018-03-19,OLIST,All Regions,Health Beauty,Actual,0,144.0,,,,Moving_Average_4W,0.2131,48.16,42.25,0.0555,0.7869,False
+2018-03-26,OLIST,All Regions,Health Beauty,Actual,0,148.0,,,,Moving_Average_4W,0.2131,48.16,42.25,0.0555,0.7869,False
+2018-04-02,OLIST,All Regions,Health Beauty,Actual,0,121.0,,,,Moving_Average_4W,0.2131,48.16,42.25,0.0555,0.7869,False
+2018-04-09,OLIST,All Regions,Health Beauty,Actual,0,154.0,,,,Moving_Average_4W,0.2131,48.16,42.25,0.0555,0.7869,False
+2018-04-16,OLIST,All Regions,Health Beauty,Actual,0,170.0,,,,Moving_Average_4W,0.2131,48.16,42.25,0.0555,0.7869,False
+2018-04-23,OLIST,All Regions,Health Beauty,Actual,0,159.0,,,,Moving_Average_4W,0.2131,48.16,42.25,0.0555,0.7869,False
+2018-04-30,OLIST,All Regions,Health Beauty,Actual,0,173.0,,,,Moving_Average_4W,0.2131,48.16,42.25,0.0555,0.7869,False
+2018-05-07,OLIST,All Regions,Health Beauty,Actual,0,249.0,,,,Moving_Average_4W,0.2131,48.16,42.25,0.0555,0.7869,False
+2018-05-14,OLIST,All Regions,Health Beauty,Actual,0,226.0,,,,Moving_Average_4W,0.2131,48.16,42.25,0.0555,0.7869,False
+2018-05-21,OLIST,All Regions,Health Beauty,Actual,0,161.0,,,,Moving_Average_4W,0.2131,48.16,42.25,0.0555,0.7869,False
+2018-05-28,OLIST,All Regions,Health Beauty,Actual,0,90.0,,,,Moving_Average_4W,0.2131,48.16,42.25,0.0555,0.7869,False
+2018-06-04,OLIST,All Regions,Health Beauty,Actual,0,125.0,,,,Moving_Average_4W,0.2131,48.16,42.25,0.0555,0.7869,False
+2018-06-11,OLIST,All Regions,Health Beauty,Actual,0,208.0,,,,Moving_Average_4W,0.2131,48.16,42.25,0.0555,0.7869,False
+2018-06-18,OLIST,All Regions,Health Beauty,Actual,0,227.0,,,,Moving_Average_4W,0.2131,48.16,42.25,0.0555,0.7869,False
+2018-06-25,OLIST,All Regions,Health Beauty,Actual,0,220.0,,,,Moving_Average_4W,0.2131,48.16,42.25,0.0555,0.7869,False
+2018-07-02,OLIST,All Regions,Health Beauty,Actual,0,182.0,,,,Moving_Average_4W,0.2131,48.16,42.25,0.0555,0.7869,False
+2018-07-09,OLIST,All Regions,Health Beauty,Actual,0,184.0,,,,Moving_Average_4W,0.2131,48.16,42.25,0.0555,0.7869,False
+2018-07-16,OLIST,All Regions,Health Beauty,Actual,0,161.0,,,,Moving_Average_4W,0.2131,48.16,42.25,0.0555,0.7869,False
+2018-07-23,OLIST,All Regions,Health Beauty,Actual,0,217.0,,,,Moving_Average_4W,0.2131,48.16,42.25,0.0555,0.7869,False
+2018-07-30,OLIST,All Regions,Health Beauty,Actual,0,161.0,,,,Moving_Average_4W,0.2131,48.16,42.25,0.0555,0.7869,False
+2018-08-06,OLIST,All Regions,Health Beauty,Actual,0,261.0,,,,Moving_Average_4W,0.2131,48.16,42.25,0.0555,0.7869,False
+2018-08-13,OLIST,All Regions,Health Beauty,Actual,0,247.0,,,,Moving_Average_4W,0.2131,48.16,42.25,0.0555,0.7869,False
+2018-08-20,OLIST,All Regions,Health Beauty,Actual,0,237.0,,,,Moving_Average_4W,0.2131,48.16,42.25,0.0555,0.7869,False
+2018-08-27,OLIST,All Regions,Health Beauty,Actual,0,118.0,,,,Moving_Average_4W,0.2131,48.16,42.25,0.0555,0.7869,False
+2018-09-03,OLIST,All Regions,Health Beauty,Forecast,30,,215.8,121.4,310.1,Moving_Average_4W,0.2131,48.16,42.25,0.0555,0.7869,False
+2018-09-10,OLIST,All Regions,Health Beauty,Forecast,30,,215.8,116.7,314.8,Moving_Average_4W,0.2131,48.16,42.25,0.0555,0.7869,False
+2018-09-17,OLIST,All Regions,Health Beauty,Forecast,30,,215.8,112.3,319.2,Moving_Average_4W,0.2131,48.16,42.25,0.0555,0.7869,False
+2018-09-24,OLIST,All Regions,Health Beauty,Forecast,30,,215.8,108.1,323.4,Moving_Average_4W,0.2131,48.16,42.25,0.0555,0.7869,False
+2018-10-01,OLIST,All Regions,Health Beauty,Forecast,60,,215.8,104.1,327.4,Moving_Average_4W,0.2131,48.16,42.25,0.0555,0.7869,False
+2018-10-08,OLIST,All Regions,Health Beauty,Forecast,60,,215.8,100.1,331.4,Moving_Average_4W,0.2131,48.16,42.25,0.0555,0.7869,False
+2018-10-15,OLIST,All Regions,Health Beauty,Forecast,60,,215.8,96.4,335.1,Moving_Average_4W,0.2131,48.16,42.25,0.0555,0.7869,False
+2018-10-22,OLIST,All Regions,Health Beauty,Forecast,60,,215.8,92.7,338.8,Moving_Average_4W,0.2131,48.16,42.25,0.0555,0.7869,False
+2018-10-29,OLIST,All Regions,Health Beauty,Forecast,60,,215.8,89.1,342.4,Moving_Average_4W,0.2131,48.16,42.25,0.0555,0.7869,False
+2018-11-05,OLIST,All Regions,Health Beauty,Forecast,90,,215.8,85.6,345.9,Moving_Average_4W,0.2131,48.16,42.25,0.0555,0.7869,False
+2018-11-12,OLIST,All Regions,Health Beauty,Forecast,90,,215.8,82.3,349.2,Moving_Average_4W,0.2131,48.16,42.25,0.0555,0.7869,False
+2018-11-19,OLIST,All Regions,Health Beauty,Forecast,90,,215.8,79.0,352.5,Moving_Average_4W,0.2131,48.16,42.25,0.0555,0.7869,False
+2018-11-26,OLIST,All Regions,Health Beauty,Forecast,90,,215.8,75.7,355.8,Moving_Average_4W,0.2131,48.16,42.25,0.0555,0.7869,False
+2018-03-05,OLIST,All Regions,Sports Leisure,Actual,0,189.0,,,,Moving_Average_4W,0.2759,33.17,31.62,-0.132,0.7241,False
+2018-03-12,OLIST,All Regions,Sports Leisure,Actual,0,187.0,,,,Moving_Average_4W,0.2759,33.17,31.62,-0.132,0.7241,False
+2018-03-19,OLIST,All Regions,Sports Leisure,Actual,0,185.0,,,,Moving_Average_4W,0.2759,33.17,31.62,-0.132,0.7241,False
+2018-03-26,OLIST,All Regions,Sports Leisure,Actual,0,165.0,,,,Moving_Average_4W,0.2759,33.17,31.62,-0.132,0.7241,False
+2018-04-02,OLIST,All Regions,Sports Leisure,Actual,0,161.0,,,,Moving_Average_4W,0.2759,33.17,31.62,-0.132,0.7241,False
+2018-04-09,OLIST,All Regions,Sports Leisure,Actual,0,150.0,,,,Moving_Average_4W,0.2759,33.17,31.62,-0.132,0.7241,False
+2018-04-16,OLIST,All Regions,Sports Leisure,Actual,0,136.0,,,,Moving_Average_4W,0.2759,33.17,31.62,-0.132,0.7241,False
+2018-04-23,OLIST,All Regions,Sports Leisure,Actual,0,118.0,,,,Moving_Average_4W,0.2759,33.17,31.62,-0.132,0.7241,False
+2018-04-30,OLIST,All Regions,Sports Leisure,Actual,0,137.0,,,,Moving_Average_4W,0.2759,33.17,31.62,-0.132,0.7241,False
+2018-05-07,OLIST,All Regions,Sports Leisure,Actual,0,129.0,,,,Moving_Average_4W,0.2759,33.17,31.62,-0.132,0.7241,False
+2018-05-14,OLIST,All Regions,Sports Leisure,Actual,0,156.0,,,,Moving_Average_4W,0.2759,33.17,31.62,-0.132,0.7241,False
+2018-05-21,OLIST,All Regions,Sports Leisure,Actual,0,117.0,,,,Moving_Average_4W,0.2759,33.17,31.62,-0.132,0.7241,False
+2018-05-28,OLIST,All Regions,Sports Leisure,Actual,0,53.0,,,,Moving_Average_4W,0.2759,33.17,31.62,-0.132,0.7241,False
+2018-06-04,OLIST,All Regions,Sports Leisure,Actual,0,87.0,,,,Moving_Average_4W,0.2759,33.17,31.62,-0.132,0.7241,False
+2018-06-11,OLIST,All Regions,Sports Leisure,Actual,0,82.0,,,,Moving_Average_4W,0.2759,33.17,31.62,-0.132,0.7241,False
+2018-06-18,OLIST,All Regions,Sports Leisure,Actual,0,111.0,,,,Moving_Average_4W,0.2759,33.17,31.62,-0.132,0.7241,False
+2018-06-25,OLIST,All Regions,Sports Leisure,Actual,0,118.0,,,,Moving_Average_4W,0.2759,33.17,31.62,-0.132,0.7241,False
+2018-07-02,OLIST,All Regions,Sports Leisure,Actual,0,87.0,,,,Moving_Average_4W,0.2759,33.17,31.62,-0.132,0.7241,False
+2018-07-09,OLIST,All Regions,Sports Leisure,Actual,0,116.0,,,,Moving_Average_4W,0.2759,33.17,31.62,-0.132,0.7241,False
+2018-07-16,OLIST,All Regions,Sports Leisure,Actual,0,56.0,,,,Moving_Average_4W,0.2759,33.17,31.62,-0.132,0.7241,False
+2018-07-23,OLIST,All Regions,Sports Leisure,Actual,0,122.0,,,,Moving_Average_4W,0.2759,33.17,31.62,-0.132,0.7241,False
+2018-07-30,OLIST,All Regions,Sports Leisure,Actual,0,128.0,,,,Moving_Average_4W,0.2759,33.17,31.62,-0.132,0.7241,False
+2018-08-06,OLIST,All Regions,Sports Leisure,Actual,0,145.0,,,,Moving_Average_4W,0.2759,33.17,31.62,-0.132,0.7241,False
+2018-08-13,OLIST,All Regions,Sports Leisure,Actual,0,135.0,,,,Moving_Average_4W,0.2759,33.17,31.62,-0.132,0.7241,False
+2018-08-20,OLIST,All Regions,Sports Leisure,Actual,0,138.0,,,,Moving_Average_4W,0.2759,33.17,31.62,-0.132,0.7241,False
+2018-08-27,OLIST,All Regions,Sports Leisure,Actual,0,77.0,,,,Moving_Average_4W,0.2759,33.17,31.62,-0.132,0.7241,False
+2018-09-03,OLIST,All Regions,Sports Leisure,Forecast,30,,123.8,58.7,188.8,Moving_Average_4W,0.2759,33.17,31.62,-0.132,0.7241,False
+2018-09-10,OLIST,All Regions,Sports Leisure,Forecast,30,,123.8,55.6,191.9,Moving_Average_4W,0.2759,33.17,31.62,-0.132,0.7241,False
+2018-09-17,OLIST,All Regions,Sports Leisure,Forecast,30,,123.8,52.5,195.0,Moving_Average_4W,0.2759,33.17,31.62,-0.132,0.7241,False
+2018-09-24,OLIST,All Regions,Sports Leisure,Forecast,30,,123.8,49.6,197.9,Moving_Average_4W,0.2759,33.17,31.62,-0.132,0.7241,False
+2018-10-01,OLIST,All Regions,Sports Leisure,Forecast,60,,123.8,46.8,200.7,Moving_Average_4W,0.2759,33.17,31.62,-0.132,0.7241,False
+2018-10-08,OLIST,All Regions,Sports Leisure,Forecast,60,,123.8,44.1,203.4,Moving_Average_4W,0.2759,33.17,31.62,-0.132,0.7241,False
+2018-10-15,OLIST,All Regions,Sports Leisure,Forecast,60,,123.8,41.5,206.0,Moving_Average_4W,0.2759,33.17,31.62,-0.132,0.7241,False
+2018-10-22,OLIST,All Regions,Sports Leisure,Forecast,60,,123.8,39.0,208.5,Moving_Average_4W,0.2759,33.17,31.62,-0.132,0.7241,False
+2018-10-29,OLIST,All Regions,Sports Leisure,Forecast,60,,123.8,36.5,211.0,Moving_Average_4W,0.2759,33.17,31.62,-0.132,0.7241,False
+2018-11-05,OLIST,All Regions,Sports Leisure,Forecast,90,,123.8,34.1,213.4,Moving_Average_4W,0.2759,33.17,31.62,-0.132,0.7241,False
+2018-11-12,OLIST,All Regions,Sports Leisure,Forecast,90,,123.8,31.8,215.7,Moving_Average_4W,0.2759,33.17,31.62,-0.132,0.7241,False
+2018-11-19,OLIST,All Regions,Sports Leisure,Forecast,90,,123.8,29.5,218.0,Moving_Average_4W,0.2759,33.17,31.62,-0.132,0.7241,False
+2018-11-26,OLIST,All Regions,Sports Leisure,Forecast,90,,123.8,27.3,220.2,Moving_Average_4W,0.2759,33.17,31.62,-0.132,0.7241,False
+2018-03-05,OLIST,All Regions,Furniture Decor,Actual,0,148.0,,,,Moving_Average_4W,0.376,41.48,39.25,-0.0659,0.624,False
+2018-03-12,OLIST,All Regions,Furniture Decor,Actual,0,149.0,,,,Moving_Average_4W,0.376,41.48,39.25,-0.0659,0.624,False
+2018-03-19,OLIST,All Regions,Furniture Decor,Actual,0,122.0,,,,Moving_Average_4W,0.376,41.48,39.25,-0.0659,0.624,False
+2018-03-26,OLIST,All Regions,Furniture Decor,Actual,0,132.0,,,,Moving_Average_4W,0.376,41.48,39.25,-0.0659,0.624,False
+2018-04-02,OLIST,All Regions,Furniture Decor,Actual,0,135.0,,,,Moving_Average_4W,0.376,41.48,39.25,-0.0659,0.624,False
+2018-04-09,OLIST,All Regions,Furniture Decor,Actual,0,125.0,,,,Moving_Average_4W,0.376,41.48,39.25,-0.0659,0.624,False
+2018-04-16,OLIST,All Regions,Furniture Decor,Actual,0,134.0,,,,Moving_Average_4W,0.376,41.48,39.25,-0.0659,0.624,False
+2018-04-23,OLIST,All Regions,Furniture Decor,Actual,0,166.0,,,,Moving_Average_4W,0.376,41.48,39.25,-0.0659,0.624,False
+2018-04-30,OLIST,All Regions,Furniture Decor,Actual,0,119.0,,,,Moving_Average_4W,0.376,41.48,39.25,-0.0659,0.624,False
+2018-05-07,OLIST,All Regions,Furniture Decor,Actual,0,150.0,,,,Moving_Average_4W,0.376,41.48,39.25,-0.0659,0.624,False
+2018-05-14,OLIST,All Regions,Furniture Decor,Actual,0,169.0,,,,Moving_Average_4W,0.376,41.48,39.25,-0.0659,0.624,False
+2018-05-21,OLIST,All Regions,Furniture Decor,Actual,0,179.0,,,,Moving_Average_4W,0.376,41.48,39.25,-0.0659,0.624,False
+2018-05-28,OLIST,All Regions,Furniture Decor,Actual,0,75.0,,,,Moving_Average_4W,0.376,41.48,39.25,-0.0659,0.624,False
+2018-06-04,OLIST,All Regions,Furniture Decor,Actual,0,83.0,,,,Moving_Average_4W,0.376,41.48,39.25,-0.0659,0.624,False
+2018-06-11,OLIST,All Regions,Furniture Decor,Actual,0,81.0,,,,Moving_Average_4W,0.376,41.48,39.25,-0.0659,0.624,False
+2018-06-18,OLIST,All Regions,Furniture Decor,Actual,0,98.0,,,,Moving_Average_4W,0.376,41.48,39.25,-0.0659,0.624,False
+2018-06-25,OLIST,All Regions,Furniture Decor,Actual,0,84.0,,,,Moving_Average_4W,0.376,41.48,39.25,-0.0659,0.624,False
+2018-07-02,OLIST,All Regions,Furniture Decor,Actual,0,127.0,,,,Moving_Average_4W,0.376,41.48,39.25,-0.0659,0.624,False
+2018-07-09,OLIST,All Regions,Furniture Decor,Actual,0,72.0,,,,Moving_Average_4W,0.376,41.48,39.25,-0.0659,0.624,False
+2018-07-16,OLIST,All Regions,Furniture Decor,Actual,0,51.0,,,,Moving_Average_4W,0.376,41.48,39.25,-0.0659,0.624,False
+2018-07-23,OLIST,All Regions,Furniture Decor,Actual,0,128.0,,,,Moving_Average_4W,0.376,41.48,39.25,-0.0659,0.624,False
+2018-07-30,OLIST,All Regions,Furniture Decor,Actual,0,122.0,,,,Moving_Average_4W,0.376,41.48,39.25,-0.0659,0.624,False
+2018-08-06,OLIST,All Regions,Furniture Decor,Actual,0,159.0,,,,Moving_Average_4W,0.376,41.48,39.25,-0.0659,0.624,False
+2018-08-13,OLIST,All Regions,Furniture Decor,Actual,0,135.0,,,,Moving_Average_4W,0.376,41.48,39.25,-0.0659,0.624,False
+2018-08-20,OLIST,All Regions,Furniture Decor,Actual,0,128.0,,,,Moving_Average_4W,0.376,41.48,39.25,-0.0659,0.624,False
+2018-08-27,OLIST,All Regions,Furniture Decor,Actual,0,40.0,,,,Moving_Average_4W,0.376,41.48,39.25,-0.0659,0.624,False
+2018-09-03,OLIST,All Regions,Furniture Decor,Forecast,30,,115.5,34.2,196.8,Moving_Average_4W,0.376,41.48,39.25,-0.0659,0.624,False
+2018-09-10,OLIST,All Regions,Furniture Decor,Forecast,30,,115.5,30.2,200.8,Moving_Average_4W,0.376,41.48,39.25,-0.0659,0.624,False
+2018-09-17,OLIST,All Regions,Furniture Decor,Forecast,30,,115.5,26.4,204.6,Moving_Average_4W,0.376,41.48,39.25,-0.0659,0.624,False
+2018-09-24,OLIST,All Regions,Furniture Decor,Forecast,30,,115.5,22.8,208.2,Moving_Average_4W,0.376,41.48,39.25,-0.0659,0.624,False
+2018-10-01,OLIST,All Regions,Furniture Decor,Forecast,60,,115.5,19.3,211.7,Moving_Average_4W,0.376,41.48,39.25,-0.0659,0.624,False
+2018-10-08,OLIST,All Regions,Furniture Decor,Forecast,60,,115.5,15.9,215.1,Moving_Average_4W,0.376,41.48,39.25,-0.0659,0.624,False
+2018-10-15,OLIST,All Regions,Furniture Decor,Forecast,60,,115.5,12.7,218.3,Moving_Average_4W,0.376,41.48,39.25,-0.0659,0.624,False
+2018-10-22,OLIST,All Regions,Furniture Decor,Forecast,60,,115.5,9.5,221.5,Moving_Average_4W,0.376,41.48,39.25,-0.0659,0.624,False
+2018-10-29,OLIST,All Regions,Furniture Decor,Forecast,60,,115.5,6.4,224.6,Moving_Average_4W,0.376,41.48,39.25,-0.0659,0.624,False
+2018-11-05,OLIST,All Regions,Furniture Decor,Forecast,90,,115.5,3.4,227.6,Moving_Average_4W,0.376,41.48,39.25,-0.0659,0.624,False
+2018-11-12,OLIST,All Regions,Furniture Decor,Forecast,90,,115.5,0.5,230.5,Moving_Average_4W,0.376,41.48,39.25,-0.0659,0.624,False
+2018-11-19,OLIST,All Regions,Furniture Decor,Forecast,90,,115.5,0.0,233.3,Moving_Average_4W,0.376,41.48,39.25,-0.0659,0.624,False
+2018-11-26,OLIST,All Regions,Furniture Decor,Forecast,90,,115.5,0.0,236.1,Moving_Average_4W,0.376,41.48,39.25,-0.0659,0.624,False
+2018-03-05,OLIST,All Regions,Computers Accessories,Actual,0,286.0,,,,Moving_Average_4W,0.2638,31.24,26.88,-0.0184,0.7362,False
+2018-03-12,OLIST,All Regions,Computers Accessories,Actual,0,142.0,,,,Moving_Average_4W,0.2638,31.24,26.88,-0.0184,0.7362,False
+2018-03-19,OLIST,All Regions,Computers Accessories,Actual,0,157.0,,,,Moving_Average_4W,0.2638,31.24,26.88,-0.0184,0.7362,False
+2018-03-26,OLIST,All Regions,Computers Accessories,Actual,0,180.0,,,,Moving_Average_4W,0.2638,31.24,26.88,-0.0184,0.7362,False
+2018-04-02,OLIST,All Regions,Computers Accessories,Actual,0,152.0,,,,Moving_Average_4W,0.2638,31.24,26.88,-0.0184,0.7362,False
+2018-04-09,OLIST,All Regions,Computers Accessories,Actual,0,146.0,,,,Moving_Average_4W,0.2638,31.24,26.88,-0.0184,0.7362,False
+2018-04-16,OLIST,All Regions,Computers Accessories,Actual,0,114.0,,,,Moving_Average_4W,0.2638,31.24,26.88,-0.0184,0.7362,False
+2018-04-23,OLIST,All Regions,Computers Accessories,Actual,0,138.0,,,,Moving_Average_4W,0.2638,31.24,26.88,-0.0184,0.7362,False
+2018-04-30,OLIST,All Regions,Computers Accessories,Actual,0,94.0,,,,Moving_Average_4W,0.2638,31.24,26.88,-0.0184,0.7362,False
+2018-05-07,OLIST,All Regions,Computers Accessories,Actual,0,108.0,,,,Moving_Average_4W,0.2638,31.24,26.88,-0.0184,0.7362,False
+2018-05-14,OLIST,All Regions,Computers Accessories,Actual,0,143.0,,,,Moving_Average_4W,0.2638,31.24,26.88,-0.0184,0.7362,False
+2018-05-21,OLIST,All Regions,Computers Accessories,Actual,0,122.0,,,,Moving_Average_4W,0.2638,31.24,26.88,-0.0184,0.7362,False
+2018-05-28,OLIST,All Regions,Computers Accessories,Actual,0,73.0,,,,Moving_Average_4W,0.2638,31.24,26.88,-0.0184,0.7362,False
+2018-06-04,OLIST,All Regions,Computers Accessories,Actual,0,53.0,,,,Moving_Average_4W,0.2638,31.24,26.88,-0.0184,0.7362,False
+2018-06-11,OLIST,All Regions,Computers Accessories,Actual,0,111.0,,,,Moving_Average_4W,0.2638,31.24,26.88,-0.0184,0.7362,False
+2018-06-18,OLIST,All Regions,Computers Accessories,Actual,0,76.0,,,,Moving_Average_4W,0.2638,31.24,26.88,-0.0184,0.7362,False
+2018-06-25,OLIST,All Regions,Computers Accessories,Actual,0,120.0,,,,Moving_Average_4W,0.2638,31.24,26.88,-0.0184,0.7362,False
+2018-07-02,OLIST,All Regions,Computers Accessories,Actual,0,93.0,,,,Moving_Average_4W,0.2638,31.24,26.88,-0.0184,0.7362,False
+2018-07-09,OLIST,All Regions,Computers Accessories,Actual,0,73.0,,,,Moving_Average_4W,0.2638,31.24,26.88,-0.0184,0.7362,False

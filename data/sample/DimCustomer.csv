@@ -1,0 +1,501 @@
+customer_key,source_system_id,customer_segment,region,country,state,city,geo_key
+DC-C-1,DATACO,Consumer,Asia Pacific,India,Maharashtra,Mumbai,GEO-00779
+DC-C-10,DATACO,Corporate,Africa,Nigeria,Lagos,Lagos,GEO-00176
+DC-C-100,DATACO,Consumer,Asia Pacific,China,Liaoning,Fushun,GEO-00574
+DC-C-1000,DATACO,Corporate,North America,USA,Illinois,Evanston,GEO-07714
+DC-C-10000,DATACO,Consumer,Europe,Suiza,Basilea-Ciudad,Basel,GEO-02297
+DC-C-10001,DATACO,Corporate,Asia Pacific,China,Guangdong,Shantou,GEO-00438
+DC-C-10002,DATACO,Corporate,Africa,Nigeria,Lagos,Lagos,GEO-00176
+DC-C-10003,DATACO,Consumer,LATAM,Mexico,Guanajuato,Celaya,GEO-07265
+DC-C-10004,DATACO,Corporate,Asia Pacific,Turquía,Manisa,Turgutlu,GEO-01193
+DC-C-10005,DATACO,Consumer,North America,USA,Virginia,Salem,GEO-08037
+DC-C-10006,DATACO,Corporate,LATAM,Guatemala,Quezaltenango,Quetzaltenango,GEO-07219
+DC-C-10007,DATACO,Home Office,LATAM,Brazil,Santa Catarina,Araranguá,GEO-06970
+DC-C-10008,DATACO,Corporate,Asia Pacific,Australia,Victoria,Melbourne,GEO-00385
+DC-C-10009,DATACO,Corporate,Europe,France,Provenza-Alpes-Costa Azul,Nice,GEO-01706
+DC-C-1001,DATACO,Corporate,Europe,Italy,Piamonte,Turin,GEO-01973
+DC-C-10010,DATACO,Corporate,Europe,France,Isla de Francia,Paris,GEO-01541
+DC-C-10011,DATACO,Consumer,North America,USA,California,Mission Viejo,GEO-07554
+DC-C-10012,DATACO,Consumer,LATAM,Argentina,Buenos Aires,Buenos Aires,GEO-02507
+DC-C-10013,DATACO,Home Office,Asia Pacific,Australia,Nueva Gales del Sur,Lismore,GEO-00350
+DC-C-10014,DATACO,Consumer,Asia Pacific,China,Shandong,Qingdao,GEO-00605
+DC-C-10015,DATACO,Consumer,LATAM,República Dominicana,La Romana,La Romana,GEO-07395
+DC-C-10016,DATACO,Corporate,Africa,Nigeria,Ríos,Port Harcourt,GEO-00185
+DC-C-10017,DATACO,Corporate,Asia Pacific,Australia,Tasmania,Launceston,GEO-00376
+DC-C-10018,DATACO,Home Office,Europe,United Kingdom,Inglaterra,Portsmouth,GEO-02462
+DC-C-10019,DATACO,Home Office,LATAM,Nicaragua,Granada,Granada,GEO-07356
+DC-C-1002,DATACO,Corporate,Asia Pacific,Singapur,Singapur,Singapur,GEO-01109
+DC-C-10020,DATACO,Consumer,LATAM,Cuba,Holguín,Holguín,GEO-07176
+DC-C-10021,DATACO,Consumer,North America,USA,California,Los Angeles,GEO-07552
+DC-C-10022,DATACO,Consumer,Asia Pacific,Australia,Queensland,Gold Coast,GEO-00365
+DC-C-10023,DATACO,Consumer,LATAM,Cuba,Las Tunas,Puerto Padre,GEO-07180
+DC-C-10024,DATACO,Home Office,Europe,United Kingdom,Inglaterra,Bradford,GEO-02375
+DC-C-10025,DATACO,Consumer,LATAM,Venezuela,Aragua,Maracay,GEO-07417
+DC-C-10026,DATACO,Corporate,Asia Pacific,Australia,Nueva Gales del Sur,Newcastle,GEO-00351
+DC-C-10027,DATACO,Consumer,North America,USA,Nueva York,New York City,GEO-07881
+DC-C-10028,DATACO,Corporate,Asia Pacific,Filipinas,Capital Nacional,Caloocan,GEO-00679
+DC-C-10029,DATACO,Consumer,North America,USA,Indiana,Columbus,GEO-07734
+DC-C-1003,DATACO,Consumer,Europe,Germany,Baden-Wurtemberg,Stuttgart,GEO-01732
+DC-C-10030,DATACO,Corporate,LATAM,El Salvador,San Salvador,Soyapango,GEO-07205
+DC-C-10031,DATACO,Consumer,Africa,Egipto,Alejandría,Alexandria,GEO-00064
+DC-C-10032,DATACO,Consumer,North America,USA,Illinois,Chicago,GEO-07709
+DC-C-10033,DATACO,Consumer,North America,USA,Minnesota,Lakeville,GEO-07819
+DC-C-10034,DATACO,Consumer,LATAM,Mexico,Tamaulipas,Victoria,GEO-07341
+DC-C-10035,DATACO,Consumer,Asia Pacific,Nepal,Central,Kathmandu,GEO-01062
+DC-C-10036,DATACO,Consumer,Asia Pacific,India,Andhra Pradesh,Kakinada,GEO-00696
+DC-C-10037,DATACO,Corporate,Europe,Finlandia,Uusimaa,Helsinki,GEO-01313
+DC-C-10038,DATACO,Corporate,Asia Pacific,Filipinas,Cordillera,Baguio City,GEO-00686
+DC-C-10039,DATACO,Consumer,Asia Pacific,Filipinas,Calabarzón,Bacoor,GEO-00674
+DC-C-1004,DATACO,Corporate,North America,Canada,Ontario,St. Catharines,GEO-07476
+DC-C-10040,DATACO,Consumer,Asia Pacific,Turquía,Mersin,Mersin,GEO-01197
+DC-C-10041,DATACO,Home Office,LATAM,Nicaragua,Managua,Managua,GEO-07358
+DC-C-10042,DATACO,Consumer,LATAM,Brazil,São Paulo,São Bernardo do Campo,GEO-07035
+DC-C-10043,DATACO,Consumer,Europe,France,Alsacia-Champaña-Ardenas-Lorena,Mulhouse,GEO-01324
+DC-C-10044,DATACO,Consumer,LATAM,Haití,Ouest,Carrefour,GEO-07223
+DC-C-10045,DATACO,Home Office,Asia Pacific,China,Pekín,Pekín,GEO-00588
+DC-C-10046,DATACO,Corporate,Africa,Egipto,Fayún,Fayún,GEO-00072
+DC-C-10047,DATACO,Corporate,Europe,France,Provenza-Alpes-Costa Azul,Marseille,GEO-01701
+DC-C-10048,DATACO,Home Office,LATAM,Mexico,Distrito Federal,Mexico City,GEO-07258
+DC-C-10049,DATACO,Home Office,Europe,France,Bretaña,Vannes,GEO-01427
+DC-C-1005,DATACO,Home Office,Asia Pacific,China,Shanghái,Shanghái,GEO-00615
+DC-C-10050,DATACO,Consumer,LATAM,Mexico,Chihuahua,Juárez,GEO-07245
+DC-C-10051,DATACO,Consumer,Europe,France,Isla de Francia,Noisy-le-Grand,GEO-01535
+DC-C-10052,DATACO,Consumer,LATAM,República Dominicana,Santo Domingo,Santo Domingo,GEO-07403
+DC-C-10053,DATACO,Consumer,Asia Pacific,India,Rajastán,Raipur,GEO-00807
+DC-C-10054,DATACO,Home Office,LATAM,Mexico,Distrito Federal,Mexico City,GEO-07258
+DC-C-10055,DATACO,Home Office,North America,USA,Pensilvania,Philadelphia,GEO-07945
+DC-C-10056,DATACO,Consumer,North America,USA,Nueva York,Utica,GEO-07887
+DC-C-10057,DATACO,Home Office,Europe,Irlanda,Dublín,Dublín,GEO-01879
+DC-C-10058,DATACO,Corporate,LATAM,Cuba,Ciego de Ávila,Ciego de Ávila,GEO-07170
+DC-C-10059,DATACO,Consumer,LATAM,Mexico,Distrito Federal,Coyoacán,GEO-07256
+DC-C-1006,DATACO,Home Office,Africa,SudAfrica,Cabo Occidental,Cape Town,GEO-00225
+DC-C-10061,DATACO,Corporate,LATAM,República Dominicana,La Romana,La Romana,GEO-07395
+DC-C-10062,DATACO,Consumer,LATAM,Cuba,Pinar del Río,Consolación del Sur,GEO-07184
+DC-C-10063,DATACO,Consumer,Asia Pacific,Australia,Queensland,Gold Coast,GEO-00365
+DC-C-10064,DATACO,Corporate,Europe,Spain,País Vasco,Bilbao,GEO-02269
+DC-C-10065,DATACO,Corporate,Europe,Germany,Hamburgo,Hamburgo,GEO-01771
+DC-C-10066,DATACO,Consumer,Africa,Nigeria,Lagos,Lagos,GEO-00176
+DC-C-10067,DATACO,Home Office,LATAM,Argentina,Santa Fe,Santa Fe,GEO-02538
+DC-C-10068,DATACO,Corporate,Asia Pacific,India,Uttar Pradesh,Lucknow,GEO-00837
+DC-C-10069,DATACO,Consumer,Europe,United Kingdom,Inglaterra,Reading,GEO-02464
+DC-C-1007,DATACO,Corporate,LATAM,Honduras,Francisco Morazán,Tegucigalpa,GEO-07228
+DC-C-10070,DATACO,Consumer,Europe,Germany,Hamburgo,Hamburgo,GEO-01771
+DC-C-10071,DATACO,Corporate,Asia Pacific,Australia,Queensland,Caloundra,GEO-00363
+DC-C-10072,DATACO,Home Office,Europe,Italy,Toscana,Lucca,GEO-01990
+DC-C-10073,DATACO,Consumer,Europe,United Kingdom,Inglaterra,Stoke-on-Trent,GEO-02484
+DC-C-10074,DATACO,Corporate,LATAM,Mexico,Sinaloa,Los Mochis,GEO-07327
+DC-C-10075,DATACO,Home Office,Europe,France,Isla de Francia,Saint-Michel-sur-Orge,GEO-01557
+DC-C-10076,DATACO,Consumer,LATAM,Argentina,Buenos Aires,Buenos Aires,GEO-02507
+DC-C-10077,DATACO,Corporate,Asia Pacific,Indonesia,Sumatra Septentrional,Medan,GEO-00887
+DC-C-10078,DATACO,Consumer,Europe,Países Bajos,Overijssel,Almelo,GEO-02068
+DC-C-10079,DATACO,Consumer,Europe,Noruega,Hedmark,Hamar,GEO-02020
+DC-C-1008,DATACO,Home Office,North America,USA,Carolina del Norte,Jacksonville,GEO-07610
+DC-C-10080,DATACO,Corporate,Asia Pacific,China,Yunnan,Kunming,GEO-00643
+DC-C-10081,DATACO,Corporate,Asia Pacific,Australia,Queensland,Gold Coast,GEO-00365
+DC-C-10082,DATACO,Corporate,Asia Pacific,India,Maharashtra,Mumbai,GEO-00779
+DC-C-10083,DATACO,Consumer,Asia Pacific,Vietnam,Ciudad Ho Chi Minh,Ho Chi Minh City,GEO-01227
+DC-C-10084,DATACO,Consumer,Europe,France,Provenza-Alpes-Costa Azul,Marseille,GEO-01701
+DC-C-10085,DATACO,Consumer,Europe,Germany,Sajonia,Dresden,GEO-01857
+DC-C-10086,DATACO,Home Office,Europe,Germany,Baden-Wurtemberg,Ludwigsburg,GEO-01726
+DC-C-10087,DATACO,Corporate,Asia Pacific,Filipinas,Capital Nacional,Manila,GEO-00682
+DC-C-10088,DATACO,Corporate,Europe,France,Provenza-Alpes-Costa Azul,Toulon,GEO-01713
+DC-C-10089,DATACO,Corporate,LATAM,Perú,Lima (ciudad),Lima,GEO-07383
+DC-C-1009,DATACO,Home Office,LATAM,Mexico,Distrito Federal,Mexico City,GEO-07258
+DC-C-10090,DATACO,Home Office,LATAM,República Dominicana,Santo Domingo,Santo Domingo,GEO-07403
+DC-C-10091,DATACO,Corporate,Europe,France,Alsacia-Champaña-Ardenas-Lorena,Strasbourg,GEO-01332
+DC-C-10092,DATACO,Consumer,Europe,Germany,Renania-Palatinado,Worms,GEO-01855
+DC-C-10093,DATACO,Consumer,LATAM,Brazil,São Paulo,Americana,GEO-06983
+DC-C-10094,DATACO,Consumer,Africa,Egipto,El Cairo,Cairo,GEO-00071
+DC-C-10095,DATACO,Corporate,LATAM,Colombia,Quindío,Armenia,GEO-07155
+DC-C-10096,DATACO,Corporate,Europe,Italy,Emilia-Romaña,Ferrara,GEO-01927
+DC-C-10097,DATACO,Corporate,North America,USA,Texas,Dallas,GEO-07981
+DC-C-10098,DATACO,Home Office,North America,USA,Nueva York,Jamestown,GEO-07876
+DC-C-10099,DATACO,Consumer,Europe,France,Isla de Francia,Rambouillet,GEO-01548
+DC-C-101,DATACO,Corporate,North America,USA,Carolina del Norte,Burlington,GEO-07600
+DC-C-1010,DATACO,Consumer,LATAM,Mexico,Baja California,Mexicali,GEO-07234
+DC-C-10100,DATACO,Corporate,LATAM,Nicaragua,Managua,Managua,GEO-07358
+DC-C-10101,DATACO,Consumer,LATAM,Colombia,Bogotá,Bogotá,GEO-07132
+DC-C-10102,DATACO,Consumer,Asia Pacific,India,Karnataka,Mangalore,GEO-00750
+DC-C-10103,DATACO,Corporate,LATAM,Guatemala,Guatemala,Mixco,GEO-07214
+DC-C-10104,DATACO,Corporate,Asia Pacific,China,Shandong,Qingdao,GEO-00605
+DC-C-10105,DATACO,Corporate,Europe,United Kingdom,Inglaterra,Huyton,GEO-02429
+DC-C-10106,DATACO,Consumer,Europe,France,Provenza-Alpes-Costa Azul,Saint-Laurent-du-Var,GEO-01708
+DC-C-10107,DATACO,Consumer,LATAM,Mexico,Guanajuato,Silao,GEO-07271
+DC-C-10108,DATACO,Home Office,North America,USA,Ohio,Columbus,GEO-07904
+DC-C-10109,DATACO,Consumer,Europe,Italy,Apulia,Foggia,GEO-01893
+DC-C-1011,DATACO,Corporate,LATAM,Perú,Arequipa,Arequipa,GEO-07374
+DC-C-10110,DATACO,Home Office,Europe,France,Languedoc-Rosellón-Mediodía-Pirineos,Muret,GEO-01602
+DC-C-10111,DATACO,Consumer,Asia Pacific,Pakistán,Punyab,Lahore,GEO-01099
+DC-C-10112,DATACO,Consumer,North America,USA,Florida,Fort Lauderdale,GEO-07660
+DC-C-10113,DATACO,Consumer,Europe,Germany,Sajonia,Zwickau,GEO-01859
+DC-C-10114,DATACO,Consumer,North America,USA,Idaho,Caldwell,GEO-07698
+DC-C-10115,DATACO,Corporate,Asia Pacific,Siria,Hims,Homs,GEO-01112
+DC-C-10116,DATACO,Consumer,Europe,United Kingdom,Inglaterra,London,GEO-02440
+DC-C-10117,DATACO,Corporate,Asia Pacific,Indonesia,Yakarta,Yakarta,GEO-00889
+DC-C-10118,DATACO,Consumer,Africa,SudAfrica,Gauteng,Pretoria,GEO-00239
+DC-C-10119,DATACO,Consumer,Asia Pacific,India,Rajastán,Ajmer,GEO-00798
+DC-C-1012,DATACO,Corporate,Asia Pacific,Australia,Victoria,Geelong,GEO-00384
+DC-C-10120,DATACO,Home Office,Asia Pacific,Israel,Jerusalén,Jerusalén,GEO-00961
+DC-C-10121,DATACO,Home Office,Europe,Spain,País Vasco,Bilbao,GEO-02269
+DC-C-10122,DATACO,Consumer,LATAM,Mexico,Distrito Federal,Mexico City,GEO-07258
+DC-C-10123,DATACO,Home Office,Asia Pacific,India,Madhya Pradesh,Indore,GEO-00761
+DC-C-10124,DATACO,Home Office,Europe,Austria,Viena,Viena,GEO-01249
+DC-C-10125,DATACO,Consumer,Asia Pacific,Australia,Queensland,Brisbane,GEO-00360
+DC-C-10126,DATACO,Corporate,Asia Pacific,Irán,Juzestán,Ahvaz,GEO-00926
+DC-C-10127,DATACO,Consumer,LATAM,Panamá,Chiriquí,David,GEO-07362
+DC-C-10128,DATACO,Consumer,Europe,Noruega,Oslo,Oslo,GEO-02022
+DC-C-10129,DATACO,Consumer,Europe,France,Isla de Francia,Drancy,GEO-01477
+DC-C-1013,DATACO,Consumer,Europe,Germany,Bavaria,Augsburg,GEO-01751
+DC-C-10130,DATACO,Corporate,North America,USA,Nueva York,New York City,GEO-07881
+DC-C-10131,DATACO,Consumer,Africa,Gabón,Estuaire,Libreville,GEO-00087
+DC-C-10132,DATACO,Consumer,Europe,France,Languedoc-Rosellón-Mediodía-Pirineos,Toulouse,GEO-01609
+DC-C-10133,DATACO,Home Office,North America,USA,Washington,Seattle,GEO-08057
+DC-C-10134,DATACO,Corporate,Asia Pacific,Qatar,Doha,Doha,GEO-01108
+DC-C-10135,DATACO,Consumer,Asia Pacific,China,Shandong,Weihai,GEO-00610
+DC-C-10136,DATACO,Consumer,Europe,Ucrania,Poltava,Kremenchuk,GEO-02330
+DC-C-10137,DATACO,Corporate,Europe,United Kingdom,Inglaterra,Poole,GEO-02461
+DC-C-10138,DATACO,Corporate,North America,USA,Nueva Jersey,Paterson,GEO-07867
+DC-C-10139,DATACO,Consumer,Europe,France,Isla de Francia,Montereau-Fault-Yonne,GEO-01523
+DC-C-1014,DATACO,Consumer,LATAM,Brazil,Paraíba,Bayeux,GEO-05340
+DC-C-10140,DATACO,Home Office,Europe,Hungría,Budapest,Budapest,GEO-01874
+DC-C-10141,DATACO,Home Office,Europe,Italy,Piamonte,Turin,GEO-01973
+DC-C-10142,DATACO,Consumer,Asia Pacific,India,Delhi,Delhi,GEO-00724
+DC-C-10143,DATACO,Home Office,LATAM,Honduras,Choluteca,Choluteca,GEO-07225
+DC-C-10144,DATACO,Corporate,Africa,Nigeria,Edo,Benin City,GEO-00166
+DC-C-10145,DATACO,Consumer,Europe,Germany,Hesse,Langen,GEO-01777
+DC-C-10146,DATACO,Consumer,Asia Pacific,Indonesia,Java Oriental,Surabaya,GEO-00875
+DC-C-10147,DATACO,Home Office,North America,USA,Ohio,Akron,GEO-07900
+DC-C-10148,DATACO,Corporate,Asia Pacific,Bangladés,Chittagong,Chittagong,GEO-00393
+DC-C-10149,DATACO,Consumer,LATAM,Mexico,México,Nicolás Romero,GEO-07298
+DC-C-1015,DATACO,Consumer,Europe,France,Isla de Francia,Rambouillet,GEO-01548
+DC-C-10150,DATACO,Consumer,North America,USA,Nueva York,New York City,GEO-07881
+DC-C-10151,DATACO,Corporate,North America,USA,Kansas,Garden City,GEO-07755
+DC-C-10152,DATACO,Corporate,North America,USA,California,Los Angeles,GEO-07552
+DC-C-10153,DATACO,Corporate,LATAM,Colombia,Bogotá,Bogotá,GEO-07132
+DC-C-10154,DATACO,Home Office,Asia Pacific,Tailandia,Bangkok,Bangkok,GEO-01114
+DC-C-10155,DATACO,Corporate,Asia Pacific,Indonesia,Yakarta,Yakarta,GEO-00889
+DC-C-10156,DATACO,Corporate,Europe,France,Provenza-Alpes-Costa Azul,Menton,GEO-01703
+DC-C-10157,DATACO,Consumer,LATAM,Guatemala,Guatemala,Chinautla,GEO-07212
+DC-C-10158,DATACO,Consumer,LATAM,Mexico,Jalisco,Guadalajara,GEO-07276
+DC-C-10159,DATACO,Consumer,Europe,Germany,Hamburgo,Hamburgo,GEO-01771
+DC-C-1016,DATACO,Corporate,North America,USA,California,Los Angeles,GEO-07552
+DC-C-10160,DATACO,Consumer,North America,USA,Washington,Edmonds,GEO-08048
+DC-C-10161,DATACO,Corporate,Europe,Spain,Madrid,Madrid,GEO-02258
+DC-C-10162,DATACO,Consumer,LATAM,Mexico,Distrito Federal,Coyoacán,GEO-07256
+DC-C-10163,DATACO,Corporate,Europe,United Kingdom,Inglaterra,Birmingham,GEO-02368
+DC-C-10164,DATACO,Corporate,Asia Pacific,China,Henan,Jiaozuo,GEO-00487
+DC-C-10165,DATACO,Consumer,Europe,Germany,Renania del Norte-Westfalia,Essen,GEO-01805
+DC-C-10166,DATACO,Home Office,LATAM,República Dominicana,Santo Domingo,Santo Domingo,GEO-07403
+DC-C-10167,DATACO,Consumer,LATAM,Nicaragua,Chinandega,Chinandega,GEO-07354
+DC-C-10168,DATACO,Home Office,Asia Pacific,Australia,Australia del Sur,Adelaide,GEO-00335
+DC-C-10169,DATACO,Home Office,Africa,Kenia,Nairobi,Nairobi,GEO-00100
+DC-C-1017,DATACO,Corporate,LATAM,Brazil,Amazonas,Manaus,GEO-02648
+DC-C-10170,DATACO,Corporate,Europe,France,Languedoc-Rosellón-Mediodía-Pirineos,Albi,GEO-01589
+DC-C-10171,DATACO,Consumer,LATAM,Panamá,Panamá,Arraiján,GEO-07364
+DC-C-10172,DATACO,Corporate,Asia Pacific,China,Sichuan,Mianyang,GEO-00628
+DC-C-10173,DATACO,Consumer,Africa,Uganda,Kampala,Kampala,GEO-00294
+DC-C-10174,DATACO,Corporate,Europe,Germany,Baden-Wurtemberg,Ulm,GEO-01733
+DC-C-10175,DATACO,Home Office,Africa,Nigeria,Lagos,Lagos,GEO-00176
+DC-C-10176,DATACO,Consumer,Asia Pacific,Israel,Tel Aviv,Tel Aviv,GEO-00969
+DC-C-10177,DATACO,Consumer,LATAM,Honduras,Francisco Morazán,Tegucigalpa,GEO-07228
+DC-C-10178,DATACO,Consumer,Asia Pacific,China,Shandong,Weifang,GEO-00609
+DC-C-10179,DATACO,Consumer,North America,USA,Nueva York,New York City,GEO-07881
+DC-C-1018,DATACO,Consumer,North America,USA,Texas,Houston,GEO-07992
+DC-C-10180,DATACO,Home Office,Europe,Germany,Turingia,Jena,GEO-01870
+DC-C-10181,DATACO,Consumer,Asia Pacific,Turquía,Bursa,Bursa,GEO-01146
+DC-C-10182,DATACO,Consumer,Europe,Italy,Campania,Naples,GEO-01916
+DC-C-10183,DATACO,Corporate,Europe,Germany,Mecklemburgo-Pomerania Occidental,Rostock,GEO-01783
+DC-C-10184,DATACO,Corporate,Europe,France,Isla de Francia,Paris,GEO-01541
+DC-C-10185,DATACO,Home Office,LATAM,Guatemala,Guatemala,Mixco,GEO-07214
+DC-C-10186,DATACO,Home Office,Europe,Germany,Berlín,Berlín,GEO-01763
+DC-C-10187,DATACO,Corporate,Europe,United Kingdom,Inglaterra,Maidenhead,GEO-02444
+DC-C-10188,DATACO,Consumer,North America,USA,California,Los Angeles,GEO-07552
+DC-C-10189,DATACO,Corporate,Europe,Germany,Renania del Norte-Westfalia,Hagen,GEO-01812
+DC-C-1019,DATACO,Consumer,Europe,Italy,Campania,Ercolano,GEO-01914
+DC-C-10190,DATACO,Home Office,North America,USA,California,San Diego,GEO-07578
+DC-C-10191,DATACO,Consumer,North America,USA,Washington,Seattle,GEO-08057
+DC-C-10192,DATACO,Home Office,Asia Pacific,China,Jilin,Chaoyang,GEO-00557
+DC-C-10193,DATACO,Home Office,Europe,Germany,Sajonia,Zwickau,GEO-01859
+DC-C-10194,DATACO,Consumer,LATAM,Brazil,Rio Grande do Sul,Uruguaiana,GEO-06036
+DC-C-10195,DATACO,Consumer,North America,USA,California,San Gabriel,GEO-07580
+DC-C-10196,DATACO,Home Office,Europe,Germany,Bavaria,Regensburg,GEO-01761
+DC-C-10197,DATACO,Home Office,LATAM,Mexico,Coahuila,Torreón,GEO-07250
+DC-C-10198,DATACO,Consumer,North America,USA,Kentucky,Owensboro,GEO-07765
+DC-C-10199,DATACO,Corporate,LATAM,Cuba,Pinar del Río,Consolación del Sur,GEO-07184
+DC-C-102,DATACO,Corporate,Europe,Germany,Baden-Wurtemberg,Stuttgart,GEO-01732
+DC-C-1020,DATACO,Consumer,LATAM,Colombia,Atlántico,Barranquilla,GEO-07128
+DC-C-10200,DATACO,Consumer,LATAM,Mexico,Distrito Federal,Tlalpan,GEO-07261
+DC-C-10201,DATACO,Corporate,Asia Pacific,Australia,Nueva Gales del Sur,Armidale,GEO-00341
+DC-C-10202,DATACO,Home Office,North America,USA,Indiana,Columbus,GEO-07734
+DC-C-10203,DATACO,Consumer,LATAM,Venezuela,Zulia,Maracaibo,GEO-07446
+DC-C-10204,DATACO,Corporate,Asia Pacific,Nueva Zelanda,Auckland,Waitakere,GEO-01066
+DC-C-10205,DATACO,Corporate,LATAM,El Salvador,San Salvador,Soyapango,GEO-07205
+DC-C-10206,DATACO,Consumer,LATAM,Cuba,Holguín,Holguín,GEO-07176
+DC-C-10207,DATACO,Corporate,LATAM,Nicaragua,Managua,Managua,GEO-07358
+DC-C-10208,DATACO,Home Office,Europe,Germany,Baden-Wurtemberg,Reutlingen,GEO-01730
+DC-C-10209,DATACO,Home Office,North America,USA,California,Los Angeles,GEO-07552
+DC-C-1021,DATACO,Consumer,LATAM,Mexico,Sonora,Hermosillo,GEO-07329
+DC-C-10210,DATACO,Home Office,LATAM,Argentina,Buenos Aires,Buenos Aires,GEO-02507
+DC-C-10211,DATACO,Corporate,North America,USA,Nueva Jersey,Hackensack,GEO-07860
+DC-C-10212,DATACO,Consumer,Africa,Egipto,El Cairo,Cairo,GEO-00071
+DC-C-10213,DATACO,Consumer,Asia Pacific,India,Bengala Occidental,Bhatpara,GEO-00706
+DC-C-10214,DATACO,Consumer,North America,USA,Nueva York,New York City,GEO-07881
+DC-C-10215,DATACO,Consumer,LATAM,Cuba,Santiago de Cuba,Santiago de Cuba,GEO-07189
+DC-C-10216,DATACO,Corporate,Europe,Germany,Mecklemburgo-Pomerania Occidental,Neubrandenburg,GEO-01782
+DC-C-10217,DATACO,Home Office,Europe,Austria,Viena,Viena,GEO-01249
+DC-C-10218,DATACO,Corporate,Europe,Polonia,Pomerania,Gdansk,GEO-02096
+DC-C-10219,DATACO,Corporate,Asia Pacific,Mongolia,Ulán Bator,Ulan Bator,GEO-01060
+DC-C-1022,DATACO,Consumer,LATAM,Brazil,Distrito Federal,Brasília,GEO-03196
+DC-C-10220,DATACO,Consumer,LATAM,Mexico,Coahuila,Saltillo,GEO-07249
+DC-C-10221,DATACO,Home Office,North America,USA,Wisconsin,Milwaukee,GEO-08067
+DC-C-10222,DATACO,Consumer,LATAM,Brazil,Bahía,Jacobina,GEO-03012
+DC-C-10223,DATACO,Consumer,LATAM,República Dominicana,Santo Domingo,Santo Domingo,GEO-07403
+DC-C-10224,DATACO,Consumer,Europe,Germany,Renania del Norte-Westfalia,Dortmund,GEO-01801
+DC-C-10225,DATACO,Consumer,North America,Canada,Quebec,Montréal,GEO-07485
+DC-C-10226,DATACO,Corporate,North America,USA,California,Los Angeles,GEO-07552
+DC-C-10227,DATACO,Corporate,Europe,France,Languedoc-Rosellón-Mediodía-Pirineos,Frontignan,GEO-01595
+DC-C-10228,DATACO,Consumer,North America,USA,California,Los Angeles,GEO-07552
+DC-C-10229,DATACO,Consumer,LATAM,Chile,Bío-Bío,Los Ángeles,GEO-07108
+DC-C-1023,DATACO,Corporate,LATAM,Nicaragua,Matagalpa,Matagalpa,GEO-07361
+DC-C-10230,DATACO,Home Office,Asia Pacific,China,Sichuan,Xichang,GEO-00633
+DC-C-10231,DATACO,Consumer,Asia Pacific,Australia,Queensland,Brisbane,GEO-00360
+DC-C-10232,DATACO,Corporate,Europe,Rusia,Bélgorod,Gubkin,GEO-02173
+DC-C-10233,DATACO,Corporate,LATAM,Mexico,Tamaulipas,Nuevo Laredo,GEO-07336
+DC-C-10234,DATACO,Consumer,LATAM,Brazil,Distrito Federal,Brasília,GEO-03196
+DC-C-10235,DATACO,Corporate,Asia Pacific,Indonesia,Sumatra Septentrional,Medan,GEO-00887
+DC-C-10236,DATACO,Corporate,Asia Pacific,Irán,Guilán,Rasht,GEO-00910
+DC-C-10237,DATACO,Consumer,Europe,France,Borgoña-Franco Condado,Dijon,GEO-01407
+DC-C-10239,DATACO,Consumer,LATAM,Colombia,Bogotá,Bogotá,GEO-07132
+DC-C-1024,DATACO,Consumer,North America,USA,Kentucky,Henderson,GEO-07762
+DC-C-10240,DATACO,Consumer,Asia Pacific,Laos,Prefectura de Vientián,Vientiane,GEO-01046
+DC-C-10241,DATACO,Consumer,LATAM,Perú,Lima (ciudad),Lima,GEO-07383
+DC-C-10242,DATACO,Corporate,LATAM,El Salvador,San Salvador,San Salvador,GEO-07204
+DC-C-10243,DATACO,Consumer,Europe,United Kingdom,Inglaterra,Brighton,GEO-02376
+DC-C-10244,DATACO,Consumer,Asia Pacific,Australia,Nueva Gales del Sur,Sydney,GEO-00356
+DC-C-10245,DATACO,Corporate,North America,USA,Arkansas,Little Rock,GEO-07516
+DC-C-10246,DATACO,Corporate,LATAM,Guatemala,Huehuetenango,Huehuetenango,GEO-07218
+DC-C-10247,DATACO,Consumer,LATAM,Haití,Ouest,Carrefour,GEO-07223
+DC-C-10248,DATACO,Consumer,LATAM,República Dominicana,Santo Domingo,Santo Domingo,GEO-07403
+DC-C-10249,DATACO,Corporate,Asia Pacific,Tailandia,Bangkok,Bangkok,GEO-01114
+DC-C-1025,DATACO,Home Office,LATAM,El Salvador,San Salvador,Mejicanos,GEO-07203
+DC-C-10250,DATACO,Consumer,Asia Pacific,India,Haryana,Faridabad,GEO-00732
+DC-C-10251,DATACO,Consumer,LATAM,Mexico,Jalisco,Guadalajara,GEO-07276
+DC-C-10252,DATACO,Corporate,Europe,Spain,Andalucía,Huelva,GEO-02209
+DC-C-10253,DATACO,Consumer,Africa,Mozambique,Zambezia,Quelimane,GEO-00152
+DC-C-10254,DATACO,Corporate,Europe,Germany,Renania del Norte-Westfalia,Bergisch Gladbach,GEO-01789
+DC-C-10255,DATACO,Corporate,LATAM,Cuba,Santiago de Cuba,Santiago de Cuba,GEO-07189
+DC-C-10256,DATACO,Home Office,Asia Pacific,Indonesia,Célebes Septentrional,Manado,GEO-00855
+DC-C-10257,DATACO,Consumer,North America,USA,Indiana,Lawrence,GEO-07740
+DC-C-10258,DATACO,Corporate,North America,USA,Texas,Houston,GEO-07992
+DC-C-10259,DATACO,Home Office,LATAM,Mexico,Distrito Federal,Mexico City,GEO-07258
+DC-C-1026,DATACO,Home Office,Asia Pacific,Turquía,Izmir,Izmir,GEO-01173
+DC-C-10260,DATACO,Corporate,Europe,France,Isla de Francia,Montereau-Fault-Yonne,GEO-01523
+DC-C-10261,DATACO,Consumer,LATAM,El Salvador,San Salvador,Ilopango,GEO-07202
+DC-C-10262,DATACO,Home Office,Asia Pacific,Australia,Victoria,Bendigo,GEO-00382
+DC-C-10263,DATACO,Consumer,Asia Pacific,Arabia Saudí,Medina,Medina,GEO-00324
+DC-C-10264,DATACO,Consumer,Asia Pacific,Australia,Australia Occidental,Perth,GEO-00334
+DC-C-10265,DATACO,Corporate,North America,USA,Michigan,Detroit,GEO-07798
+DC-C-10266,DATACO,Corporate,Europe,France,Países del Loira,La Baule-Escoublac,GEO-01669
+DC-C-10267,DATACO,Corporate,North America,USA,Texas,Houston,GEO-07992
+DC-C-10268,DATACO,Consumer,LATAM,Guatemala,Guatemala,Chinautla,GEO-07212
+DC-C-10269,DATACO,Consumer,Asia Pacific,India,Maharashtra,Pune,GEO-00784
+DC-C-1027,DATACO,Home Office,Asia Pacific,Australia,Nueva Gales del Sur,Sydney,GEO-00356
+DC-C-10270,DATACO,Corporate,LATAM,Nicaragua,Managua,Managua,GEO-07358
+DC-C-10271,DATACO,Corporate,North America,USA,California,Los Angeles,GEO-07552
+DC-C-10272,DATACO,Consumer,Asia Pacific,Turquía,Antalya,Alanya,GEO-01135
+DC-C-10273,DATACO,Consumer,Europe,United Kingdom,Inglaterra,Gateshead,GEO-02409
+DC-C-10274,DATACO,Corporate,Europe,Polonia,Gran Polonia,Poznan,GEO-02082
+DC-C-10275,DATACO,Corporate,Asia Pacific,Arabia Saudí,Asir,Abha,GEO-00320
+DC-C-10276,DATACO,Home Office,LATAM,Brazil,Mato Grosso del Sur,Campo Grande,GEO-04529
+DC-C-10277,DATACO,Consumer,Europe,France,Isla de Francia,Grigny,GEO-01491
+DC-C-10278,DATACO,Consumer,Europe,Germany,Renania del Norte-Westfalia,Herne,GEO-01817
+DC-C-10279,DATACO,Consumer,LATAM,Brazil,Marañón,Itapecuru Mirim,GEO-04517
+DC-C-1028,DATACO,Corporate,Europe,United Kingdom,Inglaterra,Leeds,GEO-02434
+DC-C-10280,DATACO,Corporate,Asia Pacific,Corea del Sur,Seúl,Seúl,GEO-00669
+DC-C-10281,DATACO,Consumer,LATAM,República Dominicana,Santo Domingo,Santo Domingo,GEO-07403
+DC-C-10282,DATACO,Consumer,Europe,France,Languedoc-Rosellón-Mediodía-Pirineos,Toulouse,GEO-01609
+DC-C-10283,DATACO,Corporate,Africa,Nigeria,Lagos,Lagos,GEO-00176
+DC-C-10284,DATACO,Consumer,LATAM,República Dominicana,Duarte,San Francisco de Macorís,GEO-07393
+DC-C-10285,DATACO,Corporate,Europe,France,Aquitania-Lemosín-Poitou-Charentes,Mont-de-Marsan,GEO-01355
+DC-C-10286,DATACO,Home Office,Europe,Suiza,Zúrich,Zurich,GEO-02304
+DC-C-10287,DATACO,Corporate,Asia Pacific,Kazajistán,Akmola,Kokshetau,GEO-01031
+DC-C-10288,DATACO,Consumer,Africa,Marruecos,Fez-Bulmán,Fes,GEO-00124
+DC-C-10289,DATACO,Home Office,LATAM,Brazil,Santa Catarina,Indaial,GEO-06977
+DC-C-10290,DATACO,Corporate,North America,USA,Wisconsin,Green Bay,GEO-08063
+DC-C-10291,DATACO,Corporate,Asia Pacific,Australia,Australia del Sur,Murray Bridge,GEO-00338
+DC-C-10292,DATACO,Corporate,LATAM,Brazil,Ceará,Fortaleza,GEO-03184
+DC-C-10293,DATACO,Consumer,North America,USA,Texas,Mcallen,GEO-08000
+DC-C-10294,DATACO,Consumer,North America,USA,Illinois,Chicago,GEO-07709
+DC-C-10295,DATACO,Home Office,LATAM,Guayana Francesa,Französisch-Guayana,Cayenne,GEO-07220
+DC-C-10296,DATACO,Corporate,LATAM,Brazil,Marañón,São Luís,GEO-04522
+DC-C-10297,DATACO,Consumer,Europe,Germany,Renania del Norte-Westfalia,Siegen,GEO-01837
+DC-C-10298,DATACO,Home Office,Europe,Germany,Berlín,Berlín,GEO-01763
+DC-C-10299,DATACO,Consumer,Europe,Spain,Madrid,Alcobendas,GEO-02252
+DC-C-103,DATACO,Corporate,Asia Pacific,India,Maharashtra,Nasik,GEO-00781
+DC-C-1030,DATACO,Corporate,LATAM,Chile,Santiago de Chile,Santiago de Chile,GEO-07117
+DC-C-10300,DATACO,Home Office,Africa,Nigeria,Lagos,Lagos,GEO-00176
+DC-C-10301,DATACO,Consumer,Europe,France,Auvernia-Ródano-Alpes,Villeurbanne,GEO-01402
+DC-C-10302,DATACO,Home Office,North America,USA,Carolina del Norte,Jacksonville,GEO-07610
+DC-C-10303,DATACO,Corporate,LATAM,Brazil,São Paulo,Franca,GEO-06999
+DC-C-10304,DATACO,Corporate,Europe,United Kingdom,Inglaterra,Stoke-on-Trent,GEO-02484
+DC-C-10305,DATACO,Home Office,Europe,Italy,Véneto,Rovigo,GEO-02003
+DC-C-10306,DATACO,Consumer,Europe,France,Alsacia-Champaña-Ardenas-Lorena,Strasbourg,GEO-01332
+DC-C-10307,DATACO,Consumer,Europe,United Kingdom,Inglaterra,Lowestoft,GEO-02442
+DC-C-10308,DATACO,Consumer,Europe,France,Provenza-Alpes-Costa Azul,Six-Fours-les-Plages,GEO-01711
+DC-C-10309,DATACO,Home Office,Europe,Italy,Lombardía,Brescia,GEO-01951
+DC-C-1031,DATACO,Corporate,Asia Pacific,Pakistán,Punyab,Lahore,GEO-01099
+DC-C-10310,DATACO,Consumer,LATAM,República Dominicana,Santo Domingo,Santo Domingo,GEO-07403
+DC-C-10311,DATACO,Consumer,Asia Pacific,Turquía,Corum,Corum,GEO-01148
+DC-C-10312,DATACO,Consumer,LATAM,Mexico,Baja California,Tijuana,GEO-07236
+DC-C-10313,DATACO,Corporate,Asia Pacific,Nepal,Central,Kathmandu,GEO-01062
+DC-C-10314,DATACO,Consumer,LATAM,Mexico,Colima,Colima,GEO-07252
+DC-C-10315,DATACO,Consumer,North America,USA,Texas,Fort Worth,GEO-07985
+DC-C-10316,DATACO,Consumer,Europe,France,Borgoña-Franco Condado,Dijon,GEO-01407
+DC-C-10317,DATACO,Consumer,Asia Pacific,Turquía,Estambul,Bagcilar,GEO-01155
+DC-C-10318,DATACO,Corporate,North America,USA,Illinois,Quincy,GEO-07725
+DC-C-10319,DATACO,Corporate,Europe,France,Isla de Francia,Grigny,GEO-01491
+DC-C-1032,DATACO,Corporate,LATAM,Cuba,Mayabeque,San José de las Lajas,GEO-07183
+DC-C-10320,DATACO,Consumer,LATAM,Panamá,Panamá,Arraiján,GEO-07364
+DC-C-10321,DATACO,Consumer,Europe,France,Isla de Francia,Villejuif,GEO-01576
+DC-C-10322,DATACO,Consumer,LATAM,Argentina,Mendoza,Mendoza,GEO-02526
+DC-C-10323,DATACO,Consumer,Europe,United Kingdom,Inglaterra,Rugby,GEO-02469
+DC-C-10324,DATACO,Corporate,Africa,Nigeria,Kwara,Ilorin,GEO-00175
+DC-C-10325,DATACO,Home Office,Asia Pacific,Singapur,Singapur,Singapur,GEO-01109
+DC-C-10326,DATACO,Consumer,Asia Pacific,Indonesia,Yakarta,Yakarta,GEO-00889
+DC-C-10327,DATACO,Consumer,Europe,France,Alsacia-Champaña-Ardenas-Lorena,Chaumont,GEO-01316
+DC-C-10328,DATACO,Consumer,Asia Pacific,Australia,Victoria,Melbourne,GEO-00385
+DC-C-10329,DATACO,Consumer,Europe,Germany,Renania-Palatinado,Ludwigshafen am Rhein,GEO-01851
+DC-C-1033,DATACO,Corporate,Europe,Ucrania,Járkov,Járkov,GEO-02319
+DC-C-10331,DATACO,Corporate,Europe,Germany,Sajonia,Dresden,GEO-01857
+DC-C-10332,DATACO,Consumer,Asia Pacific,Irán,Jorasán Razaví,Mashhad,GEO-00919
+DC-C-10333,DATACO,Consumer,LATAM,Cuba,Santiago de Cuba,Santiago de Cuba,GEO-07189
+DC-C-10334,DATACO,Consumer,Europe,United Kingdom,Inglaterra,Birmingham,GEO-02368
+DC-C-10335,DATACO,Consumer,LATAM,Mexico,México,Ixtapaluca,GEO-07295
+DC-C-10336,DATACO,Home Office,LATAM,Venezuela,Carabobo,Valencia,GEO-07423
+DC-C-10337,DATACO,Corporate,Asia Pacific,China,Shanghái,Shanghái,GEO-00615
+DC-C-10338,DATACO,Consumer,Asia Pacific,Turquía,Gaziantep,Gaziantep,GEO-01165
+DC-C-10339,DATACO,Corporate,LATAM,Brazil,Goiás,Goiânia,GEO-03476
+DC-C-1034,DATACO,Consumer,Europe,Países Bajos,Overijssel,Zwolle,GEO-02073
+DC-C-10340,DATACO,Consumer,LATAM,Mexico,Sinaloa,Culiacán,GEO-07324
+DC-C-10341,DATACO,Home Office,North America,USA,Minnesota,Minneapolis,GEO-07821
+DC-C-10342,DATACO,Home Office,LATAM,El Salvador,Santa Ana,Santa Ana,GEO-07206
+DC-C-10343,DATACO,Consumer,North America,USA,California,San Jose,GEO-07581
+DC-C-10344,DATACO,Consumer,LATAM,Mexico,Tabasco,Villahermosa,GEO-07333
+DC-C-10345,DATACO,Corporate,Asia Pacific,Filipinas,Mindanao Septentrional,Valencia,GEO-00689
+DC-C-10346,DATACO,Home Office,LATAM,El Salvador,San Salvador,San Salvador,GEO-07204
+DC-C-10347,DATACO,Home Office,Europe,United Kingdom,Inglaterra,Runcorn,GEO-02470
+DC-C-10348,DATACO,Home Office,Europe,France,Isla de Francia,Les Pavillons-sous-Bois,GEO-01505
+DC-C-10349,DATACO,Consumer,Asia Pacific,Arabia Saudí,Riad,Riyadh,GEO-00326
+DC-C-1035,DATACO,Consumer,Asia Pacific,Australia,Nueva Gales del Sur,Tamworth,GEO-00357
+DC-C-10350,DATACO,Consumer,LATAM,Chile,Santiago de Chile,Santiago de Chile,GEO-07117
+DC-C-10351,DATACO,Home Office,Europe,France,Provenza-Alpes-Costa Azul,Mougins,GEO-01705
+DC-C-10352,DATACO,Consumer,Europe,France,Isla de Francia,Paris,GEO-01541
+DC-C-10353,DATACO,Consumer,Africa,Marruecos,Rabat-Salé-Zemur-Zaer,Sale,GEO-00135
+DC-C-10354,DATACO,Corporate,LATAM,Mexico,Yucatán,Mérida,GEO-07350
+DC-C-10355,DATACO,Consumer,Asia Pacific,Irak,Babilonia,Al Hillah,GEO-00893
+DC-C-10356,DATACO,Corporate,LATAM,Cuba,Holguín,Holguín,GEO-07176
+DC-C-10357,DATACO,Consumer,LATAM,El Salvador,Santa Ana,Santa Ana,GEO-07206
+DC-C-10358,DATACO,Home Office,Europe,France,Norte-Paso de Calais-Picardía,Boulogne-sur-Mer,GEO-01632
+DC-C-10359,DATACO,Consumer,North America,USA,Illinois,Orland Park,GEO-07721
+DC-C-1036,DATACO,Consumer,North America,USA,Nueva York,New York City,GEO-07881
+DC-C-10360,DATACO,Corporate,LATAM,Mexico,Morelos,Cuernavaca,GEO-07289
+DC-C-10361,DATACO,Corporate,Europe,Italy,Emilia-Romaña,Ferrara,GEO-01927
+DC-C-10362,DATACO,Corporate,Europe,Rusia,Briansk,Briansk,GEO-02171
+DC-C-10363,DATACO,Corporate,LATAM,Brazil,Ceará,Limoeiro do Norte,GEO-03185
+DC-C-10364,DATACO,Consumer,LATAM,República Dominicana,Santo Domingo,Santo Domingo,GEO-07403
+DC-C-10365,DATACO,Corporate,North America,USA,Arkansas,Fayetteville,GEO-07513
+DC-C-10366,DATACO,Home Office,Europe,Spain,Cataluña,Badalona,GEO-02232
+DC-C-10367,DATACO,Consumer,North America,USA,Nueva York,New York City,GEO-07881
+DC-C-10368,DATACO,Home Office,Asia Pacific,Australia,Nueva Gales del Sur,Sydney,GEO-00356
+DC-C-10369,DATACO,Home Office,North America,USA,Ohio,Bowling Green,GEO-07901
+DC-C-1037,DATACO,Consumer,Europe,Albania,Korçë,Korce,GEO-01238
+DC-C-10370,DATACO,Home Office,North America,USA,California,Los Angeles,GEO-07552
+DC-C-10371,DATACO,Consumer,LATAM,República Dominicana,San Juan,San Juan de la Maguana,GEO-07400
+DC-C-10372,DATACO,Home Office,Asia Pacific,Irán,Hamadán,Malayer,GEO-00912
+DC-C-10373,DATACO,Home Office,Europe,Austria,Viena,Viena,GEO-01249
+DC-C-10374,DATACO,Corporate,Europe,Germany,Renania del Norte-Westfalia,Viersen,GEO-01844
+DC-C-10375,DATACO,Consumer,Asia Pacific,China,Henan,Luoyang,GEO-00490
+DC-C-10376,DATACO,Consumer,Europe,Italy,Lacio,Rome,GEO-01943
+DC-C-10377,DATACO,Corporate,LATAM,Venezuela,Aragua,Maracay,GEO-07417
+DC-C-10378,DATACO,Consumer,Africa,Zambia,Lusaka,Lusaka,GEO-00303
+DC-C-10379,DATACO,Consumer,Asia Pacific,Australia,Australia Occidental,Albany,GEO-00329
+DC-C-1038,DATACO,Corporate,LATAM,Brazil,Roraima,Boa Vista,GEO-06041
+DC-C-10380,DATACO,Consumer,LATAM,República Dominicana,Santo Domingo,Santo Domingo,GEO-07403
+DC-C-10381,DATACO,Consumer,LATAM,Argentina,San Juan,San Juan,GEO-02533
+DC-C-10382,DATACO,Consumer,North America,USA,Nueva York,New York City,GEO-07881
+DC-C-10383,DATACO,Consumer,Europe,Suecia,Västra Götaland,Gothenburg,GEO-02296
+DC-C-10384,DATACO,Home Office,Europe,Italy,Apulia,Bari,GEO-01887
+DC-C-10385,DATACO,Consumer,Europe,Germany,Renania-Palatinado,Trier,GEO-01854
+DC-C-10386,DATACO,Consumer,Asia Pacific,China,Guangdong,Zhaoqing,GEO-00445
+DC-C-10387,DATACO,Corporate,LATAM,Brazil,Piauí,Teresina,GEO-05366
+DC-C-10388,DATACO,Consumer,LATAM,Guatemala,Guatemala,Villa Nueva,GEO-07217
+DC-C-10389,DATACO,Home Office,LATAM,Mexico,Baja California,Tijuana,GEO-07236
+DC-C-1039,DATACO,Corporate,Europe,France,Auvernia-Ródano-Alpes,Roanne,GEO-01393
+DC-C-10390,DATACO,Consumer,Europe,Bielorrusia,Grodno,Grodno,GEO-01252
+DC-C-10391,DATACO,Consumer,LATAM,Brazil,Rio Grande do Sul,Sapucaia do Sul,GEO-06034
+DC-C-10392,DATACO,Corporate,North America,USA,Florida,Miami,GEO-07669
+DC-C-10393,DATACO,Consumer,Europe,Suecia,Upsala,Upsala,GEO-02294
+DC-C-10394,DATACO,Corporate,LATAM,Honduras,Francisco Morazán,Tegucigalpa,GEO-07228
+DC-C-10395,DATACO,Consumer,Europe,Polonia,Mazovia,Warsaw,GEO-02091
+DC-C-10396,DATACO,Consumer,LATAM,República Dominicana,Santo Domingo,Santo Domingo,GEO-07403
+DC-C-10397,DATACO,Consumer,LATAM,El Salvador,San Salvador,Soyapango,GEO-07205
+DC-C-10398,DATACO,Consumer,LATAM,El Salvador,San Salvador,Mejicanos,GEO-07203
+DC-C-10399,DATACO,Corporate,LATAM,Brazil,Río de Janeiro,Barra Mansa,GEO-06045
+DC-C-104,DATACO,Home Office,LATAM,Argentina,Chaco,Resistencia,GEO-02516
+DC-C-1040,DATACO,Corporate,LATAM,Honduras,Yoro,El Progreso,GEO-07229
+DC-C-10400,DATACO,Corporate,Europe,Spain,Madrid,Madrid,GEO-02258
+DC-C-10401,DATACO,Consumer,LATAM,Nicaragua,Managua,Managua,GEO-07358
+DC-C-10402,DATACO,Consumer,Europe,Italy,Campania,Torre del Greco,GEO-01919
+DC-C-10403,DATACO,Consumer,LATAM,Mexico,Coahuila,Villa Frontera,GEO-07251
+DC-C-10404,DATACO,Consumer,North America,USA,Virginia,Virginia Beach,GEO-08040
+DC-C-10405,DATACO,Consumer,North America,USA,Texas,Lubbock,GEO-07998
+DC-C-10406,DATACO,Home Office,North America,USA,California,Los Angeles,GEO-07552
+DC-C-10407,DATACO,Corporate,Europe,Italy,Piamonte,Turin,GEO-01973
+DC-C-10408,DATACO,Consumer,Europe,France,Provenza-Alpes-Costa Azul,Marseille,GEO-01701
+DC-C-10409,DATACO,Corporate,North America,USA,Kentucky,Florence,GEO-07760
+DC-C-1041,DATACO,Corporate,North America,USA,California,Lakewood,GEO-07548
+DC-C-10410,DATACO,Consumer,Europe,France,Isla de Francia,Livry-Gargan,GEO-01509
+DC-C-10411,DATACO,Corporate,LATAM,Nicaragua,Matagalpa,Matagalpa,GEO-07361
+DC-C-10412,DATACO,Consumer,Asia Pacific,Indonesia,Riau,Dumai,GEO-00882
+DC-C-10413,DATACO,Consumer,Asia Pacific,China,Hunan,Lianyuan,GEO-00524
+DC-C-10414,DATACO,Consumer,Europe,France,Borgoña-Franco Condado,Beaune,GEO-01405
+DC-C-10415,DATACO,Consumer,Asia Pacific,Irán,Fars,Shiraz,GEO-00907
+DC-C-10416,DATACO,Consumer,Africa,Sudán,Nilo Blanco,Ad Diwem,GEO-00265
+DC-C-10417,DATACO,Consumer,Asia Pacific,Siria,Hims,Homs,GEO-01112
+DC-C-10418,DATACO,Consumer,LATAM,Nicaragua,Managua,Managua,GEO-07358
+DC-C-10419,DATACO,Consumer,LATAM,Nicaragua,León,León,GEO-07357
+DC-C-1042,DATACO,Consumer,Europe,Italy,Toscana,Pisa,GEO-01994
+DC-C-10420,DATACO,Home Office,Asia Pacific,China,Henan,Zhengzhou,GEO-00497
+DC-C-10421,DATACO,Corporate,Europe,France,Provenza-Alpes-Costa Azul,Marseille,GEO-01701
+DC-C-10422,DATACO,Consumer,Africa,Madagascar,Atsinanana,Toamasina,GEO-00111
+DC-C-10423,DATACO,Consumer,Europe,Germany,Mecklemburgo-Pomerania Occidental,Rostock,GEO-01783
+DC-C-10424,DATACO,Consumer,LATAM,Guadalupe,Guadalupe,Les Abymes,GEO-07208
+DC-C-10425,DATACO,Consumer,Europe,France,Provenza-Alpes-Costa Azul,Marseille,GEO-01701
+DC-C-10426,DATACO,Consumer,Africa,Níger,Niamey,Niamey,GEO-00191
+DC-C-10427,DATACO,Corporate,Europe,Germany,Baja Sajonia,Celle,GEO-01736
+DC-C-10428,DATACO,Consumer,Africa,República Democrática del Congo,Kinshasa,Kinshasa,GEO-00204
+DC-C-10429,DATACO,Consumer,Asia Pacific,India,Maharashtra,Pune,GEO-00784
+DC-C-1043,DATACO,Consumer,Asia Pacific,Australia,Queensland,Brisbane,GEO-00360
+DC-C-10430,DATACO,Corporate,LATAM,Cuba,Ciego de Ávila,Ciego de Ávila,GEO-07170
+DC-C-10431,DATACO,Consumer,Europe,Austria,Stiria,Graz,GEO-01246
+DC-C-10432,DATACO,Consumer,LATAM,Mexico,Puebla,Puebla,GEO-07313
+DC-C-10433,DATACO,Consumer,Europe,Germany,Sajonia,Leipzig,GEO-01858
+DC-C-10434,DATACO,Consumer,LATAM,Argentina,Buenos Aires,Buenos Aires,GEO-02507
+DC-C-10435,DATACO,Home Office,North America,USA,California,San Francisco,GEO-07579
+DC-C-10436,DATACO,Consumer,Asia Pacific,India,Maharashtra,Ulhasnagar,GEO-00788
+DC-C-10437,DATACO,Corporate,LATAM,Brazil,São Paulo,São Paulo,GEO-07037
+DC-C-10438,DATACO,Corporate,Asia Pacific,Australia,Nueva Gales del Sur,Newcastle,GEO-00351
+DC-C-1044,DATACO,Consumer,LATAM,Nicaragua,Managua,Managua,GEO-07358
+DC-C-10440,DATACO,Corporate,Asia Pacific,Filipinas,Visayas Occidental,Bacolod City,GEO-00690
+DC-C-10441,DATACO,Consumer,North America,USA,Washington,Seattle,GEO-08057
+DC-C-10442,DATACO,Consumer,LATAM,Mexico,Guanajuato,León,GEO-07268
+DC-C-10443,DATACO,Consumer,Europe,France,Bretaña,Landerneau,GEO-01417
+DC-C-10444,DATACO,Home Office,North America,USA,Misuri,Springfield,GEO-07839
+DC-C-10445,DATACO,Consumer,North America,USA,Washington,Seattle,GEO-08057
+DC-C-10446,DATACO,Home Office,Asia Pacific,Japón,Hyogo,Himeji,GEO-00989
+DC-C-10447,DATACO,Corporate,Europe,Polonia,Silesia,Bielsko-Biala,GEO-02099
+DC-C-10448,DATACO,Consumer,LATAM,Panamá,Panamá,San Miguelito,GEO-07367
+DC-C-10449,DATACO,Consumer,Europe,Eslovaquia,Nitra,Nitra,GEO-01305
+DC-C-1045,DATACO,Consumer,Europe,United Kingdom,Inglaterra,Leeds,GEO-02434
+DC-C-10450,DATACO,Consumer,Europe,France,Isla de Francia,Neuilly-sur-Seine,GEO-01534
+DC-C-10451,DATACO,Home Office,Asia Pacific,Indonesia,Java Occidental,Bekasi,GEO-00864

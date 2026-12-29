@@ -1,0 +1,9 @@
+carrier_id,carrier_name,transport_mode,base_otd_reliability,cost_per_ton_km_factor,co2_kg_per_ton_km,source_system_id,is_synthetic
+CAR-001,Atlas Global Freight,Air,0.91,1.35,0.62,SYN_OPS,True
+CAR-002,Meridian Ocean Lines,Ocean,0.82,0.42,0.016,SYN_OPS,True
+CAR-003,SwiftRail Express,Rail,0.88,0.68,0.032,SYN_OPS,True
+CAR-004,Apex Road Logistics,Road,0.85,0.95,0.105,SYN_OPS,True
+CAR-005,Horizon Air Cargo,Air,0.93,1.52,0.68,SYN_OPS,True
+CAR-006,TransBrasil Express,Road,0.79,0.88,0.112,SYN_OPS,True
+CAR-007,Pacific Maritime Co,Ocean,0.84,0.39,0.015,SYN_OPS,True
+CAR-008,EuroLink Intermodal,Rail,0.9,0.72,0.028,SYN_OPS,True

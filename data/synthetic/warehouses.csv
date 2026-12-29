@@ -1,0 +1,13 @@
+warehouse_id,warehouse_name,city,state,country,region,latitude,longitude,storage_capacity_units,max_daily_throughput,fixed_monthly_cost_usd,automation_tier,source_system_id,is_synthetic
+WH-001,North America East Hub,Newark,New Jersey,USA,North America,40.7357,-74.1724,180000,8100,240656.04,Semi-Automated,SYN_OPS,True
+WH-002,North America West Hub,Ontario,California,USA,North America,34.0633,-117.6509,165000,7425,192957.47,Automated,SYN_OPS,True
+WH-003,US Midwest Fulfillment,Chicago,Illinois,USA,North America,41.8781,-87.6298,140000,6300,193101.85,Semi-Automated,SYN_OPS,True
+WH-004,LATAM Brazil South Hub,Sao Paulo,SP,Brazil,Latin America,-23.5505,-46.6333,130000,5850,168828.92,Standard,SYN_OPS,True
+WH-005,LATAM Mexico Hub,Monterrey,Nuevo Leon,Mexico,Latin America,25.6866,-100.3161,95000,4275,94723.42,Semi-Automated,SYN_OPS,True
+WH-006,EU West Logistics Center,Rotterdam,South Holland,Netherlands,Europe,51.9244,4.4777,175000,7875,251616.96,Standard,SYN_OPS,True
+WH-007,EU Central Hub,Frankfurt,Hesse,Germany,Europe,50.1109,8.6821,150000,6750,199585.48,Automated,SYN_OPS,True
+WH-008,UK Distribution Center,Birmingham,West Midlands,United Kingdom,Europe,52.4862,-1.8904,110000,4950,147733.54,Semi-Automated,SYN_OPS,True
+WH-009,APAC Singapore Hub,Singapore,Central,Singapore,Asia Pacific,1.3521,103.8198,155000,6975,157178.81,Automated,SYN_OPS,True
+WH-010,APAC India West Hub,Mumbai,Maharashtra,India,Asia Pacific,19.076,72.8777,125000,5625,146899.12,Semi-Automated,SYN_OPS,True
+WH-011,APAC East China Hub,Shanghai,Shanghai,China,Asia Pacific,31.2304,121.4737,190000,8550,215725.81,Automated,SYN_OPS,True
+WH-012,APAC Japan Hub,Tokyo,Tokyo,Japan,Asia Pacific,35.6762,139.6503,105000,4725,148405.16,Automated,SYN_OPS,True

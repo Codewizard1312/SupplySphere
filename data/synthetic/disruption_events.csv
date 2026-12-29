@@ -1,0 +1,181 @@
+event_id,event_date,event_type,risk_category,supplier_id,warehouse_id,country,region,duration_days,probability_score,impact_score,severity_level,estimated_financial_exposure_usd,mitigation_status,source_system_id,is_synthetic
+EVT-0001,2025-01-19,Raw Material Shortage,Inventory,SUP-040,WH-011,Mexico,Latin America,60,0.325,4.18,High,1448705.2,Active,SYN_OPS,True
+EVT-0002,2024-06-17,Cyber / ERP Disruption,Operational,SUP-080,WH-007,Japan,Asia Pacific,5,0.363,4.22,Critical,138604.84,Monitoring,SYN_OPS,True
+EVT-0003,2024-08-30,Raw Material Shortage,Inventory,SUP-105,WH-006,China,Asia Pacific,30,0.236,3.98,High,55710.84,Monitoring,SYN_OPS,True
+EVT-0004,2024-04-04,Severe Weather,Geographic,SUP-069,WH-007,USA,North America,11,0.856,4.19,High,124474.6,Active,SYN_OPS,True
+EVT-0005,2025-11-27,Port Congestion,Transportation,SUP-090,WH-002,Germany,Europe,26,0.594,3.95,High,191391.74,Mitigated,SYN_OPS,True
+EVT-0006,2024-11-22,Cyber / ERP Disruption,Operational,SUP-063,WH-010,Mexico,Latin America,11,0.782,5.0,Critical,187506.68,Mitigated,SYN_OPS,True
+EVT-0007,2025-08-28,Raw Material Shortage,Inventory,SUP-080,WH-004,Japan,Asia Pacific,35,0.599,3.64,High,99060.13,Mitigated,SYN_OPS,True
+EVT-0008,2024-11-06,Supplier Factory Outage,Supplier,SUP-063,WH-003,Mexico,Latin America,23,0.771,4.1,High,280568.26,Mitigated,SYN_OPS,True
+EVT-0009,2024-11-27,Geopolitical Tariff Shift,Financial,SUP-080,WH-002,Japan,Asia Pacific,49,0.619,3.77,High,82196.38,Monitoring,SYN_OPS,True
+EVT-0010,2025-10-01,Geopolitical Tariff Shift,Financial,SUP-060,WH-009,China,Asia Pacific,24,0.91,3.69,High,239310.84,Mitigated,SYN_OPS,True
+EVT-0011,2024-12-18,Carrier Strike / Capacity Crunch,Operational,SUP-023,WH-011,USA,North America,12,0.631,4.59,Critical,58537.08,Mitigated,SYN_OPS,True
+EVT-0012,2024-01-27,Carrier Strike / Capacity Crunch,Operational,SUP-025,WH-002,Vietnam,Asia Pacific,15,0.612,3.81,High,108229.41,Monitoring,SYN_OPS,True
+EVT-0013,2025-05-09,Geopolitical Tariff Shift,Financial,SUP-014,WH-005,USA,North America,70,0.238,4.1,High,283694.95,Active,SYN_OPS,True
+EVT-0014,2024-06-09,Supplier Factory Outage,Supplier,SUP-061,WH-010,China,Asia Pacific,23,0.244,4.45,Critical,255952.1,Escalated,SYN_OPS,True
+EVT-0015,2024-01-29,Raw Material Shortage,Inventory,SUP-119,WH-007,Netherlands,Europe,25,0.525,4.0,High,127239.62,Mitigated,SYN_OPS,True
+EVT-0016,2024-02-05,Geopolitical Tariff Shift,Financial,SUP-062,WH-003,China,Asia Pacific,46,0.91,3.63,High,77461.75,Active,SYN_OPS,True
+EVT-0017,2024-12-16,Raw Material Shortage,Inventory,SUP-109,WH-011,Germany,Europe,44,0.479,5.0,Critical,587549.75,Mitigated,SYN_OPS,True
+EVT-0018,2025-09-25,Supplier Factory Outage,Supplier,SUP-031,WH-011,Mexico,Latin America,19,0.569,4.12,High,79917.91,Monitoring,SYN_OPS,True
+EVT-0019,2024-05-04,Geopolitical Tariff Shift,Financial,SUP-037,WH-005,Vietnam,Asia Pacific,20,0.174,3.41,High,367128.46,Monitoring,SYN_OPS,True
+EVT-0020,2025-05-08,Geopolitical Tariff Shift,Financial,SUP-060,WH-011,China,Asia Pacific,5,0.49,4.17,High,107246.49,Active,SYN_OPS,True
+EVT-0021,2025-01-11,Severe Weather,Geographic,SUP-119,WH-011,Netherlands,Europe,7,0.504,3.16,Moderate,198351.95,Mitigated,SYN_OPS,True
+EVT-0022,2025-11-09,Severe Weather,Geographic,SUP-072,WH-001,Vietnam,Asia Pacific,11,0.344,5.0,Critical,241352.9,Monitoring,SYN_OPS,True
+EVT-0023,2024-09-02,Supplier Factory Outage,Supplier,SUP-062,WH-003,China,Asia Pacific,22,0.792,4.1,High,90717.29,Monitoring,SYN_OPS,True
+EVT-0024,2025-04-04,Cyber / ERP Disruption,Operational,SUP-099,WH-004,China,Asia Pacific,7,0.661,4.02,High,539832.87,Monitoring,SYN_OPS,True
+EVT-0025,2024-02-28,Supplier Factory Outage,Supplier,SUP-041,WH-003,Vietnam,Asia Pacific,15,0.76,4.22,Critical,65010.44,Monitoring,SYN_OPS,True
+EVT-0026,2025-07-26,Carrier Strike / Capacity Crunch,Operational,SUP-044,WH-011,India,Asia Pacific,22,0.813,3.23,Moderate,127503.03,Mitigated,SYN_OPS,True
+EVT-0027,2024-11-01,Port Congestion,Transportation,SUP-088,WH-010,China,Asia Pacific,28,0.761,4.0,High,103730.27,Monitoring,SYN_OPS,True
+EVT-0028,2024-04-08,Raw Material Shortage,Inventory,SUP-117,WH-007,USA,North America,36,0.503,4.4,Critical,334594.09,Monitoring,SYN_OPS,True
+EVT-0029,2024-06-11,Customs Clearance Delay,Transportation,SUP-016,WH-006,Vietnam,Asia Pacific,15,0.366,2.67,Moderate,51341.74,Active,SYN_OPS,True
+EVT-0030,2024-06-11,Supplier Factory Outage,Supplier,SUP-005,WH-011,China,Asia Pacific,31,0.85,3.17,Moderate,84359.84,Mitigated,SYN_OPS,True
+EVT-0031,2024-12-26,Cyber / ERP Disruption,Operational,SUP-026,WH-008,China,Asia Pacific,8,0.607,3.94,High,68319.93,Monitoring,SYN_OPS,True
+EVT-0032,2025-10-28,Severe Weather,Geographic,SUP-088,WH-002,China,Asia Pacific,19,0.88,3.05,Moderate,144141.97,Mitigated,SYN_OPS,True
+EVT-0033,2024-06-16,Raw Material Shortage,Inventory,SUP-084,WH-007,India,Asia Pacific,31,0.488,4.1,High,462044.94,Monitoring,SYN_OPS,True
+EVT-0034,2024-04-25,Cyber / ERP Disruption,Operational,SUP-078,WH-005,Mexico,Latin America,5,0.581,5.0,Critical,239029.0,Mitigated,SYN_OPS,True
+EVT-0035,2024-04-12,Supplier Factory Outage,Supplier,SUP-016,WH-006,Vietnam,Asia Pacific,27,0.496,4.73,Critical,104223.04,Mitigated,SYN_OPS,True
+EVT-0036,2024-05-29,Severe Weather,Geographic,SUP-039,WH-011,Germany,Europe,8,0.303,3.72,High,225356.87,Monitoring,SYN_OPS,True
+EVT-0037,2024-12-22,Cyber / ERP Disruption,Operational,SUP-045,WH-010,China,Asia Pacific,8,0.471,5.0,Critical,227978.64,Mitigated,SYN_OPS,True
+EVT-0038,2024-02-22,Raw Material Shortage,Inventory,SUP-069,WH-002,USA,North America,27,0.605,3.67,High,160889.12,Mitigated,SYN_OPS,True
+EVT-0039,2024-01-30,Geopolitical Tariff Shift,Financial,SUP-081,WH-011,Brazil,Latin America,61,0.496,3.93,High,115829.01,Mitigated,SYN_OPS,True
+EVT-0040,2024-10-04,Cyber / ERP Disruption,Operational,SUP-105,WH-009,China,Asia Pacific,5,0.455,5.0,Critical,260606.65,Escalated,SYN_OPS,True
+EVT-0041,2024-10-09,Geopolitical Tariff Shift,Financial,SUP-101,WH-003,China,Asia Pacific,43,0.57,3.35,High,180680.95,Mitigated,SYN_OPS,True
+EVT-0042,2025-06-26,Severe Weather,Geographic,SUP-097,WH-006,Germany,Europe,18,0.711,4.63,Critical,64397.51,Mitigated,SYN_OPS,True
+EVT-0043,2024-04-26,Cyber / ERP Disruption,Operational,SUP-007,WH-001,Mexico,Latin America,7,0.625,4.34,Critical,94404.69,Mitigated,SYN_OPS,True
+EVT-0044,2025-06-13,Supplier Factory Outage,Supplier,SUP-106,WH-011,Germany,Europe,10,0.489,5.0,Critical,158101.05,Mitigated,SYN_OPS,True
+EVT-0045,2025-05-13,Customs Clearance Delay,Transportation,SUP-093,WH-005,Mexico,Latin America,3,0.342,1.96,Low,57544.45,Mitigated,SYN_OPS,True
+EVT-0046,2024-07-01,Customs Clearance Delay,Transportation,SUP-016,WH-009,Vietnam,Asia Pacific,4,0.578,2.26,Moderate,47395.35,Mitigated,SYN_OPS,True
+EVT-0047,2025-09-01,Supplier Factory Outage,Supplier,SUP-068,WH-005,Mexico,Latin America,42,0.587,4.6,Critical,183037.04,Monitoring,SYN_OPS,True
+EVT-0048,2025-11-22,Geopolitical Tariff Shift,Financial,SUP-035,WH-009,China,Asia Pacific,40,0.408,4.44,Critical,118443.28,Mitigated,SYN_OPS,True
+EVT-0049,2025-05-13,Raw Material Shortage,Inventory,SUP-044,WH-009,India,Asia Pacific,15,0.869,3.89,High,186472.81,Monitoring,SYN_OPS,True
+EVT-0050,2024-12-30,Raw Material Shortage,Inventory,SUP-120,WH-010,Germany,Europe,29,0.722,4.38,Critical,399980.95,Mitigated,SYN_OPS,True
+EVT-0051,2025-04-20,Severe Weather,Geographic,SUP-020,WH-007,India,Asia Pacific,11,0.22,4.24,Critical,401826.83,Mitigated,SYN_OPS,True
+EVT-0052,2024-02-25,Geopolitical Tariff Shift,Financial,SUP-068,WH-005,Mexico,Latin America,83,0.28,4.2,Critical,54375.28,Mitigated,SYN_OPS,True
+EVT-0053,2025-03-23,Customs Clearance Delay,Transportation,SUP-100,WH-002,USA,North America,6,0.458,2.1,Low,122325.53,Monitoring,SYN_OPS,True
+EVT-0054,2024-11-22,Cyber / ERP Disruption,Operational,SUP-062,WH-002,China,Asia Pacific,6,0.433,4.34,Critical,91301.23,Mitigated,SYN_OPS,True
+EVT-0055,2025-06-28,Customs Clearance Delay,Transportation,SUP-061,WH-003,China,Asia Pacific,12,0.24,2.49,Moderate,249792.71,Monitoring,SYN_OPS,True
+EVT-0056,2024-04-09,Customs Clearance Delay,Transportation,SUP-014,WH-008,USA,North America,12,0.546,1.65,Low,112326.88,Active,SYN_OPS,True
+EVT-0057,2024-05-26,Severe Weather,Geographic,SUP-046,WH-010,USA,North America,19,0.684,3.62,High,385425.76,Escalated,SYN_OPS,True
+EVT-0058,2024-11-24,Geopolitical Tariff Shift,Financial,SUP-114,WH-007,USA,North America,52,0.447,5.0,Critical,112148.74,Mitigated,SYN_OPS,True
+EVT-0059,2025-07-18,Cyber / ERP Disruption,Operational,SUP-084,WH-001,India,Asia Pacific,5,0.643,4.08,High,142277.48,Monitoring,SYN_OPS,True
+EVT-0060,2025-07-13,Geopolitical Tariff Shift,Financial,SUP-105,WH-009,China,Asia Pacific,66,0.668,3.79,High,938494.89,Monitoring,SYN_OPS,True
+EVT-0061,2025-08-18,Cyber / ERP Disruption,Operational,SUP-021,WH-011,Brazil,Latin America,7,0.857,4.19,High,209327.89,Mitigated,SYN_OPS,True
+EVT-0062,2024-02-27,Customs Clearance Delay,Transportation,SUP-009,WH-001,India,Asia Pacific,11,0.166,1.75,Low,22381.51,Active,SYN_OPS,True
+EVT-0063,2024-01-20,Carrier Strike / Capacity Crunch,Operational,SUP-107,WH-012,China,Asia Pacific,26,0.591,3.77,High,45965.27,Mitigated,SYN_OPS,True
+EVT-0064,2024-09-22,Cyber / ERP Disruption,Operational,SUP-049,WH-006,Taiwan,Asia Pacific,5,0.404,5.0,Critical,273690.17,Active,SYN_OPS,True
+EVT-0065,2025-12-06,Carrier Strike / Capacity Crunch,Operational,SUP-056,WH-006,Brazil,Latin America,9,0.892,3.49,High,36688.06,Mitigated,SYN_OPS,True
+EVT-0066,2025-06-15,Customs Clearance Delay,Transportation,SUP-106,WH-010,Germany,Europe,11,0.156,3.3,High,464172.72,Mitigated,SYN_OPS,True
+EVT-0067,2025-12-04,Cyber / ERP Disruption,Operational,SUP-003,WH-012,USA,North America,12,0.325,4.26,Critical,67862.73,Mitigated,SYN_OPS,True
+EVT-0068,2024-11-01,Supplier Factory Outage,Supplier,SUP-055,WH-003,Germany,Europe,29,0.669,4.5,Critical,243034.21,Monitoring,SYN_OPS,True
+EVT-0069,2025-08-25,Cyber / ERP Disruption,Operational,SUP-019,WH-009,Mexico,Latin America,5,0.888,5.0,Critical,162256.65,Mitigated,SYN_OPS,True
+EVT-0070,2025-07-17,Severe Weather,Geographic,SUP-117,WH-012,USA,North America,9,0.208,4.52,Critical,159040.55,Monitoring,SYN_OPS,True
+EVT-0071,2024-06-13,Customs Clearance Delay,Transportation,SUP-053,WH-010,India,Asia Pacific,7,0.911,2.49,Moderate,63461.86,Monitoring,SYN_OPS,True
+EVT-0072,2024-07-17,Port Congestion,Transportation,SUP-094,WH-006,Mexico,Latin America,16,0.246,3.06,Moderate,100962.21,Escalated,SYN_OPS,True
+EVT-0073,2024-12-27,Customs Clearance Delay,Transportation,SUP-006,WH-002,Vietnam,Asia Pacific,8,0.76,2.58,Moderate,221065.71,Active,SYN_OPS,True
+EVT-0074,2024-05-23,Cyber / ERP Disruption,Operational,SUP-008,WH-008,Japan,Asia Pacific,4,0.777,4.79,Critical,108257.13,Mitigated,SYN_OPS,True
+EVT-0075,2025-01-10,Carrier Strike / Capacity Crunch,Operational,SUP-080,WH-011,Japan,Asia Pacific,13,0.483,3.34,High,316651.12,Escalated,SYN_OPS,True
+EVT-0076,2025-09-18,Cyber / ERP Disruption,Operational,SUP-075,WH-011,China,Asia Pacific,8,0.57,4.66,Critical,125170.38,Mitigated,SYN_OPS,True
+EVT-0077,2024-12-08,Severe Weather,Geographic,SUP-002,WH-011,China,Asia Pacific,17,0.672,4.6,Critical,283566.64,Escalated,SYN_OPS,True
+EVT-0078,2025-10-10,Severe Weather,Geographic,SUP-082,WH-004,Mexico,Latin America,14,0.259,4.16,High,199533.3,Active,SYN_OPS,True
+EVT-0079,2024-11-16,Severe Weather,Geographic,SUP-078,WH-002,Mexico,Latin America,12,0.367,3.49,High,91401.89,Mitigated,SYN_OPS,True
+EVT-0080,2024-01-28,Carrier Strike / Capacity Crunch,Operational,SUP-074,WH-003,China,Asia Pacific,10,0.609,5.0,Critical,526541.18,Mitigated,SYN_OPS,True
+EVT-0081,2024-06-10,Geopolitical Tariff Shift,Financial,SUP-091,WH-004,China,Asia Pacific,52,0.206,3.73,High,90576.29,Mitigated,SYN_OPS,True
+EVT-0082,2024-03-29,Supplier Factory Outage,Supplier,SUP-041,WH-012,Vietnam,Asia Pacific,23,0.384,5.0,Critical,359917.96,Escalated,SYN_OPS,True
+EVT-0083,2024-08-24,Raw Material Shortage,Inventory,SUP-068,WH-010,Mexico,Latin America,25,0.899,4.19,High,94724.22,Mitigated,SYN_OPS,True
+EVT-0084,2024-06-19,Supplier Factory Outage,Supplier,SUP-076,WH-010,Japan,Asia Pacific,18,0.458,4.72,Critical,193379.55,Mitigated,SYN_OPS,True
+EVT-0085,2024-12-15,Cyber / ERP Disruption,Operational,SUP-005,WH-005,China,Asia Pacific,9,0.605,4.77,Critical,156373.46,Active,SYN_OPS,True
+EVT-0086,2025-07-28,Severe Weather,Geographic,SUP-089,WH-003,India,Asia Pacific,12,0.828,3.94,High,112714.53,Monitoring,SYN_OPS,True
+EVT-0087,2025-10-08,Customs Clearance Delay,Transportation,SUP-069,WH-003,USA,North America,9,0.332,2.04,Low,136991.25,Monitoring,SYN_OPS,True
+EVT-0088,2024-08-27,Raw Material Shortage,Inventory,SUP-032,WH-011,Brazil,Latin America,44,0.526,3.71,High,69426.66,Active,SYN_OPS,True
+EVT-0089,2024-05-23,Supplier Factory Outage,Supplier,SUP-048,WH-001,USA,North America,21,0.624,5.0,Critical,162307.2,Monitoring,SYN_OPS,True
+EVT-0090,2025-01-02,Supplier Factory Outage,Supplier,SUP-094,WH-010,Mexico,Latin America,15,0.431,3.57,High,479494.06,Mitigated,SYN_OPS,True
+EVT-0091,2024-08-04,Port Congestion,Transportation,SUP-049,WH-009,Taiwan,Asia Pacific,14,0.788,3.6,High,243618.09,Mitigated,SYN_OPS,True
+EVT-0092,2024-05-18,Customs Clearance Delay,Transportation,SUP-030,WH-007,Vietnam,Asia Pacific,13,0.455,1.7,Low,125438.82,Mitigated,SYN_OPS,True
+EVT-0093,2025-03-10,Severe Weather,Geographic,SUP-001,WH-001,Brazil,Latin America,17,0.622,3.16,Moderate,130240.07,Mitigated,SYN_OPS,True
+EVT-0094,2024-09-29,Supplier Factory Outage,Supplier,SUP-079,WH-006,India,Asia Pacific,33,0.855,4.45,Critical,330216.29,Escalated,SYN_OPS,True
+EVT-0095,2025-11-18,Carrier Strike / Capacity Crunch,Operational,SUP-004,WH-010,China,Asia Pacific,24,0.748,4.43,Critical,82082.28,Mitigated,SYN_OPS,True
+EVT-0096,2025-06-03,Raw Material Shortage,Inventory,SUP-019,WH-004,Mexico,Latin America,28,0.882,4.85,Critical,228481.71,Mitigated,SYN_OPS,True
+EVT-0097,2024-07-19,Severe Weather,Geographic,SUP-041,WH-012,Vietnam,Asia Pacific,12,0.164,4.14,High,154694.53,Mitigated,SYN_OPS,True
+EVT-0098,2025-04-09,Customs Clearance Delay,Transportation,SUP-057,WH-012,Vietnam,Asia Pacific,11,0.309,3.14,Moderate,25242.11,Monitoring,SYN_OPS,True
+EVT-0099,2024-12-04,Cyber / ERP Disruption,Operational,SUP-110,WH-005,India,Asia Pacific,10,0.2,5.0,Critical,217590.43,Active,SYN_OPS,True
+EVT-0100,2024-05-15,Port Congestion,Transportation,SUP-005,WH-012,China,Asia Pacific,7,0.162,3.9,High,130523.22,Monitoring,SYN_OPS,True
+EVT-0101,2025-03-30,Port Congestion,Transportation,SUP-090,WH-005,Germany,Europe,30,0.417,4.14,High,146008.68,Monitoring,SYN_OPS,True
+EVT-0102,2024-12-31,Carrier Strike / Capacity Crunch,Operational,SUP-076,WH-010,Japan,Asia Pacific,17,0.393,5.0,Critical,141596.05,Mitigated,SYN_OPS,True
+EVT-0103,2025-09-29,Geopolitical Tariff Shift,Financial,SUP-008,WH-002,Japan,Asia Pacific,25,0.887,3.42,High,152410.57,Escalated,SYN_OPS,True
+EVT-0104,2025-10-20,Severe Weather,Geographic,SUP-073,WH-005,USA,North America,18,0.745,4.21,Critical,154637.53,Mitigated,SYN_OPS,True
+EVT-0105,2024-12-06,Supplier Factory Outage,Supplier,SUP-100,WH-011,USA,North America,25,0.568,5.0,Critical,123562.73,Mitigated,SYN_OPS,True
+EVT-0106,2025-08-29,Supplier Factory Outage,Supplier,SUP-112,WH-001,China,Asia Pacific,18,0.62,4.83,Critical,123884.04,Mitigated,SYN_OPS,True
+EVT-0107,2025-07-17,Severe Weather,Geographic,SUP-049,WH-006,Taiwan,Asia Pacific,9,0.185,3.85,High,225268.17,Monitoring,SYN_OPS,True
+EVT-0108,2024-07-30,Severe Weather,Geographic,SUP-110,WH-012,India,Asia Pacific,17,0.787,3.42,High,73841.12,Active,SYN_OPS,True
+EVT-0109,2025-12-17,Raw Material Shortage,Inventory,SUP-033,WH-008,USA,North America,30,0.633,3.83,High,163321.43,Mitigated,SYN_OPS,True
+EVT-0110,2025-01-20,Customs Clearance Delay,Transportation,SUP-052,WH-009,India,Asia Pacific,14,0.561,2.53,Moderate,63828.43,Monitoring,SYN_OPS,True
+EVT-0111,2024-07-07,Supplier Factory Outage,Supplier,SUP-025,WH-009,Vietnam,Asia Pacific,17,0.812,4.1,High,108063.64,Monitoring,SYN_OPS,True
+EVT-0112,2024-12-25,Port Congestion,Transportation,SUP-044,WH-010,India,Asia Pacific,5,0.359,3.78,High,170399.9,Mitigated,SYN_OPS,True
+EVT-0113,2024-11-30,Supplier Factory Outage,Supplier,SUP-080,WH-012,Japan,Asia Pacific,7,0.598,4.39,Critical,322397.56,Mitigated,SYN_OPS,True
+EVT-0114,2024-11-27,Customs Clearance Delay,Transportation,SUP-041,WH-001,Vietnam,Asia Pacific,8,0.159,2.56,Moderate,41095.73,Mitigated,SYN_OPS,True
+EVT-0115,2024-06-07,Raw Material Shortage,Inventory,SUP-069,WH-007,USA,North America,36,0.743,3.31,High,162426.16,Monitoring,SYN_OPS,True
+EVT-0116,2025-03-08,Geopolitical Tariff Shift,Financial,SUP-062,WH-004,China,Asia Pacific,59,0.61,2.87,Moderate,72007.71,Mitigated,SYN_OPS,True
+EVT-0117,2025-04-13,Supplier Factory Outage,Supplier,SUP-020,WH-009,India,Asia Pacific,24,0.513,5.0,Critical,187841.67,Escalated,SYN_OPS,True
+EVT-0118,2025-05-30,Carrier Strike / Capacity Crunch,Operational,SUP-044,WH-001,India,Asia Pacific,17,0.312,4.06,High,543045.48,Mitigated,SYN_OPS,True
+EVT-0119,2024-11-06,Carrier Strike / Capacity Crunch,Operational,SUP-034,WH-012,Germany,Europe,26,0.912,3.44,High,57570.57,Mitigated,SYN_OPS,True
+EVT-0120,2025-10-21,Customs Clearance Delay,Transportation,SUP-091,WH-011,China,Asia Pacific,4,0.534,2.55,Moderate,229401.37,Mitigated,SYN_OPS,True
+EVT-0121,2024-12-15,Raw Material Shortage,Inventory,SUP-068,WH-009,Mexico,Latin America,40,0.231,4.07,High,104068.09,Active,SYN_OPS,True
+EVT-0122,2025-08-31,Raw Material Shortage,Inventory,SUP-008,WH-010,Japan,Asia Pacific,30,0.831,5.0,Critical,158553.16,Mitigated,SYN_OPS,True
+EVT-0123,2025-01-28,Cyber / ERP Disruption,Operational,SUP-111,WH-010,Germany,Europe,5,0.909,4.93,Critical,527748.87,Mitigated,SYN_OPS,True
+EVT-0124,2025-05-05,Raw Material Shortage,Inventory,SUP-063,WH-002,Mexico,Latin America,24,0.685,3.76,High,86676.5,Escalated,SYN_OPS,True
+EVT-0125,2025-06-12,Customs Clearance Delay,Transportation,SUP-013,WH-005,China,Asia Pacific,11,0.579,2.64,Moderate,135351.95,Mitigated,SYN_OPS,True
+EVT-0126,2025-01-27,Carrier Strike / Capacity Crunch,Operational,SUP-011,WH-008,USA,North America,8,0.768,3.2,Moderate,194129.32,Monitoring,SYN_OPS,True
+EVT-0127,2024-05-01,Customs Clearance Delay,Transportation,SUP-078,WH-001,Mexico,Latin America,6,0.656,1.95,Low,78775.69,Mitigated,SYN_OPS,True
+EVT-0128,2025-12-14,Geopolitical Tariff Shift,Financial,SUP-120,WH-001,Germany,Europe,69,0.447,3.05,Moderate,132800.64,Active,SYN_OPS,True
+EVT-0129,2025-02-07,Port Congestion,Transportation,SUP-061,WH-005,China,Asia Pacific,22,0.216,4.28,Critical,350936.37,Mitigated,SYN_OPS,True
+EVT-0130,2025-07-19,Supplier Factory Outage,Supplier,SUP-102,WH-010,USA,North America,25,0.174,4.07,High,69276.91,Monitoring,SYN_OPS,True
+EVT-0131,2024-02-04,Raw Material Shortage,Inventory,SUP-067,WH-007,China,Asia Pacific,31,0.616,3.19,Moderate,103244.76,Active,SYN_OPS,True
+EVT-0132,2025-03-29,Geopolitical Tariff Shift,Financial,SUP-095,WH-001,USA,North America,38,0.426,3.29,Moderate,66647.79,Monitoring,SYN_OPS,True
+EVT-0133,2024-07-24,Geopolitical Tariff Shift,Financial,SUP-120,WH-006,Germany,Europe,43,0.212,3.26,Moderate,146165.16,Mitigated,SYN_OPS,True
+EVT-0134,2025-01-24,Customs Clearance Delay,Transportation,SUP-101,WH-004,China,Asia Pacific,11,0.907,3.56,High,76794.88,Monitoring,SYN_OPS,True
+EVT-0135,2024-12-10,Cyber / ERP Disruption,Operational,SUP-061,WH-009,China,Asia Pacific,6,0.718,4.77,Critical,121858.32,Mitigated,SYN_OPS,True
+EVT-0136,2025-12-08,Raw Material Shortage,Inventory,SUP-030,WH-008,Vietnam,Asia Pacific,41,0.918,4.12,High,408156.02,Active,SYN_OPS,True
+EVT-0137,2024-02-09,Raw Material Shortage,Inventory,SUP-037,WH-010,Vietnam,Asia Pacific,20,0.766,5.0,Critical,432311.9,Active,SYN_OPS,True
+EVT-0138,2024-12-08,Cyber / ERP Disruption,Operational,SUP-058,WH-009,USA,North America,5,0.59,4.49,Critical,167101.06,Mitigated,SYN_OPS,True
+EVT-0139,2024-01-30,Carrier Strike / Capacity Crunch,Operational,SUP-120,WH-003,Germany,Europe,19,0.415,5.0,Critical,85807.19,Mitigated,SYN_OPS,True
+EVT-0140,2024-03-04,Customs Clearance Delay,Transportation,SUP-039,WH-003,Germany,Europe,7,0.271,3.01,Moderate,178394.37,Escalated,SYN_OPS,True
+EVT-0141,2025-08-28,Geopolitical Tariff Shift,Financial,SUP-034,WH-009,Germany,Europe,62,0.316,3.08,Moderate,29572.68,Escalated,SYN_OPS,True
+EVT-0142,2024-09-29,Customs Clearance Delay,Transportation,SUP-064,WH-001,USA,North America,10,0.758,2.56,Moderate,54861.61,Mitigated,SYN_OPS,True
+EVT-0143,2024-10-25,Supplier Factory Outage,Supplier,SUP-081,WH-010,Brazil,Latin America,22,0.22,5.0,Critical,764857.55,Active,SYN_OPS,True
+EVT-0144,2025-03-09,Cyber / ERP Disruption,Operational,SUP-021,WH-011,Brazil,Latin America,10,0.765,3.99,High,265764.04,Mitigated,SYN_OPS,True
+EVT-0145,2025-07-30,Customs Clearance Delay,Transportation,SUP-023,WH-007,USA,North America,11,0.228,2.87,Moderate,162354.17,Escalated,SYN_OPS,True
+EVT-0146,2025-03-15,Cyber / ERP Disruption,Operational,SUP-008,WH-004,Japan,Asia Pacific,11,0.603,3.39,High,371090.62,Monitoring,SYN_OPS,True
+EVT-0147,2025-08-03,Customs Clearance Delay,Transportation,SUP-088,WH-008,China,Asia Pacific,11,0.385,3.15,Moderate,80411.6,Monitoring,SYN_OPS,True
+EVT-0148,2025-11-20,Customs Clearance Delay,Transportation,SUP-031,WH-003,Mexico,Latin America,11,0.752,4.05,High,243499.07,Escalated,SYN_OPS,True
+EVT-0149,2025-04-15,Port Congestion,Transportation,SUP-070,WH-006,USA,North America,17,0.744,3.2,Moderate,69144.84,Active,SYN_OPS,True
+EVT-0150,2024-11-04,Severe Weather,Geographic,SUP-015,WH-011,India,Asia Pacific,12,0.599,3.67,High,575507.46,Monitoring,SYN_OPS,True
+EVT-0151,2024-06-23,Severe Weather,Geographic,SUP-039,WH-005,Germany,Europe,9,0.34,4.66,Critical,419202.15,Monitoring,SYN_OPS,True
+EVT-0152,2025-02-11,Carrier Strike / Capacity Crunch,Operational,SUP-001,WH-002,Brazil,Latin America,10,0.85,4.44,Critical,584339.36,Active,SYN_OPS,True
+EVT-0153,2024-03-17,Port Congestion,Transportation,SUP-023,WH-006,USA,North America,9,0.689,4.49,Critical,150871.67,Escalated,SYN_OPS,True
+EVT-0154,2024-08-06,Geopolitical Tariff Shift,Financial,SUP-010,WH-006,USA,North America,50,0.422,4.47,Critical,372253.51,Active,SYN_OPS,True
+EVT-0155,2025-01-01,Supplier Factory Outage,Supplier,SUP-107,WH-004,China,Asia Pacific,24,0.152,5.0,Critical,70493.68,Mitigated,SYN_OPS,True
+EVT-0156,2025-12-12,Supplier Factory Outage,Supplier,SUP-113,WH-005,Japan,Asia Pacific,28,0.64,4.93,Critical,100083.26,Monitoring,SYN_OPS,True
+EVT-0157,2025-07-05,Geopolitical Tariff Shift,Financial,SUP-003,WH-009,USA,North America,63,0.542,4.82,Critical,35444.48,Mitigated,SYN_OPS,True
+EVT-0158,2024-12-11,Port Congestion,Transportation,SUP-066,WH-004,USA,North America,26,0.21,4.42,Critical,339974.21,Mitigated,SYN_OPS,True
+EVT-0159,2024-01-07,Cyber / ERP Disruption,Operational,SUP-036,WH-010,China,Asia Pacific,5,0.861,4.61,Critical,322561.8,Mitigated,SYN_OPS,True
+EVT-0160,2024-04-01,Customs Clearance Delay,Transportation,SUP-036,WH-005,China,Asia Pacific,10,0.702,3.07,Moderate,104023.75,Mitigated,SYN_OPS,True
+EVT-0161,2024-03-10,Cyber / ERP Disruption,Operational,SUP-087,WH-008,USA,North America,5,0.422,4.6,Critical,454315.43,Mitigated,SYN_OPS,True
+EVT-0162,2025-08-29,Severe Weather,Geographic,SUP-067,WH-003,China,Asia Pacific,10,0.506,4.13,High,645591.48,Monitoring,SYN_OPS,True
+EVT-0163,2024-05-09,Geopolitical Tariff Shift,Financial,SUP-022,WH-006,Brazil,Latin America,15,0.601,3.02,Moderate,123414.31,Mitigated,SYN_OPS,True
+EVT-0164,2025-03-18,Supplier Factory Outage,Supplier,SUP-063,WH-008,Mexico,Latin America,10,0.362,4.72,Critical,33225.66,Mitigated,SYN_OPS,True
+EVT-0165,2025-11-04,Supplier Factory Outage,Supplier,SUP-059,WH-012,Brazil,Latin America,29,0.597,4.64,Critical,1037821.11,Escalated,SYN_OPS,True
+EVT-0166,2025-09-19,Carrier Strike / Capacity Crunch,Operational,SUP-056,WH-012,Brazil,Latin America,15,0.798,2.85,Moderate,19926.73,Mitigated,SYN_OPS,True
+EVT-0167,2024-02-24,Customs Clearance Delay,Transportation,SUP-077,WH-008,Netherlands,Europe,7,0.21,2.65,Moderate,86100.13,Active,SYN_OPS,True
+EVT-0168,2024-01-05,Raw Material Shortage,Inventory,SUP-020,WH-011,India,Asia Pacific,41,0.478,4.8,Critical,399699.75,Escalated,SYN_OPS,True
+EVT-0169,2025-02-17,Severe Weather,Geographic,SUP-034,WH-008,Germany,Europe,17,0.485,3.95,High,62088.55,Monitoring,SYN_OPS,True
+EVT-0170,2025-04-28,Supplier Factory Outage,Supplier,SUP-023,WH-009,USA,North America,35,0.667,4.5,Critical,64565.63,Mitigated,SYN_OPS,True
+EVT-0171,2025-02-24,Geopolitical Tariff Shift,Financial,SUP-115,WH-008,Brazil,Latin America,54,0.778,3.56,High,169794.98,Mitigated,SYN_OPS,True
+EVT-0172,2024-03-04,Severe Weather,Geographic,SUP-019,WH-011,Mexico,Latin America,10,0.418,5.0,Critical,538559.28,Mitigated,SYN_OPS,True
+EVT-0173,2025-11-04,Severe Weather,Geographic,SUP-025,WH-004,Vietnam,Asia Pacific,3,0.606,4.82,Critical,98634.43,Monitoring,SYN_OPS,True
+EVT-0174,2024-12-31,Raw Material Shortage,Inventory,SUP-050,WH-011,India,Asia Pacific,36,0.56,3.61,High,282675.43,Mitigated,SYN_OPS,True
+EVT-0175,2025-10-16,Port Congestion,Transportation,SUP-055,WH-008,Germany,Europe,13,0.587,2.37,Moderate,112052.64,Mitigated,SYN_OPS,True
+EVT-0176,2025-02-17,Geopolitical Tariff Shift,Financial,SUP-055,WH-005,Germany,Europe,10,0.415,4.88,Critical,198873.18,Mitigated,SYN_OPS,True
+EVT-0177,2025-12-14,Geopolitical Tariff Shift,Financial,SUP-061,WH-002,China,Asia Pacific,32,0.188,3.76,High,94991.84,Escalated,SYN_OPS,True
+EVT-0178,2025-07-24,Carrier Strike / Capacity Crunch,Operational,SUP-082,WH-001,Mexico,Latin America,22,0.892,4.42,Critical,355270.52,Escalated,SYN_OPS,True
+EVT-0179,2024-06-20,Geopolitical Tariff Shift,Financial,SUP-067,WH-002,China,Asia Pacific,22,0.574,3.42,High,104262.35,Escalated,SYN_OPS,True
+EVT-0180,2025-04-04,Raw Material Shortage,Inventory,SUP-095,WH-007,USA,North America,32,0.781,5.0,Critical,170468.66,Monitoring,SYN_OPS,True

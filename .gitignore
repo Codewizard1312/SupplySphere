@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Raw / large datasets (reproduce via scripts/download_data.py)
+data/raw/dataco/*.csv
+data/raw/olist/*.csv
+data/raw/olist/_manifest.json
+data/processed/silver/*.parquet
+data/processed/silver/*.csv
+data/processed/gold/*.parquet
+data/processed/*.duckdb
+data/processed/*.duckdb.wal
+
+# Keep Gold CSVs small? Excluded when >25MB; sample & synthetic kept
+data/processed/gold/FactOrderItems.csv
+data/processed/gold/FactOrders.csv
+data/processed/gold/FactShipments.csv
+data/processed/gold/FactDelayPredictions.csv
+data/processed/gold/FactInventoryMovements.csv
+data/processed/gold/DimCustomer.csv
+
+# Model binaries
+models/artifacts/*.joblib
+models/artifacts/*.pkl
+
+# Power BI temp / cache
+powerbi/**/cache.abf
+powerbi/**/*.local
+powerbi/**/.pbi/localSettings.json
+
+# OS / IDE / secrets
+.env
+*.secret
+.DS_Store
+Thumbs.db
+*.log
+*.part

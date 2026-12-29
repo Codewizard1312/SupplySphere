@@ -1,0 +1,501 @@
+product_key,source_system_id,product_name,category_name,department_name,unit_price_usd,category_key,is_synthetic
+DC-P-1004,DATACO,Field & Stream Sportsman 16 Gun Fire Safe,Fishing,Fan Shop,399.98,CAT-050,False
+DC-P-1014,DATACO,O'Brien Men's Neoprene Life Vest,Indoor/Outdoor Games,Fan Shop,49.98,CAT-078,False
+DC-P-1059,DATACO,Pelican Maverick 100X Kayak,Water Sports,Fan Shop,349.99,CAT-116,False
+DC-P-1073,DATACO,Pelican Sunstream 100 Kayak,Water Sports,Fan Shop,199.99,CAT-116,False
+DC-P-116,DATACO,Nike Men's Comfort 2 Slide,Tennis & Racquet,Fitness,44.99,CAT-111,False
+DC-P-127,DATACO,Stiga Master Series ST3100 Competition Indoor,Hockey,Fitness,329.99,CAT-070,False
+DC-P-134,DATACO,Nike Women's Legend V-Neck T-Shirt,Hockey,Fitness,25.0,CAT-070,False
+DC-P-1346,DATACO,Sports Books,Books,Book Shop,31.08,CAT-013,False
+DC-P-1347,DATACO,Baby sweater,Baby,Apparel,59.08,CAT-009,False
+DC-P-1348,DATACO,CDs of rock,CDs,Discs Shop,11.29,CAT-018,False
+DC-P-1349,DATACO,Web Camera,Cameras,Technology,452.04,CAT-019,False
+DC-P-135,DATACO,Nike Dri-FIT Crew Sock 6 Pack,Hockey,Fitness,22.0,CAT-070,False
+DC-P-1350,DATACO,Children's heaters,Children's Clothing,Apparel,357.1,CAT-023,False
+DC-P-1351,DATACO,Dell Laptop,Computers,Technology,1500.0,CAT-027,False
+DC-P-1352,DATACO,Industrial consumer electronics,Consumer Electronics,Technology,252.88,CAT-033,False
+DC-P-1353,DATACO,Porcelain crafts,Crafts,Apparel,461.48,CAT-037,False
+DC-P-1354,DATACO,DVDs,DVDs,Discs Shop,164.38,CAT-038,False
+DC-P-1355,DATACO,Lawn mower,Garden,Outdoors,532.58,CAT-060,False
+DC-P-1356,DATACO,First aid kit,Health and Beauty,Health and Beauty,293.04,CAT-069,False
+DC-P-1357,DATACO,Men's gala suit,Men's Clothing,Apparel,210.85,CAT-086,False
+DC-P-1358,DATACO,Rock music,Music,Discs Shop,260.65,CAT-089,False
+DC-P-1359,DATACO,Adult dog supplies,Pet Supplies,Pet Shop,84.4,CAT-097,False
+DC-P-1360,DATACO,Smart watch,Sporting Goods,Fitness,327.75,CAT-105,False
+DC-P-1361,DATACO,Toys,Toys,Fan Shop,11.54,CAT-112,False
+DC-P-1362,DATACO,Fighting video games,Video Games,Discs Shop,39.75,CAT-114,False
+DC-P-1363,DATACO,Summer dresses,Women's Clothing,Apparel,215.82,CAT-118,False
+DC-P-172,DATACO,Nike Women's Tempo Shorts,Cardio Equipment,Footwear,30.0,CAT-021,False
+DC-P-19,DATACO,Nike Men's Fingertrap Max Training Shoe,Soccer,Fitness,124.99,CAT-104,False
+DC-P-191,DATACO,Nike Men's Free 5.0+ Running Shoe,Cardio Equipment,Footwear,99.99,CAT-021,False
+DC-P-203,DATACO,GoPro HERO3+ Black Edition Camera,Strength Training,Footwear,399.99,CAT-108,False
+DC-P-208,DATACO,SOLE E35 Elliptical,Strength Training,Footwear,1999.99,CAT-108,False
+DC-P-216,DATACO,Yakima DoubleDown Ace Hitch Mount 4-Bike Rack,Strength Training,Footwear,189.0,CAT-108,False
+DC-P-226,DATACO,Bowflex SelectTech 1090 Dumbbells,Fitness Accessories,Footwear,599.99,CAT-051,False
+DC-P-235,DATACO,Under Armour Hustle Storm Medium Duffle Bag,Fitness Accessories,Footwear,34.99,CAT-051,False
+DC-P-24,DATACO,Elevation Training Mask 2.0,Soccer,Fitness,79.99,CAT-104,False
+DC-P-249,DATACO,Under Armour Women's Micro G Skulpt Running S,Boxing & MMA,Footwear,54.97,CAT-017,False
+DC-P-251,DATACO,Brooks Women's Ghost 6 Running Shoe,Boxing & MMA,Footwear,89.99,CAT-017,False
+DC-P-258,DATACO,Nike Women's Free 5.0 TR FIT PRT 4 Training S,Boxing & MMA,Footwear,94.99,CAT-017,False
+DC-P-273,DATACO,Under Armour Kids' Mercenary Slide,Electronics,Footwear,27.99,CAT-042,False
+DC-P-276,DATACO,Under Armour Women's Ignite Slide,Electronics,Footwear,31.99,CAT-042,False
+DC-P-278,DATACO,Under Armour Men's Compression EV SL Slide,Electronics,Footwear,44.99,CAT-042,False
+DC-P-282,DATACO,Under Armour Women's Ignite PIP VI Slide,Electronics,Footwear,31.99,CAT-042,False
+DC-P-295,DATACO,Fitbit The One Wireless Activity & Sleep Trac,Kids' Golf Clubs,Outdoors,99.95,CAT-080,False
+DC-P-303,DATACO,Garmin Forerunner 910XT GPS Watch,Kids' Golf Clubs,Outdoors,399.99,CAT-080,False
+DC-P-305,DATACO,Mio ALPHA Heart Rate Monitor/Sport Watch,Kids' Golf Clubs,Outdoors,199.0,CAT-080,False
+DC-P-306,DATACO,Polar FT4 Heart Rate Monitor,Kids' Golf Clubs,Outdoors,89.99,CAT-080,False
+DC-P-311,DATACO,Polar Loop Activity Tracker,Kids' Golf Clubs,Outdoors,109.95,CAT-080,False
+DC-P-35,DATACO,adidas Brazuca 2014 Official Match Ball,Baseball & Softball,Fitness,159.99,CAT-010,False
+DC-P-359,DATACO,Nike Men's Free TR 5.0 TB Training Shoe,As Seen on  TV!,Footwear,99.99,CAT-006,False
+DC-P-364,DATACO,Total Gym 1400,Cleats,Apparel,299.99,CAT-026,False
+DC-P-365,DATACO,Perfect Fitness Perfect Rip Deck,Cleats,Apparel,59.99,CAT-026,False
+DC-P-37,DATACO,adidas Kids' F5 Messi FG Soccer Cleat,Baseball & Softball,Fitness,34.99,CAT-010,False
+DC-P-403,DATACO,Nike Men's CJ Elite 2 TD Football Cleat,Men's Footwear,Apparel,129.99,CAT-087,False
+DC-P-44,DATACO,adidas Men's F10 Messi TRX FG Soccer Cleat,Baseball & Softball,Fitness,59.99,CAT-010,False
+DC-P-502,DATACO,Nike Men's Dri-FIT Victory Golf Polo,Women's Apparel,Golf,50.0,CAT-117,False
+DC-P-564,DATACO,Nike Men's Deutschland Weltmeister Winners Bl,Girls' Apparel,Golf,30.0,CAT-062,False
+DC-P-565,DATACO,adidas Youth Germany Black/Red Away Match Soc,Girls' Apparel,Golf,70.0,CAT-062,False
+DC-P-567,DATACO,adidas Men's Germany Black Crest Away Tee,Girls' Apparel,Golf,25.0,CAT-062,False
+DC-P-572,DATACO,TYR Boys' Team Digi Jammer,Girls' Apparel,Golf,39.99,CAT-062,False
+DC-P-58,DATACO,Diamondback Boys' Insight 24 Performance Hybr,Basketball,Fitness,299.99,CAT-011,False
+DC-P-60,DATACO,SOLE E25 Elliptical,Basketball,Fitness,999.99,CAT-011,False
+DC-P-607,DATACO,Garmin Approach S3 Golf GPS Watch,Trade-In,Outdoors,249.99,CAT-113,False
+DC-P-61,DATACO,Diamondback Girls' Clarity 24 Hybrid Bike 201,Basketball,Fitness,299.99,CAT-011,False
+DC-P-625,DATACO,Nike Men's Kobe IX Elite Low Basketball Shoe,Shop By Sport,Golf,199.99,CAT-100,False
+DC-P-627,DATACO,Under Armour Girls' Toddler Spine Surge Runni,Shop By Sport,Golf,39.99,CAT-100,False
+DC-P-642,DATACO,Columbia Men's PFG Anchor Tough T-Shirt,Shop By Sport,Golf,30.0,CAT-100,False
+DC-P-646,DATACO,Merrell Women's Grassbow Sport Hiking Shoe,Men's Golf Clubs,Outdoors,99.99,CAT-088,False
+DC-P-647,DATACO,Merrell Women's Siren Mid Waterproof Hiking B,Men's Golf Clubs,Outdoors,134.99,CAT-088,False
+DC-P-652,DATACO,Merrell Women's Grassbow Sport Waterproof Hik,Men's Golf Clubs,Outdoors,129.99,CAT-088,False
+DC-P-666,DATACO,Merrell Men's All Out Flash Trail Running Sho,Men's Golf Clubs,Outdoors,109.99,CAT-088,False
+DC-P-671,DATACO,Cleveland Golf Collegiate My Custom Wedge 588,Women's Golf Clubs,Outdoors,209.99,CAT-119,False
+DC-P-677,DATACO,TaylorMade White Smoke IN-12 Putter,Women's Golf Clubs,Outdoors,99.99,CAT-119,False
+DC-P-691,DATACO,MDGolf Pittsburgh Penguins Putter,Women's Golf Clubs,Outdoors,79.99,CAT-119,False
+DC-P-703,DATACO,Top Flite Women's 2014 XL Hybrid,Golf Apparel,Outdoors,19.99,CAT-063,False
+DC-P-705,DATACO,Cleveland Golf Women's 588 RTX CB Satin Chrom,Golf Apparel,Outdoors,119.99,CAT-063,False
+DC-P-715,DATACO,TaylorMade Women's RBZ SL Rescue,Golf Apparel,Outdoors,129.99,CAT-063,False
+DC-P-724,DATACO,LIJA Women's Mid-Length Panel Golf Shorts,Golf Shoes,Outdoors,100.0,CAT-067,False
+DC-P-725,DATACO,LIJA Women's Button Golf Dress,Golf Shoes,Outdoors,108.0,CAT-067,False
+DC-P-728,DATACO,LIJA Women's Eyelet Sleeveless Golf Polo,Golf Shoes,Outdoors,65.0,CAT-067,False
+DC-P-730,DATACO,LIJA Women's Argyle Golf Polo,Golf Shoes,Outdoors,80.0,CAT-067,False
+DC-P-743,DATACO,Ogio Race Golf Shoes,Golf Bags & Carts,Outdoors,169.99,CAT-064,False
+DC-P-768,DATACO,Titleist Club Glove Travel Cover,Golf Gloves,Outdoors,299.99,CAT-066,False
+DC-P-771,DATACO,Clicgear Rovic Cooler Bag,Golf Gloves,Outdoors,39.99,CAT-066,False
+DC-P-773,DATACO,Titleist Small Wheeled Travel Cover,Golf Gloves,Outdoors,249.99,CAT-066,False
+DC-P-775,DATACO,Clicgear 8.0 Shoe Brush,Golf Gloves,Outdoors,9.99,CAT-066,False
+DC-P-777,DATACO,Bag Boy M330 Push Cart,Golf Gloves,Outdoors,79.99,CAT-066,False
+DC-P-778,DATACO,Bag Boy Beverage Holder,Golf Gloves,Outdoors,24.99,CAT-066,False
+DC-P-78,DATACO,Nike Kids' Grade School KD VI Basketball Shoe,Lacrosse,Fitness,99.99,CAT-083,False
+DC-P-786,DATACO,TaylorMade 2014 Purelite Stand Bag,Golf Gloves,Outdoors,179.99,CAT-066,False
+DC-P-792,DATACO,Hirzl Men's Hybrid Golf Glove,Golf Balls,Outdoors,14.99,CAT-065,False
+DC-P-793,DATACO,Hirzl Women's Hybrid Golf Glove,Golf Balls,Outdoors,14.99,CAT-065,False
+DC-P-797,DATACO,Hirzl Women's Soffft Flex Golf Glove,Golf Balls,Outdoors,17.99,CAT-065,False
+DC-P-804,DATACO,Glove It Women's Imperial Golf Glove,Golf Balls,Outdoors,19.99,CAT-065,False
+DC-P-810,DATACO,Glove It Women's Mod Oval Golf Glove,Golf Balls,Outdoors,19.99,CAT-065,False
+DC-P-818,DATACO,Titleist Pro V1x Golf Balls,Electronics,Outdoors,47.99,CAT-042,False
+DC-P-821,DATACO,Titleist Pro V1 High Numbers Personalized Gol,Electronics,Outdoors,51.99,CAT-042,False
+DC-P-822,DATACO,Titleist Pro V1x High Numbers Golf Balls,Electronics,Outdoors,47.99,CAT-042,False
+DC-P-823,DATACO,Titleist Pro V1x High Numbers Personalized Go,Electronics,Outdoors,51.99,CAT-042,False
+DC-P-825,DATACO,Bridgestone e6 Straight Distance NFL Tennesse,Electronics,Outdoors,31.99,CAT-042,False
+DC-P-828,DATACO,Bridgestone e6 Straight Distance NFL San Dieg,Electronics,Outdoors,31.99,CAT-042,False
+DC-P-835,DATACO,Bridgestone e6 Straight Distance NFL Carolina,Electronics,Outdoors,31.99,CAT-042,False
+DC-P-845,DATACO,Garmin Approach S4 Golf GPS Watch,Kids' Golf Clubs,Outdoors,299.99,CAT-080,False
+DC-P-858,DATACO,GolfBuddy VT3 GPS Watch,Kids' Golf Clubs,Outdoors,199.99,CAT-080,False
+DC-P-860,DATACO,Bushnell Pro X7 Jolt Slope Rangefinder,Kids' Golf Clubs,Outdoors,599.99,CAT-080,False
+DC-P-885,DATACO,Team Golf St. Louis Cardinals Putter Grip,Accessories,Outdoors,24.99,CAT-001,False
+DC-P-886,DATACO,Team Golf San Francisco Giants Putter Grip,Accessories,Outdoors,24.99,CAT-001,False
+DC-P-893,DATACO,Team Golf Pittsburgh Steelers Putter Grip,Accessories,Outdoors,24.99,CAT-001,False
+DC-P-897,DATACO,Team Golf New England Patriots Putter Grip,Accessories,Outdoors,24.99,CAT-001,False
+DC-P-905,DATACO,Team Golf Texas Longhorns Putter Grip,Accessories,Outdoors,24.99,CAT-001,False
+DC-P-906,DATACO,Team Golf Tennessee Volunteers Putter Grip,Accessories,Outdoors,24.99,CAT-001,False
+DC-P-917,DATACO,Glove It Women's Mod Oval 3-Zip Carry All Gol,Trade-In,Outdoors,21.99,CAT-113,False
+DC-P-924,DATACO,Glove It Urban Brick Golf Towel,Trade-In,Outdoors,15.99,CAT-113,False
+DC-P-926,DATACO,Glove It Imperial Golf Towel,Trade-In,Outdoors,15.99,CAT-113,False
+DC-P-93,DATACO,Under Armour Men's Tech II T-Shirt,Lacrosse,Fitness,24.99,CAT-083,False
+DC-P-957,DATACO,Diamondback Women's Serene Classic Comfort Bi,Camping & Hiking,Fan Shop,299.98,CAT-020,False
+DC-P-977,DATACO,ENO Atlas Hammock Straps,Hunting & Shooting,Fan Shop,29.99,CAT-077,False
+DC-P-981,DATACO,The North Face Women's Recon Backpack,Hunting & Shooting,Fan Shop,99.0,CAT-077,False
+DC-P-982,DATACO,insta-bed Neverflat Air Mattress,Hunting & Shooting,Fan Shop,149.99,CAT-077,False
+OL-P-00066f42aeeb9f3007548bb9d3f33c38,OLIST,Perfumery 00066f,Perfumery,E-Commerce Marketplace,29.04,CAT-095,False
+OL-P-00088930e925c41fd95ebfe695fd2655,OLIST,Auto 000889,Auto,E-Commerce Marketplace,37.11,CAT-008,False
+OL-P-0009406fd7479715e4bef61dd91f2462,OLIST,Bed Bath Table 000940,Bed Bath Table,E-Commerce Marketplace,65.43,CAT-012,False
+OL-P-000b8f95fcb9e0096488278317764d19,OLIST,Housewares 000b8f,Housewares,E-Commerce Marketplace,16.83,CAT-076,False
+OL-P-000d9be29b5207b54e86aa1b1ac54872,OLIST,Watches Gifts 000d9b,Watches Gifts,E-Commerce Marketplace,56.85,CAT-115,False
+OL-P-0011c512eb256aa0dbbb544d8dffcf6e,OLIST,Auto 0011c5,Auto,E-Commerce Marketplace,14.86,CAT-008,False
+OL-P-00126f27c813603687e6ce486d909d01,OLIST,Cool Stuff 00126f,Cool Stuff,E-Commerce Marketplace,71.14,CAT-034,False
+OL-P-001795ec6f1b187d37335e1c4704762e,OLIST,Consoles Games 001795,Consoles Games,E-Commerce Marketplace,11.11,CAT-029,False
+OL-P-001b237c0e9bb435f2e54071129237e9,OLIST,Bed Bath Table 001b23,Bed Bath Table,E-Commerce Marketplace,22.54,CAT-012,False
+OL-P-001b72dfd63e9833e8c02742adf472e3,OLIST,Furniture Decor 001b72,Furniture Decor,E-Commerce Marketplace,10.0,CAT-057,False
+OL-P-001c5d71ac6ad696d22315953758fa04,OLIST,Bed Bath Table 001c5d,Bed Bath Table,E-Commerce Marketplace,22.83,CAT-012,False
+OL-P-00210e41887c2a8ef9f791ebc780cc36,OLIST,Health Beauty 00210e,Health Beauty,E-Commerce Marketplace,9.42,CAT-068,False
+OL-P-002159fe700ed3521f46cfcf6e941c76,OLIST,Fashion Shoes 002159,Fashion Shoes,E-Commerce Marketplace,57.05,CAT-047,False
+OL-P-0021a87d4997a48b6cef1665602be0f5,OLIST,Computers Accessories 0021a8,Computers Accessories,E-Commerce Marketplace,8.29,CAT-028,False
+OL-P-00250175f79f584c14ab5cecd80553cd,OLIST,Housewares 002501,Housewares,E-Commerce Marketplace,22.85,CAT-076,False
+OL-P-002552c0663708129c0019cc97552d7d,OLIST,Cool Stuff 002552,Cool Stuff,E-Commerce Marketplace,30.86,CAT-034,False
+OL-P-002959d7a0b0990fe2d69988affcbc80,OLIST,Furniture Decor 002959,Furniture Decor,E-Commerce Marketplace,37.11,CAT-057,False
+OL-P-002af88741ba70c7b5cf4e4a0ad7ef85,OLIST,Cool Stuff 002af8,Cool Stuff,E-Commerce Marketplace,11.14,CAT-034,False
+OL-P-002c6dab60557c48cfd6c2222ef7fd76,OLIST,Toys 002c6d,Toys,E-Commerce Marketplace,22.83,CAT-112,False
+OL-P-002d4ea7c04739c130bb74d7e7cd1694,OLIST,Pet Shop 002d4e,Pet Shop,E-Commerce Marketplace,12.29,CAT-096,False
+OL-P-002ec297b1b00fb9dde7ee6ac24b6771,OLIST,Housewares 002ec2,Housewares,E-Commerce Marketplace,4.57,CAT-076,False
+OL-P-0030026a6ddb3b2d1d4bc225b4b4c4da,OLIST,Sports Leisure 003002,Sports Leisure,E-Commerce Marketplace,11.4,CAT-106,False
+OL-P-0030e635639c898b323826589761cf23,OLIST,Garden Tools 0030e6,Garden Tools,E-Commerce Marketplace,43.71,CAT-061,False
+OL-P-003128f981470c3e5a2e7445e4a771cd,OLIST,Sports Leisure 003128,Sports Leisure,E-Commerce Marketplace,28.56,CAT-106,False
+OL-P-0036bb031e69d915cd384d1b3838b5d3,OLIST,Garden Tools 0036bb,Garden Tools,E-Commerce Marketplace,10.28,CAT-061,False
+OL-P-003938452c98ff9ab28e9e7b4bfe97ab,OLIST,Furniture Living Room 003938,Furniture Living Room,E-Commerce Marketplace,51.4,CAT-058,False
+OL-P-003962cb74a8b43cf1034fed541a76f0,OLIST,Luggage Accessories 003962,Luggage Accessories,E-Commerce Marketplace,27.11,CAT-084,False
+OL-P-003a31970fea14fffe92ac856b8a9b97,OLIST,Home Construction 003a31,Home Construction,E-Commerce Marketplace,63.43,CAT-075,False
+OL-P-003c0b8f6580c850bd2e32044d2ac307,OLIST,Kitchen Dining Laundry Garden Furniture 003c0b,Kitchen Dining Laundry Garden Furniture,E-Commerce Marketplace,128.28,CAT-081,False
+OL-P-003dbcabcf8e3231de657c7d9f9a5eba,OLIST,Sports Leisure 003dbc,Sports Leisure,E-Commerce Marketplace,10.29,CAT-106,False
+OL-P-004154251837f6ac124ad4374b3a8148,OLIST,Furniture Decor 004154,Furniture Decor,E-Commerce Marketplace,4.26,CAT-057,False
+OL-P-0042f1a9a7e0edd1400c6cd0fda065f8,OLIST,Health Beauty 0042f1,Health Beauty,E-Commerce Marketplace,11.4,CAT-068,False
+OL-P-0043c62d00db47eff6a6bc4cf6bfaeda,OLIST,Sports Leisure 0043c6,Sports Leisure,E-Commerce Marketplace,150.85,CAT-106,False
+OL-P-0043d1a25ef08fb6f41b8fa6f91742ab,OLIST,Construction Tools Construction 0043d1,Construction Tools Construction,E-Commerce Marketplace,111.42,CAT-030,False
+OL-P-0044d70d4e53450c0fbb8255446a797b,OLIST,Sports Leisure 0044d7,Sports Leisure,E-Commerce Marketplace,5.5,CAT-106,False
+OL-P-004552d98c5d3653af8b4dbe8def0048,OLIST,Furniture Decor 004552,Furniture Decor,E-Commerce Marketplace,99.97,CAT-057,False
+OL-P-004636c889c7c3dad6631f136b7fa082,OLIST,Housewares 004636,Housewares,E-Commerce Marketplace,14.0,CAT-076,False
+OL-P-004ffcbfa5aac82212a95bc972ea8a85,OLIST,Furniture Bedroom 004ffc,Furniture Bedroom,E-Commerce Marketplace,65.43,CAT-056,False
+OL-P-005030ef108f58b46b78116f754d8d38,OLIST,Perfumery 005030,Perfumery,E-Commerce Marketplace,4.0,CAT-095,False
+OL-P-005c6b24cc96dca3e2c01e824401030e,OLIST,Fashion Male Clothing 005c6b,Fashion Male Clothing,E-Commerce Marketplace,12.43,CAT-046,False
+OL-P-0060b415594c5e1200324ef1a18493c4,OLIST,Sports Leisure 0060b4,Sports Leisure,E-Commerce Marketplace,20.0,CAT-106,False
+OL-P-00636f9286f69c9f1bdabe76e670fb50,OLIST,Furniture Decor 00636f,Furniture Decor,E-Commerce Marketplace,7.97,CAT-057,False
+OL-P-006508eabcc19ae52ed87323124ad0e9,OLIST,Construction Tools Safety 006508,Construction Tools Safety,E-Commerce Marketplace,9.97,CAT-032,False
+OL-P-006619bbed68b000c8ba3f8725d5409e,OLIST,Health Beauty 006619,Health Beauty,E-Commerce Marketplace,19.57,CAT-068,False
+OL-P-0067f97995b0c3a86739734dc87ee6b6,OLIST,Fashion Bags Accessories 0067f9,Fashion Bags Accessories,E-Commerce Marketplace,22.57,CAT-044,False
+OL-P-006baa9a5b8f95895f15273a35bc2664,OLIST,Sports Leisure 006baa,Sports Leisure,E-Commerce Marketplace,28.54,CAT-106,False
+OL-P-006c67546bfe73c33b83f6bd1ad58c36,OLIST,Auto 006c67,Auto,E-Commerce Marketplace,17.11,CAT-008,False
+OL-P-00716e5593e8eea55dbe7a29b72a70bc,OLIST,Diapers And Hygiene 00716e,Diapers And Hygiene,E-Commerce Marketplace,10.57,CAT-039,False
+OL-P-00738f5a17ec4450e88915357b085c1e,OLIST,Toys 00738f,Toys,E-Commerce Marketplace,6.83,CAT-112,False
+OL-P-0075c14603d80515e20908c156ceb47b,OLIST,Sports Leisure 0075c1,Sports Leisure,E-Commerce Marketplace,14.26,CAT-106,False
+OL-P-007c63ae4b346920756b5adcad8095de,OLIST,Housewares 007c63,Housewares,E-Commerce Marketplace,22.85,CAT-076,False
+OL-P-0081787b18cce4acc2d1adec4520d7ba,OLIST,Construction Tools Safety 008178,Construction Tools Safety,E-Commerce Marketplace,149.11,CAT-032,False
+OL-P-0082684bb4a60a862baaf7a60a5845ed,OLIST,Other 008268,Other,E-Commerce Marketplace,11.4,CAT-092,False
+OL-P-0085dddda27567189f1dfd1eda7c286e,OLIST,Bed Bath Table 0085dd,Bed Bath Table,E-Commerce Marketplace,51.37,CAT-012,False
+OL-P-008686d56f4c85b987a4c24a286834c1,OLIST,Bed Bath Table 008686,Bed Bath Table,E-Commerce Marketplace,59.14,CAT-012,False
+OL-P-00878d953636afec00d3e85d55a12e7f,OLIST,Health Beauty 00878d,Health Beauty,E-Commerce Marketplace,28.57,CAT-068,False
+OL-P-008b0ec3de3638637099f97add750136,OLIST,Health Beauty 008b0e,Health Beauty,E-Commerce Marketplace,19.85,CAT-068,False
+OL-P-008b51e6be49ee039854b5e35c331b02,OLIST,Watches Gifts 008b51,Watches Gifts,E-Commerce Marketplace,77.4,CAT-115,False
+OL-P-008cff0e5792219fae03e570f980b330,OLIST,Sports Leisure 008cff,Sports Leisure,E-Commerce Marketplace,38.57,CAT-106,False
+OL-P-00905d58c87afcbce21420b3712cacaa,OLIST,Bed Bath Table 00905d,Bed Bath Table,E-Commerce Marketplace,45.68,CAT-012,False
+OL-P-00917855135d67fb060dcd81863166a4,OLIST,Computers Accessories 009178,Computers Accessories,E-Commerce Marketplace,11.4,CAT-028,False
+OL-P-0091d85023824de2d33252310c952307,OLIST,Housewares 0091d8,Housewares,E-Commerce Marketplace,42.66,CAT-076,False
+OL-P-00929aaa7751a77220db9caa1ae6d3ab,OLIST,Housewares 00929a,Housewares,E-Commerce Marketplace,8.54,CAT-076,False
+OL-P-0092a9e1c8a471753ed7ffa7eef5086e,OLIST,Health Beauty 0092a9,Health Beauty,E-Commerce Marketplace,12.83,CAT-068,False
+OL-P-00989337a1916a0055eedd1fdb35eb53,OLIST,Furniture Decor 009893,Furniture Decor,E-Commerce Marketplace,5.36,CAT-057,False
+OL-P-009af1277432f1a05742df69cdf72d1e,OLIST,Toys 009af1,Toys,E-Commerce Marketplace,17.11,CAT-112,False
+OL-P-009c09f439988bc06a93d6b8186dce73,OLIST,Perfumery 009c09,Perfumery,E-Commerce Marketplace,37.83,CAT-095,False
+OL-P-009df2b0bc078648fc4f5898de8cabff,OLIST,Auto 009df2,Auto,E-Commerce Marketplace,271.39,CAT-008,False
+OL-P-00a0db09dc7c94d512ec51900141ed69,OLIST,Computers Accessories 00a0db,Computers Accessories,E-Commerce Marketplace,14.28,CAT-028,False
+OL-P-00a8c742ae1da97e9064205459977e6c,OLIST,Computers Accessories 00a8c7,Computers Accessories,E-Commerce Marketplace,4.28,CAT-028,False
+OL-P-00a985c524adbb97a4211e4ce17aabec,OLIST,Telephony 00a985,Telephony,E-Commerce Marketplace,7.14,CAT-110,False
+OL-P-00aa70fd749f3b9ce8ca4bc914a9e7b1,OLIST,Furniture Decor 00aa70,Furniture Decor,E-Commerce Marketplace,2.49,CAT-057,False
+OL-P-00ab8a8b9fe219511dc3f178c6d79698,OLIST,Other 00ab8a,Other,E-Commerce Marketplace,25.71,CAT-092,False
+OL-P-00ae7076313576f94d9107599d79a978,OLIST,Sports Leisure 00ae70,Sports Leisure,E-Commerce Marketplace,25.68,CAT-106,False
+OL-P-00b264091d1c8df03976c3f3b176b35c,OLIST,Auto 00b264,Auto,E-Commerce Marketplace,36.86,CAT-008,False
+OL-P-00b4155166f994ba9da3cf001eb80505,OLIST,Housewares 00b415,Housewares,E-Commerce Marketplace,26.86,CAT-076,False
+OL-P-00b782074a5ec523bf31951b4935d572,OLIST,Telephony 00b782,Telephony,E-Commerce Marketplace,18.86,CAT-110,False
+OL-P-00ba6d766f0b1d7b78a5ce3e1e033263,OLIST,Housewares 00ba6d,Housewares,E-Commerce Marketplace,13.57,CAT-076,False
+OL-P-00baba5b58e274d0332a0c8a0a66f877,OLIST,Perfumery 00baba,Perfumery,E-Commerce Marketplace,13.69,CAT-095,False
+OL-P-00bb62ea3729537a687c3fddcd123662,OLIST,Auto 00bb62,Auto,E-Commerce Marketplace,76.82,CAT-008,False
+OL-P-00bc6e6d4ceb98ec7ed058b0a243a8b9,OLIST,Christmas Supplies 00bc6e,Christmas Supplies,E-Commerce Marketplace,4.73,CAT-024,False
+OL-P-00be617b58175bf207fd35910d5097a4,OLIST,Bed Bath Table 00be61,Bed Bath Table,E-Commerce Marketplace,13.97,CAT-012,False
+OL-P-00c1e6d55fe174bfbb179257255e49bb,OLIST,Cool Stuff 00c1e6,Cool Stuff,E-Commerce Marketplace,41.9,CAT-034,False
+OL-P-00c3e35b00dd00ab864d4a94c1b97e66,OLIST,Perfumery 00c3e3,Perfumery,E-Commerce Marketplace,28.57,CAT-095,False
+OL-P-00c407e056c74eb8040a1233ca6da16f,OLIST,Stationery 00c407,Stationery,E-Commerce Marketplace,24.26,CAT-107,False
+OL-P-00c744ca2f3b0e76ce227b146095d3f9,OLIST,Toys 00c744,Toys,E-Commerce Marketplace,9.69,CAT-112,False
+OL-P-00c794371af4dc7c5b6ba3ef913556bb,OLIST,Fixed Telephony 00c794,Fixed Telephony,E-Commerce Marketplace,3.11,CAT-052,False
+OL-P-00cc15e0cef551848c797ab75ba904b1,OLIST,Watches Gifts 00cc15,Watches Gifts,E-Commerce Marketplace,214.27,CAT-115,False
+OL-P-00cf06147ed4880ec5fbba2adbb20e1d,OLIST,Books General Interest 00cf06,Books General Interest,E-Commerce Marketplace,6.0,CAT-014,False
+OL-P-00d2add85b1f5aba6bb3d5d977314e25,OLIST,Home Construction 00d2ad,Home Construction,E-Commerce Marketplace,100.295,CAT-075,False
+OL-P-00d2fa6f2a87633084c8e0400d41a65a,OLIST,Bed Bath Table 00d2fa,Bed Bath Table,E-Commerce Marketplace,32.54,CAT-012,False
+OL-P-00d363b8c14bb9a6c73febc4c42acf47,OLIST,Consoles Games 00d363,Consoles Games,E-Commerce Marketplace,5.69,CAT-029,False
+OL-P-00d51a45854ebce28acda79f414388ee,OLIST,Housewares 00d51a,Housewares,E-Commerce Marketplace,9.11,CAT-076,False
+OL-P-00d62b338366db4c4aec8547ea8f928e,OLIST,Other 00d62b,Other,E-Commerce Marketplace,8.54,CAT-092,False
+OL-P-00d62d0388b0786d730a1aaed91c0ae0,OLIST,Furniture Decor 00d62d,Furniture Decor,E-Commerce Marketplace,3.97,CAT-057,False
+OL-P-00d93a09990b319a7c946ed7a8c67656,OLIST,Furniture Decor 00d93a,Furniture Decor,E-Commerce Marketplace,48.54,CAT-057,False
+OL-P-00dc8a1b2de45a7fca5921544e5f351d,OLIST,Computers Accessories 00dc8a,Computers Accessories,E-Commerce Marketplace,24.0,CAT-028,False
+OL-P-00ddaddbe03b7103d80daee96892363f,OLIST,Telephony 00ddad,Telephony,E-Commerce Marketplace,7.71,CAT-110,False
+OL-P-00de606a5dda99c2499f94ef18282977,OLIST,Auto 00de60,Auto,E-Commerce Marketplace,33.94,CAT-008,False
+OL-P-00de7f393d962717eeeb2d7131a40dba,OLIST,Telephony 00de7f,Telephony,E-Commerce Marketplace,27.97,CAT-110,False
+OL-P-00df6fc5f33cc3f7ceec4ec6337d9cd7,OLIST,Watches Gifts 00df6f,Watches Gifts,E-Commerce Marketplace,285.7,CAT-115,False
+OL-P-00e040fed5fb843e28740181ddca3521,OLIST,Telephony 00e040,Telephony,E-Commerce Marketplace,6.28,CAT-110,False
+OL-P-00e2784f846618842151d40ec730ece0,OLIST,Furniture Decor 00e278,Furniture Decor,E-Commerce Marketplace,31.4,CAT-057,False
+OL-P-00e32638060f6356e6f00749dc466b5c,OLIST,Sports Leisure 00e326,Sports Leisure,E-Commerce Marketplace,28.28,CAT-106,False
+OL-P-00e41fb1706dc56cc3bbdd2c1d6df362,OLIST,Furniture Decor 00e41f,Furniture Decor,E-Commerce Marketplace,7.11,CAT-057,False
+OL-P-00e437f5e55fc5a62e4ef2f84f41b5fb,OLIST,Furniture Decor 00e437,Furniture Decor,E-Commerce Marketplace,2.83,CAT-057,False
+OL-P-00e4ded51458037ecda216453eb79d3c,OLIST,Computers Accessories 00e4de,Computers Accessories,E-Commerce Marketplace,37.14,CAT-028,False
+OL-P-00e62bcf9337ca4c5d5b4c5c8188f8d2,OLIST,Health Beauty 00e62b,Health Beauty,E-Commerce Marketplace,59.62,CAT-068,False
+OL-P-00e928700d549c4173b1bf631ca30abf,OLIST,Sports Leisure 00e928,Sports Leisure,E-Commerce Marketplace,15.97,CAT-106,False
+OL-P-00efb9a8ce0cf3b2f37892ab003edc10,OLIST,Sports Leisure 00efb9,Sports Leisure,E-Commerce Marketplace,82.82,CAT-106,False
+OL-P-00f179926ae5965cd6ff548d765d8a61,OLIST,Computers Accessories 00f179,Computers Accessories,E-Commerce Marketplace,4.54,CAT-028,False
+OL-P-00f2fa1c4397392f20e5627e3220accd,OLIST,Housewares 00f2fa,Housewares,E-Commerce Marketplace,28.57,CAT-076,False
+OL-P-00f42e56821b1779fbf397fe72639054,OLIST,Furniture Decor 00f42e,Furniture Decor,E-Commerce Marketplace,28.57,CAT-057,False
+OL-P-00f8c37377b038c9c791128d2f928111,OLIST,Electronics 00f8c3,Electronics,E-Commerce Marketplace,5.83,CAT-042,False
+OL-P-00faa46f36261af8bbf3a4d37fa4841b,OLIST,Fashion Bags Accessories 00faa4,Fashion Bags Accessories,E-Commerce Marketplace,77.14,CAT-044,False
+OL-P-00fd6afd95fe066db8433832180a5369,OLIST,Telephony 00fd6a,Telephony,E-Commerce Marketplace,429.39,CAT-110,False
+OL-P-00fefaf41156bb4b0d850fb27da97897,OLIST,Sports Leisure 00fefa,Sports Leisure,E-Commerce Marketplace,3.85,CAT-106,False
+OL-P-00ffe57f0110d73fd84d162252b2c784,OLIST,Housewares 00ffe5,Housewares,E-Commerce Marketplace,51.42,CAT-076,False
+OL-P-0103208eb1ea5a1a7359c0251a65e37a,OLIST,Toys 010320,Toys,E-Commerce Marketplace,217.1,CAT-112,False
+OL-P-0103863bf3441460142ec23c74388e4c,OLIST,Other 010386,Other,E-Commerce Marketplace,7.8,CAT-092,False
+OL-P-0105b5323d24fc655f73052694dbbb3a,OLIST,Pc Gamer 0105b5,Pc Gamer,E-Commerce Marketplace,37.14,CAT-094,False
+OL-P-01078a94cb29913dfda1a962fd4e3400,OLIST,Toys 01078a,Toys,E-Commerce Marketplace,21.4,CAT-112,False
+OL-P-01084e8138d03dc691daa19aa6c12471,OLIST,Furniture Decor 01084e,Furniture Decor,E-Commerce Marketplace,12.83,CAT-057,False
+OL-P-010951987d78f9d52fbf50a43b690ba1,OLIST,Computers Accessories 010951,Computers Accessories,E-Commerce Marketplace,50.83,CAT-028,False
+OL-P-010a3a47c14f1295796c08419f32cef6,OLIST,Telephony 010a3a,Telephony,E-Commerce Marketplace,2.85,CAT-110,False
+OL-P-010c38887e6a41a5acfea2687515b254,OLIST,Furniture Decor 010c38,Furniture Decor,E-Commerce Marketplace,17.11,CAT-057,False
+OL-P-010c79af51e82f60de174b6da6060c0a,OLIST,Toys 010c79,Toys,E-Commerce Marketplace,25.11,CAT-112,False
+OL-P-010c988805cc0a13b9ba455ffc6c8510,OLIST,Stationery 010c98,Stationery,E-Commerce Marketplace,42.57,CAT-107,False
+OL-P-010f24a605e8431fc68562e597f80d63,OLIST,Computers Accessories 010f24,Computers Accessories,E-Commerce Marketplace,7.11,CAT-028,False
+OL-P-0110573bc9195aa810a4384f189f48f5,OLIST,Furniture Decor 011057,Furniture Decor,E-Commerce Marketplace,34.28,CAT-057,False
+OL-P-0110986ff84d644fee920efb18577292,OLIST,Auto 011098,Auto,E-Commerce Marketplace,17.11,CAT-008,False
+OL-P-0111ab6fb41da433e0f17d3f4ec2c8f5,OLIST,Toys 0111ab,Toys,E-Commerce Marketplace,10.0,CAT-112,False
+OL-P-0112c32bab2fb9a2147b92cdd5f1d3e7,OLIST,Cool Stuff 0112c3,Cool Stuff,E-Commerce Marketplace,18.57,CAT-034,False
+OL-P-011377a7487fef47fc9e73fa5f7322a6,OLIST,Baby 011377,Baby,E-Commerce Marketplace,14.0,CAT-009,False
+OL-P-0116f3b947377cccf0135f8071b54d74,OLIST,Sports Leisure 0116f3,Sports Leisure,E-Commerce Marketplace,28.54,CAT-106,False
+OL-P-01175f0c6182b4410c669417d7e8268f,OLIST,Toys 01175f,Toys,E-Commerce Marketplace,10.03,CAT-112,False
+OL-P-011967a30ceeaa86acb72e79664544ad,OLIST,Sports Leisure 011967,Sports Leisure,E-Commerce Marketplace,28.54,CAT-106,False
+OL-P-011ae9863bd5b15e528a16dd8ceb4772,OLIST,Toys 011ae9,Toys,E-Commerce Marketplace,185.68,CAT-112,False
+OL-P-011bb8a6af5178b33871a83c4f297d32,OLIST,Computers Accessories 011bb8,Computers Accessories,E-Commerce Marketplace,9.02,CAT-028,False
+OL-P-011be89e68e286ac07f51c22ecbb04aa,OLIST,Sports Leisure 011be8,Sports Leisure,E-Commerce Marketplace,19.97,CAT-106,False
+OL-P-011c2759ca1a29c74ecd8bfa48d0ac14,OLIST,Housewares 011c27,Housewares,E-Commerce Marketplace,6.54,CAT-076,False
+OL-P-01217a683550744160a91eaa46a92305,OLIST,Perfumery 01217a,Perfumery,E-Commerce Marketplace,15.97,CAT-095,False
+OL-P-0124d1581f26143e988b8e1a4b7adab7,OLIST,Housewares 0124d1,Housewares,E-Commerce Marketplace,6.94,CAT-076,False
+OL-P-0127db1f4effcf8f5b88d80588bc5624,OLIST,Watches Gifts 0127db,Watches Gifts,E-Commerce Marketplace,14.0,CAT-115,False
+OL-P-0129d1e9b29d3fe6833cc922374cd252,OLIST,Consoles Games 0129d1,Consoles Games,E-Commerce Marketplace,3.43,CAT-029,False
+OL-P-012dd0e1c1f14325ee35f06748329355,OLIST,Health Beauty 012dd0,Health Beauty,E-Commerce Marketplace,85.45,CAT-068,False
+OL-P-0130c4375ccbe30dbfa676abd076a056,OLIST,Housewares 0130c4,Housewares,E-Commerce Marketplace,24.26,CAT-076,False
+OL-P-013298e0648d412de0d65690045493bc,OLIST,Perfumery 013298,Perfumery,E-Commerce Marketplace,14.26,CAT-095,False
+OL-P-0134eb6b933b7ebc0f9e24ae5abefaa0,OLIST,Home Appliances 0134eb,Home Appliances,E-Commerce Marketplace,11.57,CAT-071,False
+OL-P-0135900191d4383219257d6fde585ccf,OLIST,Pet Shop 013590,Pet Shop,E-Commerce Marketplace,45.42,CAT-096,False
+OL-P-01365901d8f2247976a7e5d4c98c52c0,OLIST,Watches Gifts 013659,Watches Gifts,E-Commerce Marketplace,8.29,CAT-115,False
+OL-P-0138b665025e0b24bfa6206d97b0f117,OLIST,Furniture Decor 0138b6,Furniture Decor,E-Commerce Marketplace,48.54,CAT-057,False
+OL-P-013b5dd7d319685753e2c12292975615,OLIST,Kitchen Dining Laundry Garden Furniture 013b5d,Kitchen Dining Laundry Garden Furniture,E-Commerce Marketplace,75.99,CAT-081,False
+OL-P-013c4b7963865454407e0c79047636c3,OLIST,Sports Leisure 013c4b,Sports Leisure,E-Commerce Marketplace,15.06,CAT-106,False
+OL-P-013cc658e88b36989b48b2bd5f7add59,OLIST,Sports Leisure 013cc6,Sports Leisure,E-Commerce Marketplace,34.14,CAT-106,False
+OL-P-013e6676e0e3529e5909ff54370daddf,OLIST,Computers Accessories 013e66,Computers Accessories,E-Commerce Marketplace,85.68,CAT-028,False
+OL-P-013ee64977aaa6b2b25475095162e0e9,OLIST,Bed Bath Table 013ee6,Bed Bath Table,E-Commerce Marketplace,20.0,CAT-012,False
+OL-P-013fef6ee8c8f3ff998e8f0a950a0495,OLIST,Housewares 013fef,Housewares,E-Commerce Marketplace,3.86,CAT-076,False
+OL-P-0141015d2469c1c5f9d7d377d1cdb44a,OLIST,Furniture Living Room 014101,Furniture Living Room,E-Commerce Marketplace,39.71,CAT-058,False
+OL-P-0141f5b2fc5389a8b247ae23b58482ef,OLIST,Watches Gifts 0141f5,Watches Gifts,E-Commerce Marketplace,56.85,CAT-115,False
+OL-P-01422266d7a3131403364787ef9dab11,OLIST,Cool Stuff 014222,Cool Stuff,E-Commerce Marketplace,9.69,CAT-034,False
+OL-P-0142fd5bd2e0923cf2dbc73d471dda34,OLIST,Fashion Shoes 0142fd,Fashion Shoes,E-Commerce Marketplace,21.4,CAT-047,False
+OL-P-014a8a503291921f7b004a5215bb3c36,OLIST,Baby 014a8a,Baby,E-Commerce Marketplace,10.54,CAT-009,False
+OL-P-014d94f219fbff1166b9cf700eee36b2,OLIST,Watches Gifts 014d94,Watches Gifts,E-Commerce Marketplace,57.11,CAT-115,False
+OL-P-014fcf6bd5cd4c7ee29fb3bb618c445e,OLIST,Other 014fcf,Other,E-Commerce Marketplace,199.99,CAT-092,False
+OL-P-01503fbd89d42654631476b292b8bc8c,OLIST,Sports Leisure 01503f,Sports Leisure,E-Commerce Marketplace,25.71,CAT-106,False
+OL-P-0152cb427657428c06633fce6d721da4,OLIST,Food 0152cb,Food,E-Commerce Marketplace,48.54,CAT-054,False
+OL-P-0152f69b6cf919bcdaf117aa8c43e5a2,OLIST,Bed Bath Table 0152f6,Bed Bath Table,E-Commerce Marketplace,3.97,CAT-012,False
+OL-P-01545847403c0f1e69d76654d66be35c,OLIST,Pet Shop 015458,Pet Shop,E-Commerce Marketplace,11.4,CAT-096,False
+OL-P-015527ec9502daa03dfd0e22ef1d1288,OLIST,Housewares 015527,Housewares,E-Commerce Marketplace,7.43,CAT-076,False
+OL-P-01586bfbe1d5449887f1cac4ad1fbd02,OLIST,Fixed Telephony 01586b,Fixed Telephony,E-Commerce Marketplace,4.21,CAT-052,False
+OL-P-01593b27eef404f592e6a3f1174493bf,OLIST,Cool Stuff 01593b,Cool Stuff,E-Commerce Marketplace,62.85,CAT-034,False
+OL-P-015dfd6612249811b2e147c1f3be048f,OLIST,Housewares 015dfd,Housewares,E-Commerce Marketplace,8.54,CAT-076,False
+OL-P-015e04445dedbd5da301ef29cbb03f83,OLIST,Bed Bath Table 015e04,Bed Bath Table,E-Commerce Marketplace,17.91,CAT-012,False
+OL-P-015e652da4f31f2f7a051a6de66094c0,OLIST,Bed Bath Table 015e65,Bed Bath Table,E-Commerce Marketplace,21.4,CAT-012,False
+OL-P-015ec57b45a4c3efc70288eb133d623a,OLIST,Health Beauty 015ec5,Health Beauty,E-Commerce Marketplace,87.14,CAT-068,False
+OL-P-015f06d7b83e5a6f7d1765fb5d8bdfa6,OLIST,Fashion Male Clothing 015f06,Fashion Male Clothing,E-Commerce Marketplace,7.11,CAT-046,False
+OL-P-01604238fbc11ce379e537a76b26bc94,OLIST,Electronics 016042,Electronics,E-Commerce Marketplace,5.23,CAT-042,False
+OL-P-0160785b697a5ea87d52949bd097ce05,OLIST,Luggage Accessories 016078,Luggage Accessories,E-Commerce Marketplace,59.68,CAT-084,False
+OL-P-0160814e8c847c018da9cf3e01c271be,OLIST,Health Beauty 016081,Health Beauty,E-Commerce Marketplace,22.73,CAT-068,False
+OL-P-0164201c7c8b81dc5779e015e2d7be59,OLIST,Bed Bath Table 016420,Bed Bath Table,E-Commerce Marketplace,6.28,CAT-012,False
+OL-P-016711f78a6a87696645db0a6a834826,OLIST,Health Beauty 016711,Health Beauty,E-Commerce Marketplace,28.28,CAT-068,False
+OL-P-0167ff78aa8cd40d5432d3daae646c7a,OLIST,Furniture Decor 0167ff,Furniture Decor,E-Commerce Marketplace,13.4,CAT-057,False
+OL-P-016809bbae76f284266dcffcbb12480b,OLIST,Luggage Accessories 016809,Luggage Accessories,E-Commerce Marketplace,19.97,CAT-084,False
+OL-P-0168e1b28d8e55a515928cf656eff0a4,OLIST,Auto 0168e1,Auto,E-Commerce Marketplace,11.344999999999999,CAT-008,False
+OL-P-016becd5c493d3b3872aaa7294accf52,OLIST,Sports Leisure 016bec,Sports Leisure,E-Commerce Marketplace,39.0,CAT-106,False
+OL-P-016cae136d358dcdacbd7ac9f1864c09,OLIST,Sports Leisure 016cae,Sports Leisure,E-Commerce Marketplace,16.86,CAT-106,False
+OL-P-016f3b29107ed03252e477b08445cec4,OLIST,Auto 016f3b,Auto,E-Commerce Marketplace,15.68,CAT-008,False
+OL-P-017066298c485af1e19e55363f5dc362,OLIST,Sports Leisure 017066,Sports Leisure,E-Commerce Marketplace,6.279999999999999,CAT-106,False
+OL-P-017457b0013d01d5a5a4a020ed1f14b9,OLIST,Other 017457,Other,E-Commerce Marketplace,7.99,CAT-092,False
+OL-P-0174eb125f49a617bd9c6277e5aa76a9,OLIST,Home Appliances 0174eb,Home Appliances,E-Commerce Marketplace,43.5,CAT-071,False
+OL-P-0176300ac9900e260f35fbddd71c6d92,OLIST,Home Appliances 017630,Home Appliances,E-Commerce Marketplace,34.54,CAT-071,False
+OL-P-017692475c1c954ff597feda05131d73,OLIST,Perfumery 017692,Perfumery,E-Commerce Marketplace,4.0,CAT-095,False
+OL-P-0176bf7839ab4e611dc01cdc3ef6f4e4,OLIST,Cool Stuff 0176bf,Cool Stuff,E-Commerce Marketplace,56.85,CAT-034,False
+OL-P-017e3ffa31fcd2f8061fa66a9e486381,OLIST,Watches Gifts 017e3f,Watches Gifts,E-Commerce Marketplace,472.67,CAT-115,False
+OL-P-017e8dcb2e1a468d46e6e80fd694c5ec,OLIST,Auto 017e8d,Auto,E-Commerce Marketplace,33.94,CAT-008,False
+OL-P-0182796b487918d688ba48cf3a0d1bf4,OLIST,Cool Stuff 018279,Cool Stuff,E-Commerce Marketplace,56.85,CAT-034,False
+OL-P-0182db9fc95fd36e324e8a4c40c0819a,OLIST,Baby 0182db,Baby,E-Commerce Marketplace,39.97,CAT-009,False
+OL-P-01847cb3f55acfd629641e58e38e561e,OLIST,Garden Tools 01847c,Garden Tools,E-Commerce Marketplace,13.71,CAT-061,False
+OL-P-01849445c151d94a1f0cfff03c9ed154,OLIST,Bed Bath Table 018494,Bed Bath Table,E-Commerce Marketplace,14.26,CAT-012,False
+OL-P-0185e6719ca5c224fc53853997fa3f68,OLIST,Bed Bath Table 0185e6,Bed Bath Table,E-Commerce Marketplace,31.43,CAT-012,False
+OL-P-0185f302dc17abf603edfe7929a0120a,OLIST,Auto 0185f3,Auto,E-Commerce Marketplace,17.11,CAT-008,False
+OL-P-01880e9ca075037ac0520fb94c07a79a,OLIST,Auto 01880e,Auto,E-Commerce Marketplace,4.71,CAT-008,False
+OL-P-01886ce599b5837b3e1966cdafacd080,OLIST,Bed Bath Table 01886c,Bed Bath Table,E-Commerce Marketplace,11.43,CAT-012,False
+OL-P-018ca97302e4293050cc41413194bb19,OLIST,Agro Industry And Commerce 018ca9,Agro Industry And Commerce,E-Commerce Marketplace,25.14,CAT-002,False
+OL-P-018e4943e4cc9ed099f6fc1a7b65b07d,OLIST,Housewares 018e49,Housewares,E-Commerce Marketplace,14.26,CAT-076,False
+OL-P-019003324f0a201dd2c8962beaf94b6d,OLIST,Books Imported 019003,Books Imported,E-Commerce Marketplace,18.57,CAT-015,False
+OL-P-0192191cc1bc83262d6667c54c2e048f,OLIST,Fashion Shoes 019219,Fashion Shoes,E-Commerce Marketplace,24.26,CAT-047,False
+OL-P-0193fc18d9a6e9b9b0b3a41768fefa12,OLIST,Baby 0193fc,Baby,E-Commerce Marketplace,34.26,CAT-009,False
+OL-P-01948c8dbac93beb665f136bccd530d8,OLIST,Consoles Games 01948c,Consoles Games,E-Commerce Marketplace,19.97,CAT-029,False
+OL-P-0198a991deae439205851e71a7b0bdf7,OLIST,Furniture Decor 0198a9,Furniture Decor,E-Commerce Marketplace,77.11,CAT-057,False
+OL-P-019d8b8866a5555ac955b45ffd35e039,OLIST,Bed Bath Table 019d8b,Bed Bath Table,E-Commerce Marketplace,21.4,CAT-012,False
+OL-P-01a0f7d0d081d619be810e512be45f97,OLIST,Bed Bath Table 01a0f7,Bed Bath Table,E-Commerce Marketplace,81.71,CAT-012,False
+OL-P-01a184b7d8422cd95e9cf2a8cff32b5e,OLIST,Housewares 01a184,Housewares,E-Commerce Marketplace,34.26,CAT-076,False
+OL-P-01a2ad2b54cd734f78cb817da7752d8b,OLIST,Perfumery 01a2ad,Perfumery,E-Commerce Marketplace,16.14,CAT-095,False
+OL-P-01a5038835acf17f141c7247956b72d6,OLIST,Bed Bath Table 01a503,Bed Bath Table,E-Commerce Marketplace,28.54,CAT-012,False
+OL-P-01a52711e989a817ab8100ddcf8d2940,OLIST,Health Beauty 01a527,Health Beauty,E-Commerce Marketplace,37.11,CAT-068,False
+OL-P-01a630ec9b9f9387e5a91c1f83bd209b,OLIST,Furniture Decor 01a630,Furniture Decor,E-Commerce Marketplace,2.03,CAT-057,False
+OL-P-01a88bd2633c52bcc66348307cb3ae15,OLIST,Auto 01a88b,Auto,E-Commerce Marketplace,102.85,CAT-008,False
+OL-P-01a900ffd5609ad754c38f9dcbce8c6d,OLIST,Sports Leisure 01a900,Sports Leisure,E-Commerce Marketplace,28.28,CAT-106,False
+OL-P-01a9707790aab6855a6438b92c4c396b,OLIST,Housewares 01a970,Housewares,E-Commerce Marketplace,25.68,CAT-076,False
+OL-P-01a977e282d5884149e79181506c0941,OLIST,Toys 01a977,Toys,E-Commerce Marketplace,10.0,CAT-112,False
+OL-P-01aa9c122bda45bcbf7edd32fbc36d23,OLIST,Furniture Decor 01aa9c,Furniture Decor,E-Commerce Marketplace,68.28,CAT-057,False
+OL-P-01aace6e8152ecaf9eb47678521069c6,OLIST,Computers Accessories 01aace,Computers Accessories,E-Commerce Marketplace,6.77,CAT-028,False
+OL-P-01af6a4592d74b6d41ceeede0bd8b417,OLIST,Sports Leisure 01af6a,Sports Leisure,E-Commerce Marketplace,57.11,CAT-106,False
+OL-P-01b0238705b6ae8e35c6fea837e6ae4a,OLIST,Health Beauty 01b023,Health Beauty,E-Commerce Marketplace,2.29,CAT-068,False
+OL-P-01b154ceb5457897eb28b9e549f28219,OLIST,Stationery 01b154,Stationery,E-Commerce Marketplace,22.28,CAT-107,False
+OL-P-01b25153516d822621a92f9ce0b03e17,OLIST,Housewares 01b251,Housewares,E-Commerce Marketplace,9.97,CAT-076,False
+OL-P-01b660ebc1a0c293ccf9b117fa6dd8bb,OLIST,Housewares 01b660,Housewares,E-Commerce Marketplace,15.68,CAT-076,False
+OL-P-01b8234bc0c131e61acb47932d0bc25f,OLIST,Sports Leisure 01b823,Sports Leisure,E-Commerce Marketplace,5.69,CAT-106,False
+OL-P-01b864cf36d60d972e2e29d8c5084d64,OLIST,Bed Bath Table 01b864,Bed Bath Table,E-Commerce Marketplace,40.0,CAT-012,False
+OL-P-01bacce2c74317ed2524bcaabae2e9d4,OLIST,Housewares 01bacc,Housewares,E-Commerce Marketplace,8.22,CAT-076,False
+OL-P-01bc2a3c12d6e588aecb54ffad194c13,OLIST,Sports Leisure 01bc2a,Sports Leisure,E-Commerce Marketplace,34.245,CAT-106,False
+OL-P-01bd9be7c04525d23a4a901b4abbf56c,OLIST,Housewares 01bd9b,Housewares,E-Commerce Marketplace,45.68,CAT-076,False
+OL-P-01c2e91674406ebaca6a1bbf7f61c3f0,OLIST,Computers Accessories 01c2e9,Computers Accessories,E-Commerce Marketplace,50.11,CAT-028,False
+OL-P-01c3486b189d16ad1b35270d5881e5a4,OLIST,Baby 01c348,Baby,E-Commerce Marketplace,57.07,CAT-009,False
+OL-P-01c666c82f414c762ad21bffa56e8b49,OLIST,Toys 01c666,Toys,E-Commerce Marketplace,27.11,CAT-112,False
+OL-P-01c69d0fbb0d9d8f42ac171ac1238233,OLIST,Health Beauty 01c69d,Health Beauty,E-Commerce Marketplace,194.28,CAT-068,False
+OL-P-01c96f284d6c40f92f25142a59328511,OLIST,Garden Tools 01c96f,Garden Tools,E-Commerce Marketplace,111.14,CAT-061,False
+OL-P-01c9a70868bec5b748c67fcc26ce5895,OLIST,Toys 01c9a7,Toys,E-Commerce Marketplace,28.54,CAT-112,False
+OL-P-01caf54032309b518a584331b8a673f6,OLIST,Luggage Accessories 01caf5,Luggage Accessories,E-Commerce Marketplace,15.68,CAT-084,False
+OL-P-01cb96c64e8e35f29826a58963f6ecc5,OLIST,Construction Tools Lights 01cb96,Construction Tools Lights,E-Commerce Marketplace,28.28,CAT-031,False
+OL-P-01cda14e6051f3dcf61bb80abf210b79,OLIST,Computers Accessories 01cda1,Computers Accessories,E-Commerce Marketplace,7.11,CAT-028,False
+OL-P-01cdc6fbdb39fc792bb4c40164ce2331,OLIST,Auto 01cdc6,Auto,E-Commerce Marketplace,32.83,CAT-008,False
+OL-P-01cf56cd6138b926a4802d16fc304149,OLIST,Electronics 01cf56,Electronics,E-Commerce Marketplace,51.41,CAT-042,False
+OL-P-01cf7c4cffff8db0a1cbe612bd2d50a4,OLIST,Furniture Decor 01cf7c,Furniture Decor,E-Commerce Marketplace,6.095000000000001,CAT-057,False
+OL-P-01cf8c7364048b4b6ed0fe400667054d,OLIST,Toys 01cf8c,Toys,E-Commerce Marketplace,65.68,CAT-112,False
+OL-P-01cfc3d9c29504c2d370933e53f002b4,OLIST,Perfumery 01cfc3,Perfumery,E-Commerce Marketplace,51.14,CAT-095,False
+OL-P-01d15932271068f9fd1f369b8449cac1,OLIST,Cool Stuff 01d159,Cool Stuff,E-Commerce Marketplace,34.730000000000004,CAT-034,False
+OL-P-01d40fca05c4227b987ee069be837b49,OLIST,Construction Tools Lights 01d40f,Construction Tools Lights,E-Commerce Marketplace,57.11,CAT-031,False
+OL-P-01d4157fd9738ea81038316ae4cfc192,OLIST,Bed Bath Table 01d415,Bed Bath Table,E-Commerce Marketplace,16.0,CAT-012,False
+OL-P-01da7f08d8327e0b4fab7edaa0c417a4,OLIST,Telephony 01da7f,Telephony,E-Commerce Marketplace,77.57,CAT-110,False
+OL-P-01e20e6604216c8adb31d463214ba00c,OLIST,Home Construction 01e20e,Home Construction,E-Commerce Marketplace,91.4,CAT-075,False
+OL-P-01e25be2c25019945382e057a8292e72,OLIST,Bed Bath Table 01e25b,Bed Bath Table,E-Commerce Marketplace,32.28,CAT-012,False
+OL-P-01e66dc5bf4d5a186d856506a4f0fea2,OLIST,Sports Leisure 01e66d,Sports Leisure,E-Commerce Marketplace,6.97,CAT-106,False
+OL-P-01ea398598302b06869909ac5bfa5bcf,OLIST,Housewares 01ea39,Housewares,E-Commerce Marketplace,24.54,CAT-076,False
+OL-P-01ea47d0dff23faa8d07ba3f353d2af0,OLIST,Auto 01ea47,Auto,E-Commerce Marketplace,12.71,CAT-008,False
+OL-P-01ebdb7ca76a3c581c0d5229ed80be7c,OLIST,Garden Tools 01ebdb,Garden Tools,E-Commerce Marketplace,8.27,CAT-061,False
+OL-P-01ece5f98b5fe510881404f92229a49f,OLIST,Bed Bath Table 01ece5,Bed Bath Table,E-Commerce Marketplace,11.43,CAT-012,False
+OL-P-01ecf875ab885ebcae3dd2b1ccc4715f,OLIST,Electronics 01ecf8,Electronics,E-Commerce Marketplace,19.83,CAT-042,False
+OL-P-01ef0716b68c8493434ad32430c24e18,OLIST,Bed Bath Table 01ef07,Bed Bath Table,E-Commerce Marketplace,16.28,CAT-012,False
+OL-P-01f1608fbd6fc5b04308ff6157326e6d,OLIST,Telephony 01f160,Telephony,E-Commerce Marketplace,10.0,CAT-110,False
+OL-P-01f2d77d8a63937c77c7128ce4bd2ada,OLIST,Auto 01f2d7,Auto,E-Commerce Marketplace,24.255,CAT-008,False
+OL-P-01f3a99b81f49109d42540d84bcb8e07,OLIST,Sports Leisure 01f3a9,Sports Leisure,E-Commerce Marketplace,12.87,CAT-106,False
+OL-P-01f76c07f91a533acd46cc6ab989be23,OLIST,Fashion Shoes 01f76c,Fashion Shoes,E-Commerce Marketplace,20.52,CAT-047,False
+OL-P-01fc56750f0d3444c4a1746ecf19dee0,OLIST,Sports Leisure 01fc56,Sports Leisure,E-Commerce Marketplace,24.26,CAT-106,False
+OL-P-01fd8a430d3bea327b7c71e651391001,OLIST,Consoles Games 01fd8a,Consoles Games,E-Commerce Marketplace,3.71,CAT-029,False
+OL-P-01ff1ff8aa5dec93e9938b989393a4ca,OLIST,Perfumery 01ff1f,Perfumery,E-Commerce Marketplace,15.4,CAT-095,False
+OL-P-02032c15ca85744c99aa99583e824a90,OLIST,Stationery 02032c,Stationery,E-Commerce Marketplace,10.29,CAT-107,False
+OL-P-02034d6c9c4814a08a3a0f5a6ad84332,OLIST,Computers Accessories 02034d,Computers Accessories,E-Commerce Marketplace,76.85,CAT-028,False
+OL-P-02044dc95cf33aaf55e03bde1b042539,OLIST,Computers Accessories 02044d,Computers Accessories,E-Commerce Marketplace,13.14,CAT-028,False
+OL-P-02064a5bc5d3656476e9dab151c69989,OLIST,Auto 02064a,Auto,E-Commerce Marketplace,68.71000000000001,CAT-008,False
+OL-P-02090f97a28b3d10d19a09f045f6df34,OLIST,Watches Gifts 02090f,Watches Gifts,E-Commerce Marketplace,99.97,CAT-115,False
+OL-P-020a80cb704bf65f38761fcedf2af192,OLIST,Auto 020a80,Auto,E-Commerce Marketplace,14.26,CAT-008,False
+OL-P-0210b75f6f4de09dfc17a66803290f8a,OLIST,Drinks 0210b7,Drinks,E-Commerce Marketplace,40.57,CAT-040,False
+OL-P-021426c19c264227de3c34e3f5e2f4ee,OLIST,Pet Shop 021426,Pet Shop,E-Commerce Marketplace,29.71,CAT-096,False
+OL-P-0214e4741dab5812bb31a61af1dc3de5,OLIST,Bed Bath Table 0214e4,Bed Bath Table,E-Commerce Marketplace,48.28,CAT-012,False
+OL-P-021c41b063949bf529b79289c58e0a8b,OLIST,Pet Shop 021c41,Pet Shop,E-Commerce Marketplace,29.43,CAT-096,False
+OL-P-021d39ee869e87d5288f4e731df4a90e,OLIST,Housewares 021d39,Housewares,E-Commerce Marketplace,181.71,CAT-076,False
+OL-P-021f04378f9692f8747f926f38bb8281,OLIST,Garden Tools 021f04,Garden Tools,E-Commerce Marketplace,17.28,CAT-061,False
+OL-P-022649cdc8ef07dddfa3de3409647e00,OLIST,Costruction Tools Tools 022649,Costruction Tools Tools,E-Commerce Marketplace,9.97,CAT-036,False
+OL-P-0226c9207aea0b16076a27ca65cb4929,OLIST,Perfumery 0226c9,Perfumery,E-Commerce Marketplace,61.0,CAT-095,False
+OL-P-02293621a345f7cddda16c5d9c7990e4,OLIST,Telephony 022936,Telephony,E-Commerce Marketplace,6.28,CAT-110,False
+OL-P-022b0ef3922883f810bdff4d58e93115,OLIST,Auto 022b0e,Auto,E-Commerce Marketplace,28.54,CAT-008,False
+OL-P-022ff42cced44a2b2cca57061cabb526,OLIST,Sports Leisure 022ff4,Sports Leisure,E-Commerce Marketplace,125.68,CAT-106,False
+OL-P-0233382eae30811d6dfffbbfb5de36d8,OLIST,Construction Tools Construction 023338,Construction Tools Construction,E-Commerce Marketplace,119.71,CAT-030,False
+OL-P-02335f37af17baf50a91273e4bdc8ef4,OLIST,Toys 02335f,Toys,E-Commerce Marketplace,16.57,CAT-112,False
+OL-P-0233dd6f06e23c705ab76dc3ab165837,OLIST,Cool Stuff 0233dd,Cool Stuff,E-Commerce Marketplace,11.14,CAT-034,False
+OL-P-023473d9db1c319f2bcd010e043b2ba2,OLIST,Furniture Decor 023473,Furniture Decor,E-Commerce Marketplace,42.83,CAT-057,False
+OL-P-02357c69f595e004b50ba115b3f88d63,OLIST,Cool Stuff 02357c,Cool Stuff,E-Commerce Marketplace,71.42,CAT-034,False
+OL-P-023a60ac6b3484afe23d788ce2444df0,OLIST,Bed Bath Table 023a60,Bed Bath Table,E-Commerce Marketplace,74.25,CAT-012,False
+OL-P-023d0e2e8457861c3badfb5fa7bcd58a,OLIST,Telephony 023d0e,Telephony,E-Commerce Marketplace,5.68,CAT-110,False
+OL-P-024063adde9af865418b7da3dd897b98,OLIST,Sports Leisure 024063,Sports Leisure,E-Commerce Marketplace,24.28,CAT-106,False
+OL-P-0241aa4ed831b73fd4940ffd9cec20dc,OLIST,Home Appliances 2 0241aa,Home Appliances 2,E-Commerce Marketplace,152.28,CAT-072,False
+OL-P-024553ca83fc6e9ec93f5a9c823d1834,OLIST,Health Beauty 024553,Health Beauty,E-Commerce Marketplace,37.5,CAT-068,False
+OL-P-02475368dfb38934fe55f574024fe1d7,OLIST,Watches Gifts 024753,Watches Gifts,E-Commerce Marketplace,8.29,CAT-115,False
+OL-P-025249b91a565601dc1b8f47ee7a230e,OLIST,Watches Gifts 025249,Watches Gifts,E-Commerce Marketplace,68.28,CAT-115,False
+OL-P-0254806b6c237bd1f21cae60ea8d1533,OLIST,Furniture Decor 025480,Furniture Decor,E-Commerce Marketplace,33.41,CAT-057,False
+OL-P-0254a096e569c4a89b6870e9d4a65c3c,OLIST,Stationery 0254a0,Stationery,E-Commerce Marketplace,16.28,CAT-107,False
+OL-P-0254d6e0da36c6f28720f89cde66819a,OLIST,Health Beauty 0254d6,Health Beauty,E-Commerce Marketplace,43.97,CAT-068,False
+OL-P-0257013d9462b3b6e9892bdd10ebe14d,OLIST,Fashion Bags Accessories 025701,Fashion Bags Accessories,E-Commerce Marketplace,8.57,CAT-044,False
+OL-P-0259a8068ce1198d4370abb0d3c2e576,OLIST,Auto 0259a8,Auto,E-Commerce Marketplace,5.34,CAT-008,False
+OL-P-0259ef48d9c5f59c3b31147c52db801d,OLIST,Housewares 0259ef,Housewares,E-Commerce Marketplace,19.43,CAT-076,False
+OL-P-025dcf8f0a969c92d254bc425b380685,OLIST,Auto 025dcf,Auto,E-Commerce Marketplace,5.0,CAT-008,False
+OL-P-025dd9fac2544d8e7e3451ec87bc6511,OLIST,Bed Bath Table 025dd9,Bed Bath Table,E-Commerce Marketplace,33.88,CAT-012,False
+OL-P-02623b0e4e6b951aefb23575de1f3886,OLIST,Housewares 02623b,Housewares,E-Commerce Marketplace,15.43,CAT-076,False
+OL-P-026311ea0b72ef8c80ebf91efd36b499,OLIST,Baby 026311,Baby,E-Commerce Marketplace,3.97,CAT-009,False
+OL-P-0268130c8c3e3cac87b5ec4931348c73,OLIST,Stationery 026813,Stationery,E-Commerce Marketplace,39.97,CAT-107,False
+OL-P-0269bdfd3a4f3d384753cbadc1d742be,OLIST,Housewares 0269bd,Housewares,E-Commerce Marketplace,7.97,CAT-076,False
+OL-P-026b77b15418f2a8114dfb0026739be4,OLIST,Sports Leisure 026b77,Sports Leisure,E-Commerce Marketplace,9.14,CAT-106,False
+OL-P-026d610705e01d905582241e68aefefe,OLIST,Stationery 026d61,Stationery,E-Commerce Marketplace,12.86,CAT-107,False
+OL-P-026ddfe4a1a29002815e6da024d6128e,OLIST,Electronics 026ddf,Electronics,E-Commerce Marketplace,22.85,CAT-042,False
+OL-P-026f43af35e7951067097527d5c31bcc,OLIST,Agro Industry And Commerce 026f43,Agro Industry And Commerce,E-Commerce Marketplace,51.4,CAT-002,False
+OL-P-02706657691ad03bacea6d0d0d69d13d,OLIST,Small Appliances 027066,Small Appliances,E-Commerce Marketplace,216.86,CAT-102,False
+OL-P-0271c9f7fe6a29e563ddb672cdcc2968,OLIST,Health Beauty 0271c9,Health Beauty,E-Commerce Marketplace,13.71,CAT-068,False
+OL-P-027293c3b6d9e221268d9d6a5ffe5d0b,OLIST,Industry Commerce And Business 027293,Industry Commerce And Business,E-Commerce Marketplace,199.99,CAT-079,False
+OL-P-027325f946f1b3d8f94c3496e9a59a10,OLIST,Construction Tools Safety 027325,Construction Tools Safety,E-Commerce Marketplace,40.83,CAT-032,False
+OL-P-027bb42a4ef22da4c7a80ecf9c60ba0c,OLIST,Telephony 027bb4,Telephony,E-Commerce Marketplace,19.4,CAT-110,False
+OL-P-027cdd14a677a5834bc67a9789db5021,OLIST,Perfumery 027cdd,Perfumery,E-Commerce Marketplace,28.54,CAT-095,False
+OL-P-027e1564c58eb02f39089b2b1f28d5e0,OLIST,Fashion Shoes 027e15,Fashion Shoes,E-Commerce Marketplace,24.26,CAT-047,False
+OL-P-0281221c8b9fdc713111952393cba4f3,OLIST,Fashion Bags Accessories 028122,Fashion Bags Accessories,E-Commerce Marketplace,3.43,CAT-044,False
+OL-P-02834e5af210b8a2593eb81eecf40707,OLIST,Computers Accessories 02834e,Computers Accessories,E-Commerce Marketplace,18.79,CAT-028,False
+OL-P-02851253400fd18410f8eb4369cff9e1,OLIST,Garden Tools 028512,Garden Tools,E-Commerce Marketplace,32.83,CAT-061,False
+OL-P-0285a1295a18a4d37c11fa446d4c1345,OLIST,Dvds Blu Ray 0285a1,Dvds Blu Ray,E-Commerce Marketplace,5.69,CAT-041,False
+OL-P-0288532d075e4bf58e044c92e68c94cd,OLIST,Books Technical 028853,Books Technical,E-Commerce Marketplace,18.83,CAT-016,False
+OL-P-0288f8dd74b931b4ec7a468fdd6ed040,OLIST,Toys 0288f8,Toys,E-Commerce Marketplace,14.28,CAT-112,False
+OL-P-028b0b0277744a9eaa2c4f57c24dcb68,OLIST,Furniture Decor 028b0b,Furniture Decor,E-Commerce Marketplace,102.77,CAT-057,False
+OL-P-028b3574d7619f191a7345161ae590e4,OLIST,Telephony 028b35,Telephony,E-Commerce Marketplace,14.28,CAT-110,False
+OL-P-028da1c319c010397ad1ea42db816d23,OLIST,Housewares 028da1,Housewares,E-Commerce Marketplace,4.57,CAT-076,False
+OL-P-0290cc426311fb177fe19e513a7dc349,OLIST,Auto 0290cc,Auto,E-Commerce Marketplace,14.26,CAT-008,False
+OL-P-0292b46c30348496b1be04eeb440bdb5,OLIST,Other 0292b4,Other,E-Commerce Marketplace,7.4,CAT-092,False
+OL-P-02934e6f6fe473ea19f3e42b9deb9b59,OLIST,Housewares 02934e,Housewares,E-Commerce Marketplace,7.07,CAT-076,False
+OL-P-0294e314a033317e28ecc40aee9025e8,OLIST,Pet Shop 0294e3,Pet Shop,E-Commerce Marketplace,1.86,CAT-096,False
+OL-P-02965440ee186dd4f7f6e8f962a75c60,OLIST,Office Furniture 029654,Office Furniture,E-Commerce Marketplace,54.27,CAT-091,False
+OL-P-0296dd002a346e3bbdda4e0bc48a5073,OLIST,Furniture Bedroom 0296dd,Furniture Bedroom,E-Commerce Marketplace,137.14,CAT-056,False
+OL-P-029e44e66d4690b45077bee6d76799f6,OLIST,Toys 029e44,Toys,E-Commerce Marketplace,11.4,CAT-112,False
+OL-P-02a0c276d5a252215b48269dea73a6e7,OLIST,Sports Leisure 02a0c2,Sports Leisure,E-Commerce Marketplace,28.57,CAT-106,False
+OL-P-02a1edfc6f788c8329299c7244acf2e8,OLIST,Sports Leisure 02a1ed,Sports Leisure,E-Commerce Marketplace,11.4,CAT-106,False
+OL-P-02a3073438c0d024f60e34a05bd340c4,OLIST,Auto 02a307,Auto,E-Commerce Marketplace,43.57,CAT-008,False
+OL-P-02a56644dd5dbe6884a047f4d9ea52ea,OLIST,Auto 02a566,Auto,E-Commerce Marketplace,17.11,CAT-008,False
+OL-P-02a60f0074f36110106a16d15267aad5,OLIST,Furniture Decor 02a60f,Furniture Decor,E-Commerce Marketplace,3.69,CAT-057,False
+OL-P-02a79d79e818ad0be36cfc843a6af7ad,OLIST,Sports Leisure 02a79d,Sports Leisure,E-Commerce Marketplace,8.28,CAT-106,False
+OL-P-02a93c4e95263ca545e9f46ca2b59833,OLIST,Cool Stuff 02a93c,Cool Stuff,E-Commerce Marketplace,56.85,CAT-034,False
+OL-P-02a97df83a8a100c7d2b14a02aea6a3d,OLIST,Health Beauty 02a97d,Health Beauty,E-Commerce Marketplace,19.97,CAT-068,False
+OL-P-02a99f266fc960423c1186ecbd627804,OLIST,Sports Leisure 02a99f,Sports Leisure,E-Commerce Marketplace,19.97,CAT-106,False
+OL-P-02aa16706915b09bedf8409296478283,OLIST,Sports Leisure 02aa16,Sports Leisure,E-Commerce Marketplace,12.83,CAT-106,False
+OL-P-02ad328219e45e7d138101bc3c8aa6c6,OLIST,Home Construction 02ad32,Home Construction,E-Commerce Marketplace,34.24,CAT-075,False
+OL-P-02ad78835ec3f72e750d1dfa6a7e11b3,OLIST,Furniture Decor 02ad78,Furniture Decor,E-Commerce Marketplace,48.97,CAT-057,False
+OL-P-02b750ee6f6f12a23c311b775ee4427a,OLIST,Baby 02b750,Baby,E-Commerce Marketplace,71.42,CAT-009,False
+OL-P-02b7929be620a2f05bb13d0c0e2cbd48,OLIST,Computers Accessories 02b792,Computers Accessories,E-Commerce Marketplace,54.0,CAT-028,False
+OL-P-02b824e9f1158bc1005e058c4ea78e8d,OLIST,Electronics 02b824,Electronics,E-Commerce Marketplace,49.71,CAT-042,False
+OL-P-02c575cb5b29a173624c93f01786440b,OLIST,Computers Accessories 02c575,Computers Accessories,E-Commerce Marketplace,25.43,CAT-028,False
+OL-P-02c9b70f3d2ddf38f1120e09d4f9cd45,OLIST,Computers Accessories 02c9b7,Computers Accessories,E-Commerce Marketplace,17.11,CAT-028,False
+OL-P-02ca198b1084a6d8ed9e152d84243bfb,OLIST,Baby 02ca19,Baby,E-Commerce Marketplace,10.82,CAT-009,False
+OL-P-02ca56d6ca8d517a067869b6b6543ded,OLIST,Pet Shop 02ca56,Pet Shop,E-Commerce Marketplace,12.64,CAT-096,False
+OL-P-02cd4165b1e6a3782def2e4e851ae884,OLIST,Furniture Living Room 02cd41,Furniture Living Room,E-Commerce Marketplace,14.969999999999999,CAT-058,False
+OL-P-02cd69fa0c8bfb37ca444168927c1e85,OLIST,Auto 02cd69,Auto,E-Commerce Marketplace,6.29,CAT-008,False
+OL-P-02ce0c74e59d6cf6bc9026601414a9c4,OLIST,Office Furniture 02ce0c,Office Furniture,E-Commerce Marketplace,31.43,CAT-091,False
+OL-P-02ce467092b184e71d3967d29110adc1,OLIST,Office Furniture 02ce46,Office Furniture,E-Commerce Marketplace,50.56,CAT-091,False
+OL-P-02d48451331287e2bf12560d032d57a6,OLIST,Electronics 02d484,Electronics,E-Commerce Marketplace,22.57,CAT-042,False
+OL-P-02d53241d2a3c4b1d65f21028e15fde8,OLIST,Health Beauty 02d532,Health Beauty,E-Commerce Marketplace,18.57,CAT-068,False
+OL-P-02d5d374678728b3af7bd59ee012abb4,OLIST,Home Appliances 02d5d3,Home Appliances,E-Commerce Marketplace,11.63,CAT-071,False
+OL-P-02d7f60ee640c8218aab6a668bbd2c56,OLIST,Construction Tools Safety 02d7f6,Construction Tools Safety,E-Commerce Marketplace,85.7,CAT-032,False
+OL-P-02db1469fdcd31a4fb670da6caec8bf6,OLIST,Housewares 02db14,Housewares,E-Commerce Marketplace,11.4,CAT-076,False
+OL-P-02dc711c164ca9c218d316491801ced9,OLIST,Furniture Decor 02dc71,Furniture Decor,E-Commerce Marketplace,42.28,CAT-057,False
+OL-P-02e27630510d16a95a473d9b35959d3e,OLIST,Telephony 02e276,Telephony,E-Commerce Marketplace,10.0,CAT-110,False
+OL-P-02ed3b595447e948efc3eac897e4df0e,OLIST,Bed Bath Table 02ed3b,Bed Bath Table,E-Commerce Marketplace,11.53,CAT-012,False
+OL-P-02ee0862685e90b57cc241b7c9885f95,OLIST,Perfumery 02ee08,Perfumery,E-Commerce Marketplace,56.85,CAT-095,False
+OL-P-02f331648b37d96cbaf60e96f9c0cd92,OLIST,Costruction Tools Garden 02f331,Costruction Tools Garden,E-Commerce Marketplace,7.14,CAT-035,False
+OL-P-02f381f455650d4c7b90c96dc50a6206,OLIST,Toys 02f381,Toys,E-Commerce Marketplace,5.37,CAT-112,False
+OL-P-02f3b0fb0ec2472bd4b9058a860ce6e3,OLIST,Baby 02f3b0,Baby,E-Commerce Marketplace,85.71,CAT-009,False
+OL-P-02f5620577c231921c3b01678005d2ba,OLIST,Stationery 02f562,Stationery,E-Commerce Marketplace,34.28,CAT-107,False
+OL-P-02f875bbe513c98bf25188a84b42dd39,OLIST,Furniture Decor 02f875,Furniture Decor,E-Commerce Marketplace,12.26,CAT-057,False
+OL-P-02f8dd9b448d3ec2c73e65a22da1121c,OLIST,Watches Gifts 02f8dd,Watches Gifts,E-Commerce Marketplace,41.68,CAT-115,False
+OL-P-02fb2d61da1247bf732360ea76b16240,OLIST,Luggage Accessories 02fb2d,Luggage Accessories,E-Commerce Marketplace,31.4,CAT-084,False
+OL-P-02fbee632a2044d48ab16d57eec4db58,OLIST,Bed Bath Table 02fbee,Bed Bath Table,E-Commerce Marketplace,24.83,CAT-012,False
+OL-P-02fcaaaba3a4b4882987a3639d968572,OLIST,Bed Bath Table 02fcaa,Bed Bath Table,E-Commerce Marketplace,11.75,CAT-012,False
+OL-P-0302c3fcf5e2d9526e243db50d30d5e3,OLIST,Housewares 0302c3,Housewares,E-Commerce Marketplace,6.86,CAT-076,False
+OL-P-030729544fc3eb6a40981f877e836450,OLIST,Fashion Bags Accessories 030729,Fashion Bags Accessories,E-Commerce Marketplace,14.26,CAT-044,False
+OL-P-03078714f1e3f3758555f67ff35b4b01,OLIST,Housewares 030787,Housewares,E-Commerce Marketplace,12.115,CAT-076,False
+OL-P-030f129f7f4681d3996e2531840057af,OLIST,Bed Bath Table 030f12,Bed Bath Table,E-Commerce Marketplace,17.14,CAT-012,False
+OL-P-0312536dd9e1c1b732d2b8ff5c3181d6,OLIST,Auto 031253,Auto,E-Commerce Marketplace,28.28,CAT-008,False

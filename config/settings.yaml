@@ -1,0 +1,99 @@
+project:
+  name: "SupplySphere"
+  title: "SupplySphere - Global Supply Chain Intelligence"
+  version: "1.0.0"
+  random_seed: 42
+  author: "Ayush Bhushan"
+  github_repo: "https://github.com/Codewizard1312/SupplySphere"
+
+paths:
+  raw_dataco: "data/raw/dataco"
+  raw_olist: "data/raw/olist"
+  silver_dir: "data/processed/silver"
+  gold_dir: "data/processed/gold"
+  synthetic_dir: "data/synthetic"
+  sample_dir: "data/sample"
+  duckdb_path: "data/processed/supplysphere.duckdb"
+  models_artifacts: "models/artifacts"
+  models_metrics: "models/metrics"
+  reports_dir: "reports"
+
+datasets:
+  dataco:
+    source_name: "DataCo_Global"
+    base_currency: "USD"
+    official_page: "https://data.mendeley.com/datasets/8gx2fvg2k6"
+    doi: "10.17632/8gx2fvg2k6"
+    license: "CC BY 4.0"
+    filename: "DataCoSupplyChainDataset.csv"
+    description_filename: "DescriptionDataCoSupplyChain.csv"
+  olist:
+    source_name: "Olist_Brazil"
+    base_currency: "BRL"
+    usd_conversion_rate: 0.2857  # Approximate historical 2017-2018 BRL->USD (~3.50 BRL/USD) for comparative display only; original BRL preserved.
+    official_repo: "https://github.com/olist/work-at-olist-data"
+    license: "MIT (GitHub repository)"
+    files:
+      - "olist_customers_dataset.csv"
+      - "olist_geolocation_dataset.csv"
+      - "olist_order_items_dataset.csv"
+      - "olist_order_payments_dataset.csv"
+      - "olist_order_reviews_dataset.csv"
+      - "olist_orders_dataset.csv"
+      - "olist_products_dataset.csv"
+      - "olist_sellers_dataset.csv"
+      - "product_category_name_translation.csv"
+
+synthetic_generation:
+  enabled: true
+  seed: 42
+  n_suppliers: 120
+  n_warehouses: 12
+  n_purchase_orders: 4500
+  n_inventory_months: 24
+  n_disruption_events: 180
+  n_quality_inspections: 3200
+  n_routes: 85
+
+risk_weights:
+  delivery_reliability: 0.28
+  product_quality: 0.20
+  lead_time_variability: 0.16
+  supplier_concentration: 0.12
+  cost_variability: 0.12
+  disruption_exposure: 0.12
+
+risk_thresholds:
+  low_max: 25
+  moderate_max: 50
+  high_max: 75
+  critical_min: 75
+
+inventory_defaults:
+  target_service_level: 0.95
+  carrying_cost_rate: 0.22
+  ordering_cost_usd: 85.0
+  abc_thresholds: [0.80, 0.95]
+  xyz_cv_thresholds: [0.25, 0.50]
+
+forecasting:
+  horizons_days: [30, 60, 90]
+  validation_weeks: 12
+  seasonal_period: 12
+
+delay_prediction:
+  test_size: 0.20
+  high_risk_threshold: 0.55
+
+theme:
+  background: "#0B1220"
+  sidebar: "#101A2D"
+  card: "#142238"
+  primary_accent: "#22D3EE"
+  secondary_accent: "#3B82F6"
+  positive: "#22C55E"
+  warning: "#F59E0B"
+  critical: "#EF4444"
+  text_primary: "#F1F5F9"
+  text_secondary: "#94A3B8"
+  border: "#1E2F4A"

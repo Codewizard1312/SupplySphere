@@ -1,0 +1,17 @@
+pipeline,dataset_scope,model_name,is_champion,primary_metric_name,primary_metric_value,secondary_metric_name,secondary_metric_value,tertiary_metric_name,tertiary_metric_value
+Demand Forecasting,DATACO_TOTAL,Seasonal_Naive,False,WAPE,4.5269,RMSE,2171.79,MAE,2170.67
+Demand Forecasting,DATACO_TOTAL,Moving_Average_4W,True,WAPE,0.001,RMSE,0.5,MAE,0.5
+Demand Forecasting,DATACO_TOTAL,Holt_Winters_ETS,False,WAPE,0.8462,RMSE,421.22,MAE,405.73
+Demand Forecasting,DATACO_TOTAL,SARIMA,False,WAPE,0.0487,RMSE,33.71,MAE,23.38
+Demand Forecasting,DATACO_TOTAL,XGBoost_Lags,False,WAPE,0.0314,RMSE,16.07,MAE,15.03
+Demand Forecasting,OLIST_TOTAL,Seasonal_Naive,False,WAPE,0.4255,RMSE,816.78,MAE,727.42
+Demand Forecasting,OLIST_TOTAL,Moving_Average_4W,True,WAPE,0.1877,RMSE,399.39,MAE,320.83
+Demand Forecasting,OLIST_TOTAL,Holt_Winters_ETS,False,WAPE,0.2482,RMSE,480.39,MAE,424.19
+Demand Forecasting,OLIST_TOTAL,SARIMA,False,WAPE,0.1916,RMSE,390.14,MAE,327.48
+Demand Forecasting,OLIST_TOTAL,XGBoost_Lags,False,WAPE,0.2038,RMSE,428.21,MAE,348.43
+Shipment Delay Prediction,Combined Holdout,Logistic_Regression,False,ROC-AUC,0.6349,PR-AUC,0.2406,F1,0.1223
+Shipment Delay Prediction,Combined Holdout,Random_Forest,False,ROC-AUC,0.6404,PR-AUC,0.2586,F1,0.1242
+Shipment Delay Prediction,Combined Holdout,XGBoost,True,ROC-AUC,0.6423,PR-AUC,0.2598,F1,0.1691
+Lead-Time Estimation,Synthetic POs,Ridge,True,MAE (days),2.386,RMSE (days),3.35,R2,0.6744
+Lead-Time Estimation,Synthetic POs,RandomForest,False,MAE (days),2.461,RMSE (days),3.403,R2,0.664
+Lead-Time Estimation,Synthetic POs,XGBoost,False,MAE (days),2.479,RMSE (days),3.435,R2,0.6575

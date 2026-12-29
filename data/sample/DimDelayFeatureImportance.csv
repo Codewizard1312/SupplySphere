@@ -1,0 +1,16 @@
+feature_name,importance_score,rank,model_name
+source_system_id_DATACO,0.4732,1,XGBoost
+scheduled_shipping_days,0.1493,2,XGBoost
+shipping_mode_Standard Class,0.1372,3,XGBoost
+shipping_mode_First Class,0.0925,4,XGBoost
+shipping_mode_Second Class,0.0277,5,XGBoost
+source_system_id_OLIST,0.0264,6,XGBoost
+order_hour,0.0144,7,XGBoost
+shipping_mode_Same Day,0.0097,8,XGBoost
+freight_to_price_ratio,0.0069,9,XGBoost
+order_month,0.0031,10,XGBoost
+freight_usd,0.002,11,XGBoost
+category_name_Bed Bath Table,0.002,12,XGBoost
+category_name_Indoor/Outdoor Games,0.0019,13,XGBoost
+category_name_Men's Footwear,0.0019,14,XGBoost
+category_name_Watches Gifts,0.0019,15,XGBoost

@@ -1,0 +1,3 @@
+currency_code,currency_name,symbol,to_usd_rate,conversion_note
+USD,US Dollar,$,1.0,Base Reporting Currency
+BRL,Brazilian Real,R$,0.2857,Historical ~3.50 BRL/USD proxy for display only
